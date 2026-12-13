@@ -174,6 +174,15 @@ and otherwise a 1-based counter.
   removable/read-only flags, but never sets the SSD/HDD bit, so `{physical-type}` is empty and
   `kind` is `null` there. It also skips `/dev/disk/virtual`, so virtual devices are missing rather
   than hidden — `hideVirtual` has no effect on this platform.
+- **A device mapper name does not tell the volume group from the logical volume.** `/sys` only
+  carries the name the device was mapped with, so a logical volume `ubuntu-lv` in the volume group
+  `pve-vg` prints as `pve-vg-ubuntu-lv`, and a volume group or logical volume whose own name contains
+  a `-` is indistinguishable from the separator. Use `{dev-path}` (`/dev/dm-0`) when the name has to
+  be exact.
+- **A virtual disk with no device node symlink keeps its kernel name.** The `/dev/mapper`,
+  `/dev/md` and `/dev/zvol` lookups depend on the udev rules of LVM, mdadm and ZFS having run. In a
+  container, a chroot, or a system that never installed those rules, `md0` and `zd0` stay unnamed
+  and only `{dev-path}` tells them apart.
 - **`{size}` is the device size, not the partition size.** The module never looks at partitions or
   file systems; use `Modules-Disk` for how much of a disk is in use.
 
@@ -193,9 +202,13 @@ platform reports "no medium or nothing allocated", and it is the only thing `hid
 `/sys/block/` is walked with `openat()`, keeping directory descriptors instead of paths. The size is
 `size × 512` — the `size` file is always in 512-byte sectors, regardless of the real sector size.
 `/sys/block/<dev>/device` missing means a virtual device: the module adds the `Virtual` bit and sets
-the interconnect to `Virtual`. Otherwise the name is `vendor` plus `model` (falling back to the kernel
-device name when both are empty), and for NVMe namespaces that share one device the namespace id is
-appended (`NVMe SSD - 2`).
+the interconnect to `Virtual`. A device mapper device among them is named after
+`/sys/block/<dev>/dm/name` — `dm-0` prints as `pve-data` — with LVM's `--` escape of a literal `-`
+collapsed back to a single one. Every virtual disk still unnamed after that is matched by device
+number against the device node symlinks in `/dev/mapper`, `/dev/md` and `/dev/zvol`, and takes the
+path relative to that root as its name: `md0` prints as `data`, `zd0` as `rpool/vm-100-disk-0`.
+Otherwise the name is `vendor` plus `model`, and for NVMe namespaces that share one device the
+namespace id is appended (`NVMe SSD - 2`).
 
 The interconnect comes from the real path of `/sys/block/<dev>/device`: `/usb` → `USB`, `/ata` →
 `ATA`, `/scsi` → `SCSI`, `/nvme` → `NVMe`, `/virtio` → `VirtIO`, otherwise the content of the
