@@ -55,30 +55,31 @@ All categories not listed here should work without needing a specific implementa
 50) PhysicalMemory: Print system physical memory devices
 51) Player        : Print the music player name that is currently active
 52) PowerAdapter  : Print power adapter name and charging watts
-53) Processes     : Print number of running processes and threads
-54) PublicIp      : Print your public IP address and related information
-55) Separator     : Print a separator line
-56) Shell         : Print the current shell name and version
-57) Sound         : Print sound devices, volume levels, etc
-58) Swap          : Print swap (paging file) space usage
-59) Terminal      : Print the current terminal name and version
-60) TerminalFont  : Print the font name and size used by the current terminal
-61) TerminalSize  : Print the current terminal size
-62) TerminalTheme : Print the current terminal theme (foreground and background colors)
-63) Title         : Print the title, including your username and hostname
-64) Top           : Print processes with the highest CPU, memory or disk I/O usage
-65) Theme         : Print the current desktop environment theme
-66) TPM           : Print information about the Trusted Platform Module (TPM) security device
-67) Uptime        : Print how long the system has been running
-68) Users         : Print users who are currently logged in
-69) Version       : Print the Fastfetch version and build information
-70) Vulkan        : Print the highest Vulkan version supported by the GPU
-71) Wallpaper     : Print the file path of the current wallpaper
-72) Weather       : Print weather information
-73) WM            : Print the window manager name and version
-74) Wifi          : Print connected Wi-Fi info (SSID, connection and security protocol)
-75) WMTheme       : Print the current window manager theme
-76) Zpool         : Print ZFS storage pools
+53) PowerProfile  : Print the active OS power profile
+54) Processes     : Print number of running processes and threads
+55) PublicIp      : Print your public IP address and related information
+56) Separator     : Print a separator line
+57) Shell         : Print the current shell name and version
+58) Sound         : Print sound devices, volume levels, etc
+59) Swap          : Print swap (paging file) space usage
+60) Terminal      : Print the current terminal name and version
+61) TerminalFont  : Print the font name and size used by the current terminal
+62) TerminalSize  : Print the current terminal size
+63) TerminalTheme : Print the current terminal theme (foreground and background colors)
+64) Title         : Print the title, including your username and hostname
+65) Top           : Print processes with the highest CPU, memory or disk I/O usage
+66) Theme         : Print the current desktop environment theme
+67) TPM           : Print information about the Trusted Platform Module (TPM) security device
+68) Uptime        : Print how long the system has been running
+69) Users         : Print users who are currently logged in
+70) Version       : Print the Fastfetch version and build information
+71) Vulkan        : Print the highest Vulkan version supported by the GPU
+72) Wallpaper     : Print the file path of the current wallpaper
+73) Weather       : Print weather information
+74) WM            : Print the window manager name and version
+75) Wifi          : Print connected Wi-Fi info (SSID, connection and security protocol)
+76) WMTheme       : Print the current window manager theme
+77) Zpool         : Print ZFS storage pools
 ```
 
 Worth noting that not all modules are supported on all platforms.

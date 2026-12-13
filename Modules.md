@@ -283,6 +283,7 @@ without a number are never part of a generated config.
 | [Zpool](Modules-Zpool) | `zpool` | 44 | Print ZFS storage pools |
 | [Battery](Modules-Battery) | `battery` | 45 | Print battery information |
 | [PowerAdapter](Modules-PowerAdapter) | `poweradapter` | 46 | Print power adapter name and charging watts |
+| [PowerProfile](Modules-PowerProfile) | `powerprofile` | 465 | Print the active OS power profile |
 | [Player](Modules-Player) | `player` | 47 | Print the music player name that is currently active |
 | [Media](Modules-Media) | `media` | 48 | Print the name of the currently playing song |
 | [PublicIp](Modules-PublicIp) | `publicip` | 49 | Print your public IP address and related information |
@@ -470,6 +471,7 @@ server is not reachable (Display, DE, WM, …) or privileges are required (TPM, 
 | Zpool | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Battery | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ |
 | PowerAdapter | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✓ | ✗ |
+| PowerProfile | ✓ | ✗ | ✗ | ✗ | ✓ | ✗ | ✗ | ✗ | ✓ | ✓ |
 | Player | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | Media | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | PublicIp | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
