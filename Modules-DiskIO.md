@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `diskio` |
-| Default order | 68 (only used by `--gen-config`) |
+| Default order | 680 (only used by `--gen-config`) |
 | Module source | `src/modules/diskio/diskio.c` |
 | Detection source | `src/detection/diskio/` |
 

@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `zpool` |
-| Default order | 44 (only used by `--gen-config`) |
+| Default order | 440 (only used by `--gen-config`) |
 | Module source | `src/modules/zpool/zpool.c` |
 | Detection source | `src/detection/zpool/` |
 

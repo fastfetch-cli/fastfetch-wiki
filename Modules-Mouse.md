@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `mouse` |
-| Default order | 64 (only used by `--gen-config`) |
+| Default order | 640 (only used by `--gen-config`) |
 | Module source | `src/modules/mouse/mouse.c` |
 | Detection source | `src/detection/mouse/` |
 

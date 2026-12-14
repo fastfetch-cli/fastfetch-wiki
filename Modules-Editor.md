@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `editor` |
-| Default order | 16 (only used by `--gen-config`) |
+| Default order | 160 (only used by `--gen-config`) |
 | Module source | `src/modules/editor/editor.c` |
 | Detection source | `src/detection/editor/` |
 

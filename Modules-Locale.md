@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `locale` |
-| Default order | 54 (only used by `--gen-config`) |
+| Default order | 540 (only used by `--gen-config`) |
 | Module source | `src/modules/locale/locale.c` |
 | Detection source | `src/detection/locale/` |
 

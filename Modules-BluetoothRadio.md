@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `bluetoothradio` |
-| Default order | 60 (only used by `--gen-config`) |
+| Default order | 600 (only used by `--gen-config`) |
 | Module source | `src/modules/bluetoothradio/bluetoothradio.c` |
 | Detection source | `src/detection/bluetoothradio/` |
 
@@ -105,7 +105,9 @@ virtual `0` and one of macOS's negative versions all hide the block. See the
 ```
 
 `lmpVersion` and `lmpSubversion` are `null` when the platform did not report them, and disabled
-radios stay in this array with `"enabled": false`. On failure the object is
+radios stay in this array with `"enabled": false`. `discoverable` and `connectable` are booleans that
+default to `false` when BlueZ does not report them, so a failed `Properties.GetAll` yields a
+deterministic `false`/`false` rather than whatever the buffer held. On failure the object is
 `{ "type": "BluetoothRadio", "error": "…" }`.
 
 ## Examples

@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `weather` |
-| Default order | 66 (only used by `--gen-config`) |
+| Default order | 660 (only used by `--gen-config`) |
 | Module source | `src/modules/weather/weather.c` |
 | Detection source | `src/detection/weather/` |
 

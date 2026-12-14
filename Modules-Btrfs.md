@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `btrfs` |
-| Default order | 43 (only used by `--gen-config`) |
+| Default order | 430 (only used by `--gen-config`) |
 | Module source | `src/modules/btrfs/btrfs.c` |
 | Detection source | `src/detection/btrfs/` |
 

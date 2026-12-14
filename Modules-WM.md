@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `wm` |
-| Default order | 22 (only used by `--gen-config`) |
+| Default order | 220 (only used by `--gen-config`) |
 | Module source | `src/modules/wm/wm.c` |
 | Detection source | `src/detection/displayserver/` (the name), `src/detection/wm/` (version and plugin) |
 

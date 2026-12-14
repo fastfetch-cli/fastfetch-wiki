@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `memory` |
-| Default order | 39 (only used by `--gen-config`) |
+| Default order | 390 (only used by `--gen-config`) |
 | Module source | `src/modules/memory/memory.c` |
 | Detection source | `src/detection/memory/` |
 

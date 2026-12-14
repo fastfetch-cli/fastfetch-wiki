@@ -23,7 +23,7 @@ The name is the whole story in the default line. Where the value came from is on
 
 | Platform | Implementation | Notes |
 |---|---|---|
-| Linux | `powerprofile_linux.c` | `/sys/firmware/acpi/platform_profile`, else the cpufreq energy preference |
+| Linux | `powerprofile_linux.c` | `/sys/firmware/acpi/platform_profile`, else the cpufreq energy preference, else TuneD, else power-profiles-daemon |
 | Windows | `powerprofile_windows.c` | Power overlay (Windows 10 1709+), else the active power plan |
 | macOS | `powerprofile_apple.m` | `IOPMCopyPMPreferences()` (private SPI), `NSProcessInfo` as the fallback |
 | OpenBSD | `powerprofile_obsd.c` | `hw.perfpolicy`, plus `hw.setperf` for the manual policy |
@@ -66,7 +66,8 @@ Neither is marked `*` in the help output, so neither is available in the key for
 
 `{platform-api}` is the name of the function or file that produced the value, not a permission or a
 capability: `PowerGetEffectiveOverlayScheme`, `PowerGetActiveScheme`, `IOPMCopyPMPreferences`,
-`NSProcessInfo`, `ACPI platform_profile`, `cpufreq energy_performance_preference`, `hw.perfpolicy`.
+`NSProcessInfo`, `ACPI platform_profile`, `cpufreq energy_performance_preference`,
+`tuned active_profile`, `power-profiles-daemon state`, `hw.perfpolicy`.
 
 ## JSON output
 
@@ -138,9 +139,16 @@ power overlay in effect.
   back to `-[NSProcessInfo isLowPowerModeEnabled]`, which is a boolean: `High Power` then shows as
   `Automatic`. That fallback also sets macOS 12 as the minimum, since the getter did not exist before
   Monterey.
-- **Linux desktops usually report an error rather than a profile.** Both sources are firmware and
-  cpufreq interfaces that many desktop boards do not expose; the module then fails, and because
-  `display.showErrors` defaults to `false` the line simply disappears.
+- **Linux desktops usually report an error rather than a profile.** The kernel interfaces are
+  firmware and cpufreq files that many desktop boards do not expose, and TuneD and
+  power-profiles-daemon are only installed by the distributions that ship them; when none of the four
+  sources answers the module fails, and because `display.showErrors` defaults to `false` the line
+  simply disappears.
+- **TuneD's profile is a tuning profile, not a power mode.** `powersave` here means TuneD's
+  `powersave` profile — a set of tunables — which is not the same thing as the ACPI `low-power` mode
+  the first source reports, even though both are rendered as `Power Saver`. The same applies to
+  `balanced-battery`, which the module folds into `Balanced` even though it is a distinct profile.
+  Read `{platform-api}` when the distinction matters.
 - **OpenBSD can print a bare `Manual`.** `hw.perfpolicy` is `manual` whenever the user pinned a
   speed; the percentage is only appended when `hw.setperf` is readable.
 - **Windows, the BSDs, Solaris, Haiku and GNU/Hurd have no implementation**, so on those platforms
@@ -155,7 +163,8 @@ it did not use. Nothing is cached: each `--dynamic-interval` round calls the bac
 
 ### Linux
 
-Two sources, tried in order, both read as text:
+Four sources, tried in order, all read as text. The first one that yields a non-empty value wins, and
+`platformApi` names it:
 
 1. `/sys/firmware/acpi/platform_profile` — the kernel's
    [platform profile](https://docs.kernel.org/userspace-api/sysfs-platform_profile.html). `low-power`
@@ -166,10 +175,21 @@ Two sources, tried in order, both read as text:
    [energy performance preference](https://docs.kernel.org/admin-guide/pm/cpufreq.html). `power` →
    `Power Saver`, `balance_power` → `Balanced Power`, `default` → `Balanced`,
    `balance_performance` → `Balanced Performance`, `performance` → `Performance`, unknown verbatim.
+3. `/etc/tuned/active_profile` — the profile name TuneD selected. `powersave` → `Power Saver`,
+   `balanced` and `balanced-battery` → `Balanced`, `throughput-performance` → `Performance`; any other
+   profile name is printed verbatim, because TuneD ships dozens of them and they are all descriptive.
+   This is the source that answers on Fedora, including Fedora Asahi Remix, whose drivers often expose
+   neither of the two interfaces above.
+4. `/var/lib/power-profiles-daemon/state.ini` — the daemon's own state file, read as the value after
+   `Profile=`. `power-saver` → `Power Saver`, `balanced` → `Balanced`, `performance` → `Performance`,
+   unknown verbatim.
 
 `policy0` is used because the profile is system wide. On a hybrid CPU each policy carries its own
 preference and they can disagree; reporting the first keeps the module to one line, which is the point
 of it.
+
+TuneD and power-profiles-daemon are mutually exclusive in practice — a distribution installs one of
+them — and both only matter when the kernel interface is missing, which is why they come last.
 
 ### Windows
 

@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `title` |
-| Default order | 1 — only used by `--gen-config` |
+| Default order | 10 — only used by `--gen-config` |
 | Module source | `src/modules/title/title.c` |
 | Detection source | — (reads `FFPlatform`, no per-module detection code) |
 
@@ -48,7 +48,7 @@ The module itself is platform independent — it only reads the already-populate
 | `color.user` | color | – | Color of the user name. Falls back to `display.color.title`. |
 | `color.at` | color | – | Color of the `@`. |
 | `color.host` | color | – | Color of the host name. |
-| `condition` | object | – | See [Configuration](Modules-Global#condition-in-practice). |
+| `condition` | object | – | See [Configuration](Modules#condition-in-practice). |
 
 Notes:
 
@@ -60,7 +60,7 @@ Notes:
 - The icon is purely cosmetic and exists only to look good in a Nerd Font; replace it or set
   `"keyIcon": ""` to drop it.
 - Module options are **JSON-config only**. Since 2.52.0 there are no `--title-*` command line
-  flags (see [Global](Modules-Global#pitfalls-that-bite-across-modules)).
+  flags (see [Global](Modules#pitfalls-that-bite-across-modules)).
 
 ```jsonc
 {
@@ -148,7 +148,7 @@ user in /home/user/projects on my-pc
 - **The default key is a single space, not empty.** `key: " "` hides the key *and* the separator.
   Setting `key: ""` does the opposite of hiding: it falls back to the localized module name
   (`Title: …`). This is the same convention as every other module — see
-  [Global](Modules-Global#options-every-module-accepts).
+  [Global](Modules#options-every-module-accepts).
 - **`{user-id}` changes type across platforms.** On Unix it is a UID (number); on Windows it is a
   SID string. Anything that parses the JSON output must accept both.
 - **A missing `fqdn` does not affect `{host-name}`'s JSON counterpart.** `result.hostName` is always

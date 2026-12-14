@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `gpu` |
-| Default order | 36 (only used by `--gen-config`) |
+| Default order | 360 (only used by `--gen-config`) |
 | Module source | `src/modules/gpu/gpu.c` |
 | Detection source | `src/detection/gpu/` |
 

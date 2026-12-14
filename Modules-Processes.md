@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `processes` |
-| Default order | 13 (only used by `--gen-config`) |
+| Default order | 130 (only used by `--gen-config`) |
 | Module source | `src/modules/processes/processes.c` |
 | Detection source | `src/detection/processes/` |
 

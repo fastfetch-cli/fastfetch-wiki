@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `cpuusage` |
-| Default order | 35 (only used by `--gen-config`) |
+| Default order | 350 (only used by `--gen-config`) |
 | Module source | `src/modules/cpuusage/cpuusage.c` |
 | Detection source | `src/detection/cpuusage/` |
 

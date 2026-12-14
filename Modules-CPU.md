@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `cpu` |
-| Default order | 33 (only used by `--gen-config`) |
+| Default order | 330 (only used by `--gen-config`) |
 | Module source | `src/modules/cpu/cpu.c` |
 | Detection source | `src/detection/cpu/` |
 

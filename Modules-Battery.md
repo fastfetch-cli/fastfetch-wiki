@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `battery` |
-| Default order | 44 (only used by `--gen-config`) |
+| Default order | 450 (only used by `--gen-config`) |
 | Module source | `src/modules/battery/battery.c` |
 | Detection source | `src/detection/battery/` |
 

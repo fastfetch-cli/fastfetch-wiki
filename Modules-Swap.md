@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `swap` |
-| Default order | 41 (only used by `--gen-config`) |
+| Default order | 410 (only used by `--gen-config`) |
 | Module source | `src/modules/swap/swap.c` |
 | Detection source | `src/detection/swap/` |
 

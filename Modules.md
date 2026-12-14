@@ -15,7 +15,7 @@ way, with the user-facing parts first.
 
 | | |
 |---|---|
-| Modules registered | 76 (`fastfetch --list-modules`) |
+| Modules registered | 78 (`fastfetch --list-modules`) |
 | Module source | `src/modules/<name>/` — one directory per module |
 | Detection source | `src/detection/<name>/` — one directory per subsystem |
 | Supported platforms | Linux, Android, FreeBSD (incl. MidnightBSD/DragonFly), NetBSD, OpenBSD, Solaris/illumos, Haiku, GNU/Hurd, macOS, Windows |
@@ -237,80 +237,81 @@ without a number are never part of a generated config.
 
 | Module | `type` | Order | Description |
 |---|---|---|---|
-| [Title](Modules-Title) | `title` | 1 | Print the title, including your username and hostname |
-| [Separator](Modules-Separator) | `separator` | 2 | Print a separator line |
-| [OS](Modules-OS) | `os` | 3 | Print the OS or Linux distribution name and version |
-| [Host](Modules-Host) | `host` | 4 | Print your computer's product name |
-| [BIOS](Modules-BIOS) | `bios` | 5 | Print first-stage bootloader information (name, version, release date, etc.) |
-| [Bootmgr](Modules-Bootmgr) | `bootmgr` | 6 | Print second-stage bootloader information (name, firmware, etc.) |
-| [Board](Modules-Board) | `board` | 7 | Print motherboard name and other information |
-| [Chassis](Modules-Chassis) | `chassis` | 8 | Print chassis type information (desktop, laptop, etc.) |
-| [Kernel](Modules-Kernel) | `kernel` | 9 | Print system kernel version |
-| [InitSystem](Modules-InitSystem) | `initsystem` | 10 | Print init system (pid 1) name and version |
-| [Uptime](Modules-Uptime) | `uptime` | 11 | Print how long the system has been running |
-| [Loadavg](Modules-Loadavg) | `loadavg` | 12 | Print system load averages |
-| [Processes](Modules-Processes) | `processes` | 13 | Print number of running processes and threads |
-| [Packages](Modules-Packages) | `packages` | 14 | List installed package managers and count of installed packages |
-| [Shell](Modules-Shell) | `shell` | 15 | Print the current shell name and version |
-| [Editor](Modules-Editor) | `editor` | 16 | Print information about the default editor ($VISUAL or $EDITOR) |
-| [Display](Modules-Display) | `display` | 17 | Print resolutions, refresh rates, etc |
-| [Brightness](Modules-Brightness) | `brightness` | 18 | Print the current brightness level of your monitors |
-| [Monitor](Modules-Monitor) | `monitor` | 19 | Same as Display module, but with a different default output format |
-| [LM](Modules-LM) | `lm` | 20 | Print login manager (desktop manager) name and version |
-| [DE](Modules-DE) | `de` | 21 | Print desktop environment name |
-| [WM](Modules-WM) | `wm` | 22 | Print the window manager name and version |
-| [WMTheme](Modules-WMTheme) | `wmtheme` | 23 | Print the current window manager theme |
-| [Theme](Modules-Theme) | `theme` | 24 | Print the current desktop environment theme |
-| [Icons](Modules-Icons) | `icons` | 25 | Print icon style name |
-| [Font](Modules-Font) | `font` | 26 | Print system font names |
-| [Cursor](Modules-Cursor) | `cursor` | 27 | Print cursor style name |
-| [Wallpaper](Modules-Wallpaper) | `wallpaper` | 28 | Print the file path of the current wallpaper |
-| [Terminal](Modules-Terminal) | `terminal` | 29 | Print the current terminal name and version |
-| [TerminalFont](Modules-TerminalFont) | `terminalfont` | 30 | Print the font name and size used by the current terminal |
-| [TerminalSize](Modules-TerminalSize) | `terminalsize` | 31 | Print the current terminal size |
-| [TerminalTheme](Modules-TerminalTheme) | `terminaltheme` | 32 | Print the current terminal theme (foreground and background colors) |
-| [CPU](Modules-CPU) | `cpu` | 33 | Print CPU name, frequency, etc. |
-| [CPUCache](Modules-CPUCache) | `cpucache` | 34 | Print CPU cache sizes |
-| [CPUUsage](Modules-CPUUsage) | `cpuusage` | 35 | Print CPU usage. Collecting data takes some time |
-| [GPU](Modules-GPU) | `gpu` | 36 | Print GPU names, memory sizes, types, etc |
-| [Top](Modules-Top) | `top` | 37 | Print processes with the highest CPU, memory or disk I/O usage |
-| [Codec](Modules-Codec) | `codec` | 38 | Print hardware video acceleration codec types (decode / encode) |
-| [Memory](Modules-Memory) | `memory` | 39 | Print system memory usage information |
-| [PhysicalMemory](Modules-PhysicalMemory) | `physicalmemory` | 40 | Print system physical memory devices |
-| [Swap](Modules-Swap) | `swap` | 41 | Print swap (paging file) space usage |
-| [Disk](Modules-Disk) | `disk` | 42 | Print partitions, space usage, file system, etc |
-| [Btrfs](Modules-Btrfs) | `btrfs` | 43 | Print Linux BTRFS volumes |
-| [Zpool](Modules-Zpool) | `zpool` | 44 | Print ZFS storage pools |
-| [Battery](Modules-Battery) | `battery` | 45 | Print battery information |
-| [PowerAdapter](Modules-PowerAdapter) | `poweradapter` | 46 | Print power adapter name and charging watts |
+| [Title](Modules-Title) | `title` | 10 | Print the title, including your username and hostname |
+| [Separator](Modules-Separator) | `separator` | 20 | Print a separator line |
+| [OS](Modules-OS) | `os` | 30 | Print the OS or Linux distribution name and version |
+| [Host](Modules-Host) | `host` | 40 | Print your computer's product name |
+| [BIOS](Modules-BIOS) | `bios` | 50 | Print first-stage bootloader information (name, version, release date, etc.) |
+| [Bootmgr](Modules-Bootmgr) | `bootmgr` | 60 | Print second-stage bootloader information (name, firmware, etc.) |
+| [Board](Modules-Board) | `board` | 70 | Print motherboard name and other information |
+| [Chassis](Modules-Chassis) | `chassis` | 80 | Print chassis type information (desktop, laptop, etc.) |
+| [Kernel](Modules-Kernel) | `kernel` | 90 | Print system kernel version |
+| [InitSystem](Modules-InitSystem) | `initsystem` | 100 | Print init system (pid 1) name and version |
+| [Uptime](Modules-Uptime) | `uptime` | 110 | Print how long the system has been running |
+| [Loadavg](Modules-Loadavg) | `loadavg` | 120 | Print system load averages |
+| [Processes](Modules-Processes) | `processes` | 130 | Print number of running processes and threads |
+| [Packages](Modules-Packages) | `packages` | 140 | List installed package managers and count of installed packages |
+| [Shell](Modules-Shell) | `shell` | 150 | Print the current shell name and version |
+| [Editor](Modules-Editor) | `editor` | 160 | Print information about the default editor ($VISUAL or $EDITOR) |
+| [Display](Modules-Display) | `display` | 170 | Print resolutions, refresh rates, etc |
+| [Brightness](Modules-Brightness) | `brightness` | 180 | Print the current brightness level of your monitors |
+| [Monitor](Modules-Monitor) | `monitor` | 190 | Same as Display module, but with a different default output format |
+| [LM](Modules-LM) | `lm` | 200 | Print login manager (desktop manager) name and version |
+| [DE](Modules-DE) | `de` | 210 | Print desktop environment name |
+| [WM](Modules-WM) | `wm` | 220 | Print the window manager name and version |
+| [WMTheme](Modules-WMTheme) | `wmtheme` | 230 | Print the current window manager theme |
+| [Theme](Modules-Theme) | `theme` | 240 | Print the current desktop environment theme |
+| [Icons](Modules-Icons) | `icons` | 250 | Print icon style name |
+| [Font](Modules-Font) | `font` | 260 | Print system font names |
+| [Cursor](Modules-Cursor) | `cursor` | 270 | Print cursor style name |
+| [Wallpaper](Modules-Wallpaper) | `wallpaper` | 280 | Print the file path of the current wallpaper |
+| [Terminal](Modules-Terminal) | `terminal` | 290 | Print the current terminal name and version |
+| [TerminalFont](Modules-TerminalFont) | `terminalfont` | 300 | Print the font name and size used by the current terminal |
+| [TerminalSize](Modules-TerminalSize) | `terminalsize` | 310 | Print the current terminal size |
+| [TerminalTheme](Modules-TerminalTheme) | `terminaltheme` | 320 | Print the current terminal theme (foreground and background colors) |
+| [CPU](Modules-CPU) | `cpu` | 330 | Print CPU name, frequency, etc. |
+| [CPUCache](Modules-CPUCache) | `cpucache` | 340 | Print CPU cache sizes |
+| [CPUUsage](Modules-CPUUsage) | `cpuusage` | 350 | Print CPU usage. Collecting data takes some time |
+| [GPU](Modules-GPU) | `gpu` | 360 | Print GPU names, memory sizes, types, etc |
+| [Top](Modules-Top) | `top` | 370 | Print processes with the highest CPU, memory or disk I/O usage |
+| [Codec](Modules-Codec) | `codec` | 380 | Print hardware video acceleration codec types (decode / encode) |
+| [Memory](Modules-Memory) | `memory` | 390 | Print system memory usage information |
+| [PhysicalMemory](Modules-PhysicalMemory) | `physicalmemory` | 400 | Print system physical memory devices |
+| [Swap](Modules-Swap) | `swap` | 410 | Print swap (paging file) space usage |
+| [Disk](Modules-Disk) | `disk` | 420 | Print partitions, space usage, file system, etc |
+| [Btrfs](Modules-Btrfs) | `btrfs` | 430 | Print Linux BTRFS volumes |
+| [Zpool](Modules-Zpool) | `zpool` | 440 | Print ZFS storage pools |
+| [Battery](Modules-Battery) | `battery` | 450 | Print battery information |
+| [PowerAdapter](Modules-PowerAdapter) | `poweradapter` | 460 | Print power adapter name and charging watts |
 | [PowerProfile](Modules-PowerProfile) | `powerprofile` | 465 | Print the active OS power profile |
-| [Player](Modules-Player) | `player` | 47 | Print the music player name that is currently active |
-| [Media](Modules-Media) | `media` | 48 | Print the name of the currently playing song |
-| [PublicIp](Modules-PublicIp) | `publicip` | 49 | Print your public IP address and related information |
-| [LocalIp](Modules-LocalIp) | `localip` | 50 | List local IP addresses (IPv4 or IPv6), MAC addresses, etc |
-| [DNS](Modules-DNS) | `dns` | 51 | Print configured DNS servers |
-| [Wifi](Modules-Wifi) | `wifi` | 52 | Print connected Wi-Fi info (SSID, connection and security protocol) |
-| [DateTime](Modules-DateTime) | `datetime` | 53 | Print the current date and time |
-| [Locale](Modules-Locale) | `locale` | 54 | Print system locale name |
-| [Vulkan](Modules-Vulkan) | `vulkan` | 55 | Print the highest Vulkan version supported by the GPU |
-| [OpenGL](Modules-OpenGL) | `opengl` | 56 | Print the highest OpenGL version supported by the GPU |
-| [OpenCL](Modules-OpenCL) | `opencl` | 57 | Print the highest OpenCL version supported by the GPU |
-| [Users](Modules-Users) | `users` | 58 | Print users who are currently logged in |
-| [Bluetooth](Modules-Bluetooth) | `bluetooth` | 59 | List connected Bluetooth devices |
-| [BluetoothRadio](Modules-BluetoothRadio) | `bluetoothradio` | 60 | List Bluetooth radios (supported versions, vendors, etc.) |
-| [Sound](Modules-Sound) | `sound` | 61 | Print sound devices, volume levels, etc |
-| [Camera](Modules-Camera) | `camera` | 62 | Print available cameras |
-| [Gamepad](Modules-Gamepad) | `gamepad` | 63 | List connected gamepads |
-| [Mouse](Modules-Mouse) | `mouse` | 64 | List connected mice |
-| [Keyboard](Modules-Keyboard) | `keyboard` | 65 | List connected keyboards |
-| [Weather](Modules-Weather) | `weather` | 66 | Print weather information |
-| [NetIO](Modules-NetIO) | `netio` | 67 | Print network I/O throughput |
-| [DiskIO](Modules-DiskIO) | `diskio` | 68 | Print physical disk I/O throughput |
-| [PhysicalDisk](Modules-PhysicalDisk) | `physicaldisk` | 69 | Print physical disk information |
-| [TPM](Modules-TPM) | `tpm` | 70 | Print information about the Trusted Platform Module (TPM) security device |
-| [Version](Modules-Version) | `version` | 71 | Print the Fastfetch version and build information |
-| [Break](Modules-Break) | `break` | 72 | Print an empty line |
-| [Colors](Modules-Colors) | `colors` | 73 | Display the terminal's 16-color palette |
+| [Player](Modules-Player) | `player` | 470 | Print the music player name that is currently active |
+| [Media](Modules-Media) | `media` | 480 | Print the name of the currently playing song |
+| [PublicIp](Modules-PublicIp) | `publicip` | 490 | Print your public IP address and related information |
+| [LocalIp](Modules-LocalIp) | `localip` | 500 | List local IP addresses (IPv4 or IPv6), MAC addresses, etc |
+| [DNS](Modules-DNS) | `dns` | 510 | Print configured DNS servers |
+| [Wifi](Modules-Wifi) | `wifi` | 520 | Print connected Wi-Fi info (SSID, connection and security protocol) |
+| [DateTime](Modules-DateTime) | `datetime` | 530 | Print the current date and time |
+| [Locale](Modules-Locale) | `locale` | 540 | Print system locale name |
+| [Vulkan](Modules-Vulkan) | `vulkan` | 550 | Print the highest Vulkan version supported by the GPU |
+| [OpenGL](Modules-OpenGL) | `opengl` | 560 | Print the highest OpenGL version supported by the GPU |
+| [OpenCL](Modules-OpenCL) | `opencl` | 570 | Print the highest OpenCL version supported by the GPU |
+| [Users](Modules-Users) | `users` | 580 | Print users who are currently logged in |
+| [Bluetooth](Modules-Bluetooth) | `bluetooth` | 590 | List connected Bluetooth devices |
+| [BluetoothRadio](Modules-BluetoothRadio) | `bluetoothradio` | 600 | List Bluetooth radios (supported versions, vendors, etc.) |
+| [Sound](Modules-Sound) | `sound` | 610 | Print sound devices, volume levels, etc |
+| [Camera](Modules-Camera) | `camera` | 620 | Print available cameras |
+| [Gamepad](Modules-Gamepad) | `gamepad` | 630 | List connected gamepads |
+| [Mouse](Modules-Mouse) | `mouse` | 640 | List connected mice |
+| [Keyboard](Modules-Keyboard) | `keyboard` | 650 | List connected keyboards |
+| [NPU](Modules-NPU) | `npu` | 655 | Print information about Neural Processing Units |
+| [Weather](Modules-Weather) | `weather` | 660 | Print weather information |
+| [NetIO](Modules-NetIO) | `netio` | 670 | Print network I/O throughput |
+| [DiskIO](Modules-DiskIO) | `diskio` | 680 | Print physical disk I/O throughput |
+| [PhysicalDisk](Modules-PhysicalDisk) | `physicaldisk` | 690 | Print physical disk information |
+| [TPM](Modules-TPM) | `tpm` | 700 | Print information about the Trusted Platform Module (TPM) security device |
+| [Version](Modules-Version) | `version` | 710 | Print the Fastfetch version and build information |
+| [Break](Modules-Break) | `break` | 720 | Print an empty line |
+| [Colors](Modules-Colors) | `colors` | 730 | Display the terminal's 16-color palette |
 | [Command](Modules-Command) | `command` | — | Run custom shell scripts |
 | [Custom](Modules-Custom) | `custom` | — | Print a custom string, with or without key |
 | [Logo](Modules-Logo) | `logo` | — | Query built-in logo for JSON output |
@@ -491,6 +492,7 @@ server is not reachable (Display, DE, WM, …) or privileges are required (TPM, 
 | Gamepad | ✓ | ✗ | ✓ | ✗ | ✗ | ✗ | ✓ | ✗ | ✓ | ✓ |
 | Mouse | ✓ | ✗ | ✓ | ✗ | ✗ | ✗ | ✓ | ✗ | ✓ | ✓ |
 | Keyboard | ✓ | ✗ | ✓ | ✗ | ✗ | ✗ | ✓ | ✗ | ✓ | ✓ |
+| NPU | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ | ✓ | ✓ |
 | Weather | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | NetIO | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ |
 | DiskIO | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✓ | ✓ |

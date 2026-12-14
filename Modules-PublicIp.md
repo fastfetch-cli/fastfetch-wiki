@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `publicip` |
-| Default order | 49 (only used by `--gen-config`) |
+| Default order | 490 (only used by `--gen-config`) |
 | Module source | `src/modules/publicip/publicip.c` |
 | Detection source | `src/detection/publicip/publicip.c` |
 

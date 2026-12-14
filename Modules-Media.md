@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `media` |
-| Default order | 48 (only used by `--gen-config`) |
+| Default order | 480 (only used by `--gen-config`) |
 | Module source | `src/modules/media/media.c` |
 | Detection source | `src/detection/media/` |
 

@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `localip` |
-| Default order | 50 (only used by `--gen-config`) |
+| Default order | 500 (only used by `--gen-config`) |
 | Module source | `src/modules/localip/localip.c` |
 | Detection source | `src/detection/localip/` |
 

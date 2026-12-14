@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `terminaltheme` |
-| Default order | 32 (only used by `--gen-config`) |
+| Default order | 320 (only used by `--gen-config`) |
 | Module source | `src/modules/terminaltheme/terminaltheme.c` |
 | Detection source | `src/detection/terminaltheme/` |
 

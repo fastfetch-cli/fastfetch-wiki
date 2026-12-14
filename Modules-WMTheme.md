@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `wmtheme` |
-| Default order | 23 (only used by `--gen-config`) |
+| Default order | 230 (only used by `--gen-config`) |
 | Module source | `src/modules/wmtheme/wmtheme.c` |
 | Detection source | `src/detection/wmtheme/` |
 

@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `poweradapter` |
-| Default order | 46 (only used by `--gen-config`) |
+| Default order | 460 (only used by `--gen-config`) |
 | Module source | `src/modules/poweradapter/poweradapter.c` |
 | Detection source | `src/detection/poweradapter/` |
 

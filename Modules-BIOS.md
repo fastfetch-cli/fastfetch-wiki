@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `bios` |
-| Default order | 5 (only used by `--gen-config`) |
+| Default order | 50 (only used by `--gen-config`) |
 | Module source | `src/modules/bios/bios.c` |
 | Detection source | `src/detection/bios/` |
 

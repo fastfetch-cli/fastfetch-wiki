@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `terminal` |
-| Default order | 29 (only used by `--gen-config`) |
+| Default order | 290 (only used by `--gen-config`) |
 | Module source | `src/modules/terminal/terminal.c` |
 | Detection source | `src/detection/terminalshell/` (shared with the `Shell` module) |
 

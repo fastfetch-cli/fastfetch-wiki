@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `netio` |
-| Default order | 67 (only used by `--gen-config`) |
+| Default order | 670 (only used by `--gen-config`) |
 | Module source | `src/modules/netio/netio.c` |
 | Detection source | `src/detection/netio/` |
 

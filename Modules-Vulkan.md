@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `vulkan` |
-| Default order | 55 (only used by `--gen-config`) |
+| Default order | 550 (only used by `--gen-config`) |
 | Module source | `src/modules/vulkan/vulkan.c` |
 | Detection source | `src/detection/vulkan/vulkan.c` |
 

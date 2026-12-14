@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `version` |
-| Default order | 71 (only used by `--gen-config`) |
+| Default order | 710 (only used by `--gen-config`) |
 | Module source | `src/modules/version/version.c` |
 | Detection source | `src/detection/version/` (build constants), `src/detection/libc/` |
 

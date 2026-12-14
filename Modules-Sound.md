@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `sound` |
-| Default order | 61 (only used by `--gen-config`) |
+| Default order | 610 (only used by `--gen-config`) |
 | Module source | `src/modules/sound/sound.c` |
 | Detection source | `src/detection/sound/` |
 

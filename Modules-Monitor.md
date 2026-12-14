@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `monitor` |
-| Default order | 19 (only used by `--gen-config`) |
+| Default order | 190 (only used by `--gen-config`) |
 | Module source | `src/modules/monitor/monitor.c` |
 | Detection source | `src/detection/displayserver/` |
 

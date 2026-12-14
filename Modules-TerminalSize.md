@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `terminalsize` |
-| Default order | 31 (only used by `--gen-config`) |
+| Default order | 310 (only used by `--gen-config`) |
 | Module source | `src/modules/terminalsize/terminalsize.c` |
 | Detection source | `src/detection/terminalsize/` |
 

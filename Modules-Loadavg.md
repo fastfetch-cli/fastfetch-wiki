@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `loadavg` |
-| Default order | 12 (only used by `--gen-config`) |
+| Default order | 120 (only used by `--gen-config`) |
 | Module source | `src/modules/loadavg/loadavg.c` |
 | Detection source | `src/detection/loadavg/` (plus `src/detection/cpu/` for the expanded layout) |
 

@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `player` |
-| Default order | 47 (only used by `--gen-config`) |
+| Default order | 470 (only used by `--gen-config`) |
 | Module source | `src/modules/player/player.c` |
 | Detection source | `src/detection/media/` (shared with [Media](Modules-Media)) |
 

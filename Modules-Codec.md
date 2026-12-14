@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `codec` |
-| Default order | 38 (only used by `--gen-config`) |
+| Default order | 380 (only used by `--gen-config`) |
 | Module source | `src/modules/codec/codec.c` |
 | Detection source | `src/detection/codec/` |
 

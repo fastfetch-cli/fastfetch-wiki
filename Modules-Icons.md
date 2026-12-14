@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `icons` |
-| Default order | 25 (only used by `--gen-config`) |
+| Default order | 250 (only used by `--gen-config`) |
 | Module source | `src/modules/icons/icons.c` |
 | Detection source | `src/detection/icons/` |
 

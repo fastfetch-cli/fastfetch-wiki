@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `camera` |
-| Default order | 62 (only used by `--gen-config`) |
+| Default order | 620 (only used by `--gen-config`) |
 | Module source | `src/modules/camera/camera.c` |
 | Detection source | `src/detection/camera/` |
 

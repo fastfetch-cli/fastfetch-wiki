@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `keyboard` |
-| Default order | 65 (only used by `--gen-config`) |
+| Default order | 650 (only used by `--gen-config`) |
 | Module source | `src/modules/keyboard/keyboard.c` |
 | Detection source | `src/detection/keyboard/` |
 

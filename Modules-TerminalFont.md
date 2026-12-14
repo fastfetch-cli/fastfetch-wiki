@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `terminalfont` |
-| Default order | 30 (only used by `--gen-config`) |
+| Default order | 300 (only used by `--gen-config`) |
 | Module source | `src/modules/terminalfont/terminalfont.c` |
 | Detection source | `src/detection/terminalfont/` |
 

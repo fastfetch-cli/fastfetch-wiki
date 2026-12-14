@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `chassis` |
-| Default order | 8 (only used by `--gen-config`) |
+| Default order | 80 (only used by `--gen-config`) |
 | Module source | `src/modules/chassis/chassis.c` |
 | Detection source | `src/detection/chassis/` |
 

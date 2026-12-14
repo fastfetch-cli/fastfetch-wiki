@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `wifi` |
-| Default order | 52 (only used by `--gen-config`) |
+| Default order | 520 (only used by `--gen-config`) |
 | Module source | `src/modules/wifi/wifi.c` |
 | Detection source | `src/detection/wifi/` |
 

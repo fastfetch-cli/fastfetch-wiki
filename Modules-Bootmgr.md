@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `bootmgr` |
-| Default order | 6 (only used by `--gen-config`) |
+| Default order | 60 (only used by `--gen-config`) |
 | Module source | `src/modules/bootmgr/bootmgr.c` |
 | Detection source | `src/detection/bootmgr/` |
 

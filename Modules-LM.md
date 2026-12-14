@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `lm` |
-| Default order | 20 (only used by `--gen-config`) |
+| Default order | 200 (only used by `--gen-config`) |
 | Module source | `src/modules/lm/lm.c` |
 | Detection source | `src/detection/lm/` |
 

@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `physicaldisk` |
-| Default order | 69 (only used by `--gen-config`) |
+| Default order | 690 (only used by `--gen-config`) |
 | Module source | `src/modules/physicaldisk/physicaldisk.c` |
 | Detection source | `src/detection/physicaldisk/` |
 
@@ -161,9 +161,10 @@ and otherwise a 1-based counter.
   even when errors are supposed to be silent. An unknown *key* is the opposite: `ffPrintError()`
   drops it unless `display.showErrors` is true.
 - **`temp: true` is not a promise.** The temperature is fetched from a different interface than the
-  rest of the data — NVMe SMART on macOS, `hwmon` on Linux, `IOCTL_STORAGE_QUERY_PROPERTY` on
-  Windows — and silently stays empty when that interface is missing, so a desktop HDD or a disk
-  behind a USB bridge prints no temperature at all.
+  rest of the data — NVMe SMART on macOS, `hwmon` on Linux (the controller's own node for NVMe, the
+  `drivetemp` driver for SATA/SAS), `IOCTL_STORAGE_QUERY_PROPERTY` on Windows — and silently stays
+  empty when that interface is missing, so a disk behind a USB bridge prints no temperature at all,
+  and a SATA disk without `drivetemp` loaded prints none either.
 - **NetBSD and OpenBSD need root.** Opening a raw disk to run the SCSI inquiry fails with `EACCES`
   and the module aborts with `Permission denied; root required`. It also aborts the whole module, not
   just that one device, so an unprivileged run loses the list of disks entirely.
@@ -217,10 +218,13 @@ special case: the disk is virtual but still worth reporting, so the bit is not s
 `rotation` file means nothing there, the SSD/HDD probe, the serial, the firmware revision and the
 temperature are all skipped for it.
 
-Temperature is read from `hwmon0`…`hwmon9` inside the device directory (`temp1_input`, in
-millidegrees), which is why it works for NVMe and SATA disks with a `hwmon` node and not for USB
-bridges. Rotational flags come from `queue/rotational`, the serial from `device/serial`, the firmware
-from `device/firmware_rev` or `device/rev`, and the removable and read-only flags from
+Temperature is read from `<device>/hwmon<digits>/temp1_input` (in millidegrees), where the digit run
+may be any length — `hwmon10` and above are scanned like `hwmon0`. NVMe controllers expose that
+directory directly; SATA and SAS disks are covered by the `drivetemp` hwmon driver, which registers
+`<device>/hwmon/hwmon<digits>/temp1_input` one level deeper, so that path is tried second. A device
+with neither node — typically anything behind a USB bridge — reports no temperature. Rotational flags
+come from `queue/rotational`, the serial from `device/serial`, the firmware from
+`device/firmware_rev` or `device/rev`, and the removable and read-only flags from
 `/sys/block/<dev>/removable` and `/ro`.
 
 ### FreeBSD

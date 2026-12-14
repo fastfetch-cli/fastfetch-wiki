@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `font` |
-| Default order | 26 (only used by `--gen-config`) |
+| Default order | 260 (only used by `--gen-config`) |
 | Module source | `src/modules/font/font.c` |
 | Detection source | `src/detection/font/` |
 

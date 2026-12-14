@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `disk` |
-| Default order | 42 (only used by `--gen-config`) |
+| Default order | 420 (only used by `--gen-config`) |
 | Module source | `src/modules/disk/disk.c` |
 | Detection source | `src/detection/disk/` |
 

@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `uptime` |
-| Default order | 11 (only used by `--gen-config`) |
+| Default order | 110 (only used by `--gen-config`) |
 | Module source | `src/modules/uptime/uptime.c` |
 | Detection source | `src/detection/uptime/` |
 

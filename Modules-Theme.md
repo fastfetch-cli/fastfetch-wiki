@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `theme` |
-| Default order | 24 (only used by `--gen-config`) |
+| Default order | 240 (only used by `--gen-config`) |
 | Module source | `src/modules/theme/theme.c` |
 | Detection source | `src/detection/theme/` |
 

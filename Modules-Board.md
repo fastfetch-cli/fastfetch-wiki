@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `board` |
-| Default order | 7 (only used by `--gen-config`) |
+| Default order | 70 (only used by `--gen-config`) |
 | Module source | `src/modules/board/board.c` |
 | Detection source | `src/detection/board/` |
 

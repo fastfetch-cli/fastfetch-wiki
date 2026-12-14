@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `de` |
-| Default order | 21 (only used by `--gen-config`) |
+| Default order | 210 (only used by `--gen-config`) |
 | Module source | `src/modules/de/de.c` |
 | Detection source | `src/detection/displayserver/` (the name), `src/detection/de/de_linux.c` (the version) |
 
@@ -185,9 +185,14 @@ invocation:
 - **KDE Plasma** — reads `X-KDE-PluginInfo-Version` from `plasma.desktop`, `plasmax11.desktop`,
   `plasma5.desktop`, `plasmawayland.desktop` or `plasmawayland5.desktop`, under
   `<pkg base>/share/wayland-sessions/` and `<pkg base>/share/xsessions/` first and then through
-  `XDG_DATA_DIRS`; failing that it runs `plasmashell --version` and keeps the last
-  space-separated token. `<pkg base>` is `FF_PATH_PKG_BASE` — `/usr` normally, `/usr/local` on
-  FreeBSD and OpenBSD, `/usr/pkg` on NetBSD.
+  `XDG_DATA_DIRS`. A candidate is only accepted when its version belongs to the major version of the
+  session that is actually running, which is read from `$KDE_SESSION_VERSION`: a `plasma5.desktop`
+  left behind by an older installation is skipped for a Plasma 6 session while `6.3.6` is accepted.
+  Without that variable — or when it is not a plain major number such as `6` — the first file that
+  carries any metadata wins. When no candidate matches, `plasmashell --version` is run and its last
+  space-separated token kept; only if that fails does the first skipped candidate serve as a
+  fallback. `<pkg base>` is `FF_PATH_PKG_BASE` — `/usr` normally, `/usr/local` on FreeBSD and
+  OpenBSD, `/usr/pkg` on NetBSD.
 - **GNOME and GNOME Classic** — asks the session bus for `org.gnome.Shell.ShellVersion` on
   `/org/gnome/Shell`, then runs `gnome-shell --version` and takes the last token. The D-Bus
   path is compiled out when `FF_HAVE_DBUS` is not defined. GNOME Classic is the same shell in

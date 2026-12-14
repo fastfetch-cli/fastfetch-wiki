@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `dns` |
-| Default order | 51 (only used by `--gen-config`) |
+| Default order | 510 (only used by `--gen-config`) |
 | Module source | `src/modules/dns/dns.c` |
 | Detection source | `src/detection/dns/` |
 

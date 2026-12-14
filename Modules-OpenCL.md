@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `opencl` |
-| Default order | 57 (only used by `--gen-config`) |
+| Default order | 570 (only used by `--gen-config`) |
 | Module source | `src/modules/opencl/opencl.c` |
 | Detection source | `src/detection/opencl/opencl.c` |
 

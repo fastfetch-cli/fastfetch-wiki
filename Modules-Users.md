@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `users` |
-| Default order | 58 (only used by `--gen-config`) |
+| Default order | 580 (only used by `--gen-config`) |
 | Module source | `src/modules/users/users.c` |
 | Detection source | `src/detection/users/` |
 

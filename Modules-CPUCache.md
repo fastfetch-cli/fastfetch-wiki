@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `cpucache` |
-| Default order | 34 (only used by `--gen-config`) |
+| Default order | 340 (only used by `--gen-config`) |
 | Module source | `src/modules/cpucache/cpucache.c` |
 | Detection source | `src/detection/cpucache/` |
 

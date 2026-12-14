@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `cursor` |
-| Default order | 27 (only used by `--gen-config`) |
+| Default order | 270 (only used by `--gen-config`) |
 | Module source | `src/modules/cursor/cursor.c` |
 | Detection source | `src/detection/cursor/` |
 

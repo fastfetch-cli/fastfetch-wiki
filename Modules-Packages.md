@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `packages` |
-| Default order | 14 (only used by `--gen-config`) |
+| Default order | 140 (only used by `--gen-config`) |
 | Module source | `src/modules/packages/packages.c` |
 | Detection source | `src/detection/packages/` |
 
@@ -237,8 +237,13 @@ The counting primitives are:
 | `ffPackagesGetNumElements(dir, isdir)` | directory listings, optionally counting only directories or only regular files |
 | `getNumStrings(file, needle)` | counting occurrences of a fixed string with `memmem()` |
 | `getSQLite3Int(db, query)` | a `count(*)` query through the dynamically loaded `libsqlite3` |
-| `getNumElementsBySuffix(dir, suffix)` | files ending in `.appimage` |
+| `getNumAppImages(dir)` | AppImages in `~/AppImages` and `~/Applications`, recognized by the `0x414901`/`0x414902` magic at offset 8 of the ELF identification rather than by the file name extension |
 | `countFilesRecursive(dir, filename)` | paludis, which counts `environment.bz2` files under `repositories` |
+
+The `appimage` count reads the magic instead of matching the `.appimage` extension, because the
+AppImage spec forbids relying on the extension and integration tools install them without one.
+Entries that are neither regular files nor symlinks are skipped, so a FIFO or a socket dropped into
+one of those directories cannot block the scan.
 
 `pacman` additionally reads `DBPath` and `RootDir` from `/etc/pacman.conf` so a relocated
 database is still found, and `pacmanBranch` comes from `Branch =` in `/etc/pacman-mirrors.conf`,

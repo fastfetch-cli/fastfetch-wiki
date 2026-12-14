@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `tpm` |
-| Default order | 70 (only used by `--gen-config`) |
+| Default order | 700 (only used by `--gen-config`) |
 | Module source | `src/modules/tpm/tpm.c` |
 | Detection source | `src/detection/tpm/` |
 

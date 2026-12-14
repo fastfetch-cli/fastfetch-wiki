@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `os` |
-| Default order | 3 (only used by `--gen-config`) |
+| Default order | 30 (only used by `--gen-config`) |
 | Module source | `src/modules/os/os.c` |
 | Detection source | `src/detection/os/` |
 

@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `host` |
-| Default order | 4 (only used by `--gen-config`) |
+| Default order | 40 (only used by `--gen-config`) |
 | Module source | `src/modules/host/host.c` |
 | Detection source | `src/detection/host/` |
 

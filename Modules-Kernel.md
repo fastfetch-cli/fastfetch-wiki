@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `kernel` |
-| Default order | 9 (only used by `--gen-config`) |
+| Default order | 90 (only used by `--gen-config`) |
 | Module source | `src/modules/kernel/kernel.c` |
 | Detection source | — (no detection layer) |
 

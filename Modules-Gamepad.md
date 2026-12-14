@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `gamepad` |
-| Default order | 63 (only used by `--gen-config`) |
+| Default order | 630 (only used by `--gen-config`) |
 | Module source | `src/modules/gamepad/gamepad.c` |
 | Detection source | `src/detection/gamepad/` |
 

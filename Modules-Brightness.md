@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `brightness` |
-| Default order | 18 (only used by `--gen-config`) |
+| Default order | 180 (only used by `--gen-config`) |
 | Module source | `src/modules/brightness/brightness.c` |
 | Detection source | `src/detection/brightness/` |
 

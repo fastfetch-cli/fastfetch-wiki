@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `top` |
-| Default order | 37 (only used by `--gen-config`) |
+| Default order | 370 (only used by `--gen-config`) |
 | Module source | `src/modules/top/top.c` |
 | Detection source | `src/detection/top/` |
 

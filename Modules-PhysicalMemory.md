@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `physicalmemory` |
-| Default order | 40 (only used by `--gen-config`) |
+| Default order | 400 (only used by `--gen-config`) |
 | Module source | `src/modules/physicalmemory/physicalmemory.c` |
 | Detection source | `src/detection/physicalmemory/` |
 
@@ -31,21 +31,24 @@ with the global `display.size` settings.
 
 | Platform | Implementation | Data source |
 |---|---|---|
-| Linux | `physicalmemory_linux.c` | SMBIOS type 17, "Memory Device" |
+| Linux | `physicalmemory_linux.c` + `physicalmemory_shared.c` | udev's DMI database (`/run/udev/data/+dmi:id`), falling back to SMBIOS type 17 |
 | Android | `physicalmemory_nosupport.c` | **Not supported** |
-| FreeBSD | `physicalmemory_linux.c` | SMBIOS |
-| NetBSD | `physicalmemory_linux.c` | SMBIOS |
-| OpenBSD | `physicalmemory_linux.c` | SMBIOS |
-| Solaris / illumos | `physicalmemory_linux.c` | SMBIOS |
-| Haiku | `physicalmemory_linux.c` | SMBIOS |
+| FreeBSD | `physicalmemory_shared.c` | SMBIOS |
+| NetBSD | `physicalmemory_shared.c` | SMBIOS |
+| OpenBSD | `physicalmemory_shared.c` | SMBIOS |
+| Solaris / illumos | `physicalmemory_shared.c` | SMBIOS |
+| Haiku | `physicalmemory_shared.c` | SMBIOS |
 | GNU/Hurd | `physicalmemory_nosupport.c` | **Not supported** |
 | macOS, Apple Silicon | `physicalmemory_apple.m` | IOKit `IODeviceTree:/chosen`, `system_profiler` as a fallback |
-| macOS, Intel | `physicalmemory_linux.c` | SMBIOS |
-| Windows | `physicalmemory_linux.c` | SMBIOS |
+| macOS, Intel | `physicalmemory_shared.c` | SMBIOS |
+| Windows | `physicalmemory_shared.c` | SMBIOS |
 
-`CMakeLists.txt` picks the macOS file by architecture: `physicalmemory_linux.c` when
-`CMAKE_SYSTEM_PROCESSOR` is `amd64`, and `physicalmemory_apple.m` otherwise. Android and GNU/Hurd
-are the two platforms without an implementation and report `Not supported on this platform`.
+`physicalmemory_shared.c` holds the SMBIOS type 17 reader and is the only implementation on the
+platforms whose firmware exposes SMBIOS. Linux links it too, but only as a fallback: the udev path
+runs first because `/sys/firmware/dmi/tables/DMI` and `/dev/mem` are root-only while the udev
+database is world readable. `CMakeLists.txt` picks the macOS file by architecture — the shared
+reader when `CMAKE_SYSTEM_PROCESSOR` is `amd64`, `physicalmemory_apple.m` otherwise. Android and
+GNU/Hurd are the two platforms without an implementation and report `Not supported on this platform`.
 
 ## Configuration
 
@@ -60,8 +63,8 @@ are the two platforms without an implementation and report `Not supported on thi
 | `format` | string | – | Custom output format (see below). |
 | `condition` | object | – | Show the module only if the conditions match. |
 
-`showEmptySlots` is only meaningful for the SMBIOS-based implementations, because those are the only
-ones that can see an empty slot at all.
+`showEmptySlots` is only meaningful where empty slots can be seen at all: the Linux udev database
+reports them (`PRESENT=0` or `SIZE=0`) and so does SMBIOS, while the Apple Silicon path has no slots.
 
 ## Format string
 
@@ -153,11 +156,19 @@ failure the object is `{ "type": "PhysicalMemory", "error": "…" }` with no `re
 - **A rated speed of `0` does not mean the slot is empty.** `maxSpeed` stays `0` whenever the
   firmware does not report one, which is the normal case on Apple Silicon and for soldered memory
   generally. Only `installed` and `size` say whether a module is present.
-- **A slot can be `installed: true` with a size of `0`.** SMBIOS uses `0xFFFF` in the `Size` field
-  to mean "size unknown", and the code leaves the size at `0` in that case instead of falling back
-  to `ExtendedSize`. Such a slot prints `0 B - <type> (<vendor>)` and appears in JSON as
-  `{ "installed": true, "size": 0 }` — which is a different thing from an empty slot, where
+- **A slot can be `installed: true` with a size of `0`.** On the SMBIOS path, SMBIOS uses `0xFFFF` in
+  the `Size` field to mean "size unknown", and the code leaves the size at `0` in that case instead
+  of falling back to `ExtendedSize`. Such a slot prints `0 B - <type> (<vendor>)` and appears in JSON
+  as `{ "installed": true, "size": 0 }` — which is a different thing from an empty slot, where
   `installed` is `false`.
+- **On Linux a slot the udev database cannot size is dropped, not shown as `0 B`.** The udev path
+  keeps a slot only when systemd wrote a `SIZE` property for it, so an undecodable record disappears
+  from the list entirely — the module can report fewer slots than the board has. Because the database
+  is authoritative, the SMBIOS fallback does not bring it back.
+- **The udev database is only as fresh as the last coldplug.** `/run/udev/data/+dmi:id` is generated
+  by `systemd-udevd` at boot (or by `udevadm trigger --subsystem-match=dmi`), so a database written
+  before a hardware change keeps reporting the old slot layout, and there is no way for the module to
+  notice.
 - **The macOS fallback spawns `system_profiler`.** If the IOKit lookup fails, the module runs
   `system_profiler SPMemoryDataType -xml -detailLevel full` and parses its plist. That is a process
   launch plus a plist parse, so it is far slower than every other path and it re-runs on every
@@ -175,10 +186,36 @@ failure the object is `{ "type": "PhysicalMemory", "error": "…" }` with no `re
 `ffDetectPhysicalMemory()` into a fresh list and free the six string buffers of every device
 afterwards. Nothing is cached, so `--dynamic-interval` re-reads the firmware every round.
 
-### Linux, the BSDs, Solaris, Haiku, Windows and Intel macOS
+### Linux
 
-All of these share `physicalmemory_linux.c`, which walks SMBIOS type 17 records between the first
-Memory Device entry and the end-of-table entry. Each record yields a device:
+systemd 248 and later decode SMBIOS type 16 and 17 into udev properties of the `dmi:id` device, and
+that database — `/run/udev/data/+dmi:id`, world readable — is read first. Each line looks like
+`E:MEMORY_DEVICE_<n>_<FIELD>=<value>`, where `<n>` is the slot index, so a slot's fields are written
+straight into the result entry at that index. The recognised fields are `SIZE` (bytes), `PRESENT`,
+`TOTAL_WIDTH`, `DATA_WIDTH`, `SPEED_MTS`, `CONFIGURED_SPEED_MTS`, `FORM_FACTOR`, `BANK_LOCATOR`,
+`LOCATOR`, `TYPE`, `MANUFACTURER`, `SERIAL_NUMBER` and `PART_NUMBER`.
+
+The database is **authoritative**: the moment any `MEMORY_DEVICE_*` line appears, SMBIOS is not
+consulted at all, even if every slot is then filtered out or every value turns out to be a
+placeholder. Only a database with no memory-device line at all falls back to SMBIOS.
+
+Values are cleaned before use: udev hex-escapes characters that are not allowed in a property
+(`\xHH`) and the escapes are decoded, `<OUT OF SPEC>` is cleared, and the same firmware-placeholder
+filter the SMBIOS path uses (`Unknown`, `0x0000…`) is applied. `BANK_LOCATOR` and `LOCATOR` are
+joined with `/` in whichever order they arrive. `ecc` is `TOTAL_WIDTH > DATA_WIDTH`, and only when
+both are present and non-zero.
+
+A slot is kept only when a `SIZE` line was seen for it. `SIZE=0` and `PRESENT=0` are a different
+case: such a slot is kept, marked not installed, has its type forced to `Empty`, both speeds zeroed
+and its vendor, serial and part number cleared, and is then hidden unless `showEmptySlots` is on. A
+slot the database describes without any `SIZE` — systemd could not decode the record — is dropped
+instead of being reported with a size of `0`.
+
+### The SMBIOS path
+
+`physicalmemory_shared.c` walks SMBIOS type 17 records between the first Memory Device entry and the
+end-of-table entry. It backs every SMBIOS platform directly and Linux as a fallback. Each record
+yields a device:
 
 - `Size` is in MiB, or in KiB when bit 15 is set, and the `0x7FFF` sentinel means "use the 32-bit
   `ExtendedSize` field, in MiB". The `0xFFFF` sentinel — "unknown size" — leaves the size at `0`

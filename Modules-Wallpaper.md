@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `wallpaper` |
-| Default order | 28 (only used by `--gen-config`) |
+| Default order | 280 (only used by `--gen-config`) |
 | Module source | `src/modules/wallpaper/wallpaper.c` |
 | Detection source | `src/detection/wallpaper/` |
 

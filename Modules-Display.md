@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `display` |
-| Default order | 17 (only used by `--gen-config`) |
+| Default order | 170 (only used by `--gen-config`) |
 | Module source | `src/modules/display/display.c` |
 | Detection source | `src/detection/displayserver/` |
 

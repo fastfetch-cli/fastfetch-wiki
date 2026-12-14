@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `colors` |
-| Default order | 73 — only used by `--gen-config` |
+| Default order | 730 — only used by `--gen-config` |
 | Module source | `src/modules/colors/colors.c` |
 | Detection source | — |
 
@@ -60,7 +60,7 @@ bright half, because the Linux console needs blink enabled for a light backgroun
 | `keyColor` | color | – | Overrides `display.color.keys` |
 | `keyIcon` | string | – | Used when `display.key.type` includes the icon bit |
 | `keyWidth` | integer | – | Overrides `display.key.width` |
-| `condition` | object | – | See [Global](Modules-Global#condition-in-practice) |
+| `condition` | object | – | See [Global](Modules#condition-in-practice) |
 
 `symbol` decides which of two code paths runs, and the two paths do not share options:
 

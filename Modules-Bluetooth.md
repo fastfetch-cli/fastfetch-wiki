@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `bluetooth` |
-| Default order | 59 (only used by `--gen-config`) |
+| Default order | 590 (only used by `--gen-config`) |
 | Module source | `src/modules/bluetooth/bluetooth.c` |
 | Detection source | `src/detection/bluetooth/` |
 

@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `opengl` |
-| Default order | 56 (only used by `--gen-config`) |
+| Default order | 560 (only used by `--gen-config`) |
 | Module source | `src/modules/opengl/opengl.c` |
 | Detection source | `src/detection/opengl/` |
 

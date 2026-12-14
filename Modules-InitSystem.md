@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Module type | `initsystem` |
-| Default order | 10 (only used by `--gen-config`) |
+| Default order | 100 (only used by `--gen-config`) |
 | Module source | `src/modules/initsystem/initsystem.c` |
 | Detection source | `src/detection/initsystem/` |
 
