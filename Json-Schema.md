@@ -784,354 +784,372 @@
         - [5.1.2.43.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Monitor > outputColor`](#modules_items_anyOf_i1_oneOf_i42_outputColor)
         - [5.1.2.43.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Monitor > format`](#modules_items_anyOf_i1_oneOf_i42_format)
         - [5.1.2.43.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Monitor > condition`](#modules_items_anyOf_i1_oneOf_i42_condition)
-      - [5.1.2.44. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO`](#modules_items_anyOf_i1_oneOf_i43)
-        - [5.1.2.44.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > type`](#modules_items_anyOf_i1_oneOf_i43_type)
-        - [5.1.2.44.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > namePrefix`](#modules_items_anyOf_i1_oneOf_i43_namePrefix)
-        - [5.1.2.44.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > defaultRouteOnly`](#modules_items_anyOf_i1_oneOf_i43_defaultRouteOnly)
-        - [5.1.2.44.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > detectTotal`](#modules_items_anyOf_i1_oneOf_i43_detectTotal)
-        - [5.1.2.44.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > waitTime`](#modules_items_anyOf_i1_oneOf_i43_waitTime)
-        - [5.1.2.44.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > key`](#modules_items_anyOf_i1_oneOf_i43_key)
-        - [5.1.2.44.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > keyColor`](#modules_items_anyOf_i1_oneOf_i43_keyColor)
-        - [5.1.2.44.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > keyIcon`](#modules_items_anyOf_i1_oneOf_i43_keyIcon)
-        - [5.1.2.44.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > keyWidth`](#modules_items_anyOf_i1_oneOf_i43_keyWidth)
-        - [5.1.2.44.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > outputColor`](#modules_items_anyOf_i1_oneOf_i43_outputColor)
-        - [5.1.2.44.11. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > format`](#modules_items_anyOf_i1_oneOf_i43_format)
-        - [5.1.2.44.12. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > condition`](#modules_items_anyOf_i1_oneOf_i43_condition)
-      - [5.1.2.45. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL`](#modules_items_anyOf_i1_oneOf_i44)
-        - [5.1.2.45.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > type`](#modules_items_anyOf_i1_oneOf_i44_type)
-        - [5.1.2.45.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > key`](#modules_items_anyOf_i1_oneOf_i44_key)
-        - [5.1.2.45.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > keyColor`](#modules_items_anyOf_i1_oneOf_i44_keyColor)
-        - [5.1.2.45.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > keyIcon`](#modules_items_anyOf_i1_oneOf_i44_keyIcon)
-        - [5.1.2.45.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > keyWidth`](#modules_items_anyOf_i1_oneOf_i44_keyWidth)
-        - [5.1.2.45.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > outputColor`](#modules_items_anyOf_i1_oneOf_i44_outputColor)
-        - [5.1.2.45.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > format`](#modules_items_anyOf_i1_oneOf_i44_format)
-        - [5.1.2.45.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > condition`](#modules_items_anyOf_i1_oneOf_i44_condition)
-      - [5.1.2.46. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL`](#modules_items_anyOf_i1_oneOf_i45)
-        - [5.1.2.46.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > type`](#modules_items_anyOf_i1_oneOf_i45_type)
-        - [5.1.2.46.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > library`](#modules_items_anyOf_i1_oneOf_i45_library)
-          - [5.1.2.46.2.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > library > oneOf > item 0`](#modules_items_anyOf_i1_oneOf_i45_library_oneOf_i0)
-          - [5.1.2.46.2.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > library > oneOf > item 1`](#modules_items_anyOf_i1_oneOf_i45_library_oneOf_i1)
-          - [5.1.2.46.2.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > library > oneOf > item 2`](#modules_items_anyOf_i1_oneOf_i45_library_oneOf_i2)
-        - [5.1.2.46.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > key`](#modules_items_anyOf_i1_oneOf_i45_key)
-        - [5.1.2.46.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > keyColor`](#modules_items_anyOf_i1_oneOf_i45_keyColor)
-        - [5.1.2.46.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > keyIcon`](#modules_items_anyOf_i1_oneOf_i45_keyIcon)
-        - [5.1.2.46.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > keyWidth`](#modules_items_anyOf_i1_oneOf_i45_keyWidth)
-        - [5.1.2.46.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > outputColor`](#modules_items_anyOf_i1_oneOf_i45_outputColor)
-        - [5.1.2.46.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > format`](#modules_items_anyOf_i1_oneOf_i45_format)
-        - [5.1.2.46.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > condition`](#modules_items_anyOf_i1_oneOf_i45_condition)
-      - [5.1.2.47. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System`](#modules_items_anyOf_i1_oneOf_i46)
-        - [5.1.2.47.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > type`](#modules_items_anyOf_i1_oneOf_i46_type)
-        - [5.1.2.47.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > key`](#modules_items_anyOf_i1_oneOf_i46_key)
-        - [5.1.2.47.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > keyColor`](#modules_items_anyOf_i1_oneOf_i46_keyColor)
-        - [5.1.2.47.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > keyIcon`](#modules_items_anyOf_i1_oneOf_i46_keyIcon)
-        - [5.1.2.47.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > keyWidth`](#modules_items_anyOf_i1_oneOf_i46_keyWidth)
-        - [5.1.2.47.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > outputColor`](#modules_items_anyOf_i1_oneOf_i46_outputColor)
-        - [5.1.2.47.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > format`](#modules_items_anyOf_i1_oneOf_i46_format)
-        - [5.1.2.47.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > condition`](#modules_items_anyOf_i1_oneOf_i46_condition)
-      - [5.1.2.48. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages`](#modules_items_anyOf_i1_oneOf_i47)
-        - [5.1.2.48.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > type`](#modules_items_anyOf_i1_oneOf_i47_type)
-        - [5.1.2.48.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > disabled`](#modules_items_anyOf_i1_oneOf_i47_disabled)
-          - [5.1.2.48.2.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > disabled > oneOf > item 0`](#modules_items_anyOf_i1_oneOf_i47_disabled_oneOf_i0)
-            - [5.1.2.48.2.1.1. JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > disabled > oneOf > item 0 > item 0 items](#modules_items_anyOf_i1_oneOf_i47_disabled_oneOf_i0_items)
-          - [5.1.2.48.2.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > disabled > oneOf > item 1`](#modules_items_anyOf_i1_oneOf_i47_disabled_oneOf_i1)
-        - [5.1.2.48.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > combined`](#modules_items_anyOf_i1_oneOf_i47_combined)
-        - [5.1.2.48.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > key`](#modules_items_anyOf_i1_oneOf_i47_key)
-        - [5.1.2.48.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > keyColor`](#modules_items_anyOf_i1_oneOf_i47_keyColor)
-        - [5.1.2.48.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > keyIcon`](#modules_items_anyOf_i1_oneOf_i47_keyIcon)
-        - [5.1.2.48.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > keyWidth`](#modules_items_anyOf_i1_oneOf_i47_keyWidth)
-        - [5.1.2.48.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > outputColor`](#modules_items_anyOf_i1_oneOf_i47_outputColor)
-        - [5.1.2.48.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > format`](#modules_items_anyOf_i1_oneOf_i47_format)
-        - [5.1.2.48.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > condition`](#modules_items_anyOf_i1_oneOf_i47_condition)
-      - [5.1.2.49. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk`](#modules_items_anyOf_i1_oneOf_i48)
-        - [5.1.2.49.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > type`](#modules_items_anyOf_i1_oneOf_i48_type)
-        - [5.1.2.49.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > namePrefix`](#modules_items_anyOf_i1_oneOf_i48_namePrefix)
-        - [5.1.2.49.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > hideVirtual`](#modules_items_anyOf_i1_oneOf_i48_hideVirtual)
-        - [5.1.2.49.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > hideUnused`](#modules_items_anyOf_i1_oneOf_i48_hideUnused)
-        - [5.1.2.49.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > temp`](#modules_items_anyOf_i1_oneOf_i48_temp)
-        - [5.1.2.49.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > health`](#modules_items_anyOf_i1_oneOf_i48_health)
-        - [5.1.2.49.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > percent`](#modules_items_anyOf_i1_oneOf_i48_percent)
-        - [5.1.2.49.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > key`](#modules_items_anyOf_i1_oneOf_i48_key)
-        - [5.1.2.49.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > keyColor`](#modules_items_anyOf_i1_oneOf_i48_keyColor)
-        - [5.1.2.49.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > keyIcon`](#modules_items_anyOf_i1_oneOf_i48_keyIcon)
-        - [5.1.2.49.11. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > keyWidth`](#modules_items_anyOf_i1_oneOf_i48_keyWidth)
-        - [5.1.2.49.12. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > outputColor`](#modules_items_anyOf_i1_oneOf_i48_outputColor)
-        - [5.1.2.49.13. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > format`](#modules_items_anyOf_i1_oneOf_i48_format)
-        - [5.1.2.49.14. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > condition`](#modules_items_anyOf_i1_oneOf_i48_condition)
-      - [5.1.2.50. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory`](#modules_items_anyOf_i1_oneOf_i49)
-        - [5.1.2.50.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > type`](#modules_items_anyOf_i1_oneOf_i49_type)
-        - [5.1.2.50.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > showEmptySlots`](#modules_items_anyOf_i1_oneOf_i49_showEmptySlots)
-        - [5.1.2.50.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > key`](#modules_items_anyOf_i1_oneOf_i49_key)
-        - [5.1.2.50.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > keyColor`](#modules_items_anyOf_i1_oneOf_i49_keyColor)
-        - [5.1.2.50.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > keyIcon`](#modules_items_anyOf_i1_oneOf_i49_keyIcon)
-        - [5.1.2.50.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > keyWidth`](#modules_items_anyOf_i1_oneOf_i49_keyWidth)
-        - [5.1.2.50.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > outputColor`](#modules_items_anyOf_i1_oneOf_i49_outputColor)
-        - [5.1.2.50.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > format`](#modules_items_anyOf_i1_oneOf_i49_format)
-        - [5.1.2.50.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > condition`](#modules_items_anyOf_i1_oneOf_i49_condition)
-      - [5.1.2.51. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player`](#modules_items_anyOf_i1_oneOf_i50)
-        - [5.1.2.51.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > type`](#modules_items_anyOf_i1_oneOf_i50_type)
-        - [5.1.2.51.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > key`](#modules_items_anyOf_i1_oneOf_i50_key)
-        - [5.1.2.51.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > keyColor`](#modules_items_anyOf_i1_oneOf_i50_keyColor)
-        - [5.1.2.51.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > keyIcon`](#modules_items_anyOf_i1_oneOf_i50_keyIcon)
-        - [5.1.2.51.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > keyWidth`](#modules_items_anyOf_i1_oneOf_i50_keyWidth)
-        - [5.1.2.51.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > outputColor`](#modules_items_anyOf_i1_oneOf_i50_outputColor)
-        - [5.1.2.51.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > format`](#modules_items_anyOf_i1_oneOf_i50_format)
-        - [5.1.2.51.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > condition`](#modules_items_anyOf_i1_oneOf_i50_condition)
-      - [5.1.2.52. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter`](#modules_items_anyOf_i1_oneOf_i51)
-        - [5.1.2.52.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > type`](#modules_items_anyOf_i1_oneOf_i51_type)
-        - [5.1.2.52.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > key`](#modules_items_anyOf_i1_oneOf_i51_key)
-        - [5.1.2.52.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > keyColor`](#modules_items_anyOf_i1_oneOf_i51_keyColor)
-        - [5.1.2.52.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > keyIcon`](#modules_items_anyOf_i1_oneOf_i51_keyIcon)
-        - [5.1.2.52.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > keyWidth`](#modules_items_anyOf_i1_oneOf_i51_keyWidth)
-        - [5.1.2.52.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > outputColor`](#modules_items_anyOf_i1_oneOf_i51_outputColor)
-        - [5.1.2.52.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > format`](#modules_items_anyOf_i1_oneOf_i51_format)
-        - [5.1.2.52.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > condition`](#modules_items_anyOf_i1_oneOf_i51_condition)
-      - [5.1.2.53. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes`](#modules_items_anyOf_i1_oneOf_i52)
-        - [5.1.2.53.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > type`](#modules_items_anyOf_i1_oneOf_i52_type)
-        - [5.1.2.53.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > countKprocs`](#modules_items_anyOf_i1_oneOf_i52_countKprocs)
-        - [5.1.2.53.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > key`](#modules_items_anyOf_i1_oneOf_i52_key)
-        - [5.1.2.53.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > keyColor`](#modules_items_anyOf_i1_oneOf_i52_keyColor)
-        - [5.1.2.53.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > keyIcon`](#modules_items_anyOf_i1_oneOf_i52_keyIcon)
-        - [5.1.2.53.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > keyWidth`](#modules_items_anyOf_i1_oneOf_i52_keyWidth)
-        - [5.1.2.53.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > outputColor`](#modules_items_anyOf_i1_oneOf_i52_outputColor)
-        - [5.1.2.53.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > format`](#modules_items_anyOf_i1_oneOf_i52_format)
-        - [5.1.2.53.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > condition`](#modules_items_anyOf_i1_oneOf_i52_condition)
-      - [5.1.2.54. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP`](#modules_items_anyOf_i1_oneOf_i53)
-        - [5.1.2.54.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > type`](#modules_items_anyOf_i1_oneOf_i53_type)
-        - [5.1.2.54.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > url`](#modules_items_anyOf_i1_oneOf_i53_url)
-        - [5.1.2.54.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > timeout`](#modules_items_anyOf_i1_oneOf_i53_timeout)
-        - [5.1.2.54.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > ipv6`](#modules_items_anyOf_i1_oneOf_i53_ipv6)
-        - [5.1.2.54.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > key`](#modules_items_anyOf_i1_oneOf_i53_key)
-        - [5.1.2.54.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > keyColor`](#modules_items_anyOf_i1_oneOf_i53_keyColor)
-        - [5.1.2.54.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > keyIcon`](#modules_items_anyOf_i1_oneOf_i53_keyIcon)
-        - [5.1.2.54.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > keyWidth`](#modules_items_anyOf_i1_oneOf_i53_keyWidth)
-        - [5.1.2.54.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > outputColor`](#modules_items_anyOf_i1_oneOf_i53_outputColor)
-        - [5.1.2.54.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > format`](#modules_items_anyOf_i1_oneOf_i53_format)
-        - [5.1.2.54.11. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > condition`](#modules_items_anyOf_i1_oneOf_i53_condition)
-      - [5.1.2.55. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator`](#modules_items_anyOf_i1_oneOf_i54)
-        - [5.1.2.55.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator > type`](#modules_items_anyOf_i1_oneOf_i54_type)
-        - [5.1.2.55.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator > string`](#modules_items_anyOf_i1_oneOf_i54_string)
-        - [5.1.2.55.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator > outputColor`](#modules_items_anyOf_i1_oneOf_i54_outputColor)
-        - [5.1.2.55.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator > times`](#modules_items_anyOf_i1_oneOf_i54_times)
-        - [5.1.2.55.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator > condition`](#modules_items_anyOf_i1_oneOf_i54_condition)
-      - [5.1.2.56. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell`](#modules_items_anyOf_i1_oneOf_i55)
-        - [5.1.2.56.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > type`](#modules_items_anyOf_i1_oneOf_i55_type)
-        - [5.1.2.56.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > key`](#modules_items_anyOf_i1_oneOf_i55_key)
-        - [5.1.2.56.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > keyColor`](#modules_items_anyOf_i1_oneOf_i55_keyColor)
-        - [5.1.2.56.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > keyIcon`](#modules_items_anyOf_i1_oneOf_i55_keyIcon)
-        - [5.1.2.56.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > keyWidth`](#modules_items_anyOf_i1_oneOf_i55_keyWidth)
-        - [5.1.2.56.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > outputColor`](#modules_items_anyOf_i1_oneOf_i55_outputColor)
-        - [5.1.2.56.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > format`](#modules_items_anyOf_i1_oneOf_i55_format)
-        - [5.1.2.56.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > condition`](#modules_items_anyOf_i1_oneOf_i55_condition)
-      - [5.1.2.57. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound`](#modules_items_anyOf_i1_oneOf_i56)
-        - [5.1.2.57.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > type`](#modules_items_anyOf_i1_oneOf_i56_type)
-        - [5.1.2.57.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > soundType`](#modules_items_anyOf_i1_oneOf_i56_soundType)
-          - [5.1.2.57.2.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > soundType > oneOf > item 0`](#modules_items_anyOf_i1_oneOf_i56_soundType_oneOf_i0)
-          - [5.1.2.57.2.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > soundType > oneOf > item 1`](#modules_items_anyOf_i1_oneOf_i56_soundType_oneOf_i1)
-          - [5.1.2.57.2.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > soundType > oneOf > item 2`](#modules_items_anyOf_i1_oneOf_i56_soundType_oneOf_i2)
-        - [5.1.2.57.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > percent`](#modules_items_anyOf_i1_oneOf_i56_percent)
-        - [5.1.2.57.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > key`](#modules_items_anyOf_i1_oneOf_i56_key)
-        - [5.1.2.57.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > keyColor`](#modules_items_anyOf_i1_oneOf_i56_keyColor)
-        - [5.1.2.57.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > keyIcon`](#modules_items_anyOf_i1_oneOf_i56_keyIcon)
-        - [5.1.2.57.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > keyWidth`](#modules_items_anyOf_i1_oneOf_i56_keyWidth)
-        - [5.1.2.57.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > outputColor`](#modules_items_anyOf_i1_oneOf_i56_outputColor)
-        - [5.1.2.57.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > format`](#modules_items_anyOf_i1_oneOf_i56_format)
-        - [5.1.2.57.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > condition`](#modules_items_anyOf_i1_oneOf_i56_condition)
-      - [5.1.2.58. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap`](#modules_items_anyOf_i1_oneOf_i57)
-        - [5.1.2.58.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > type`](#modules_items_anyOf_i1_oneOf_i57_type)
-        - [5.1.2.58.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > separate`](#modules_items_anyOf_i1_oneOf_i57_separate)
-        - [5.1.2.58.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > percent`](#modules_items_anyOf_i1_oneOf_i57_percent)
-        - [5.1.2.58.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > key`](#modules_items_anyOf_i1_oneOf_i57_key)
-        - [5.1.2.58.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > keyColor`](#modules_items_anyOf_i1_oneOf_i57_keyColor)
-        - [5.1.2.58.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > keyIcon`](#modules_items_anyOf_i1_oneOf_i57_keyIcon)
-        - [5.1.2.58.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > keyWidth`](#modules_items_anyOf_i1_oneOf_i57_keyWidth)
-        - [5.1.2.58.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > outputColor`](#modules_items_anyOf_i1_oneOf_i57_outputColor)
-        - [5.1.2.58.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > format`](#modules_items_anyOf_i1_oneOf_i57_format)
-        - [5.1.2.58.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > condition`](#modules_items_anyOf_i1_oneOf_i57_condition)
-      - [5.1.2.59. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal`](#modules_items_anyOf_i1_oneOf_i58)
-        - [5.1.2.59.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > type`](#modules_items_anyOf_i1_oneOf_i58_type)
-        - [5.1.2.59.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > key`](#modules_items_anyOf_i1_oneOf_i58_key)
-        - [5.1.2.59.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > keyColor`](#modules_items_anyOf_i1_oneOf_i58_keyColor)
-        - [5.1.2.59.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > keyIcon`](#modules_items_anyOf_i1_oneOf_i58_keyIcon)
-        - [5.1.2.59.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > keyWidth`](#modules_items_anyOf_i1_oneOf_i58_keyWidth)
-        - [5.1.2.59.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > outputColor`](#modules_items_anyOf_i1_oneOf_i58_outputColor)
-        - [5.1.2.59.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > format`](#modules_items_anyOf_i1_oneOf_i58_format)
-        - [5.1.2.59.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > condition`](#modules_items_anyOf_i1_oneOf_i58_condition)
-      - [5.1.2.60. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font`](#modules_items_anyOf_i1_oneOf_i59)
-        - [5.1.2.60.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > type`](#modules_items_anyOf_i1_oneOf_i59_type)
-        - [5.1.2.60.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > key`](#modules_items_anyOf_i1_oneOf_i59_key)
-        - [5.1.2.60.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > keyColor`](#modules_items_anyOf_i1_oneOf_i59_keyColor)
-        - [5.1.2.60.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > keyIcon`](#modules_items_anyOf_i1_oneOf_i59_keyIcon)
-        - [5.1.2.60.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > keyWidth`](#modules_items_anyOf_i1_oneOf_i59_keyWidth)
-        - [5.1.2.60.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > outputColor`](#modules_items_anyOf_i1_oneOf_i59_outputColor)
-        - [5.1.2.60.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > format`](#modules_items_anyOf_i1_oneOf_i59_format)
-        - [5.1.2.60.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > condition`](#modules_items_anyOf_i1_oneOf_i59_condition)
-      - [5.1.2.61. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size`](#modules_items_anyOf_i1_oneOf_i60)
-        - [5.1.2.61.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > type`](#modules_items_anyOf_i1_oneOf_i60_type)
-        - [5.1.2.61.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > key`](#modules_items_anyOf_i1_oneOf_i60_key)
-        - [5.1.2.61.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > keyColor`](#modules_items_anyOf_i1_oneOf_i60_keyColor)
-        - [5.1.2.61.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > keyIcon`](#modules_items_anyOf_i1_oneOf_i60_keyIcon)
-        - [5.1.2.61.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > keyWidth`](#modules_items_anyOf_i1_oneOf_i60_keyWidth)
-        - [5.1.2.61.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > outputColor`](#modules_items_anyOf_i1_oneOf_i60_outputColor)
-        - [5.1.2.61.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > format`](#modules_items_anyOf_i1_oneOf_i60_format)
-        - [5.1.2.61.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > condition`](#modules_items_anyOf_i1_oneOf_i60_condition)
-      - [5.1.2.62. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme`](#modules_items_anyOf_i1_oneOf_i61)
-        - [5.1.2.62.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > type`](#modules_items_anyOf_i1_oneOf_i61_type)
-        - [5.1.2.62.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > key`](#modules_items_anyOf_i1_oneOf_i61_key)
-        - [5.1.2.62.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > keyColor`](#modules_items_anyOf_i1_oneOf_i61_keyColor)
-        - [5.1.2.62.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > keyIcon`](#modules_items_anyOf_i1_oneOf_i61_keyIcon)
-        - [5.1.2.62.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > keyWidth`](#modules_items_anyOf_i1_oneOf_i61_keyWidth)
-        - [5.1.2.62.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > outputColor`](#modules_items_anyOf_i1_oneOf_i61_outputColor)
-        - [5.1.2.62.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > format`](#modules_items_anyOf_i1_oneOf_i61_format)
-        - [5.1.2.62.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > condition`](#modules_items_anyOf_i1_oneOf_i61_condition)
-      - [5.1.2.63. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme`](#modules_items_anyOf_i1_oneOf_i62)
-        - [5.1.2.63.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > type`](#modules_items_anyOf_i1_oneOf_i62_type)
-        - [5.1.2.63.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > key`](#modules_items_anyOf_i1_oneOf_i62_key)
-        - [5.1.2.63.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > keyColor`](#modules_items_anyOf_i1_oneOf_i62_keyColor)
-        - [5.1.2.63.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > keyIcon`](#modules_items_anyOf_i1_oneOf_i62_keyIcon)
-        - [5.1.2.63.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > keyWidth`](#modules_items_anyOf_i1_oneOf_i62_keyWidth)
-        - [5.1.2.63.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > outputColor`](#modules_items_anyOf_i1_oneOf_i62_outputColor)
-        - [5.1.2.63.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > format`](#modules_items_anyOf_i1_oneOf_i62_format)
-        - [5.1.2.63.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > condition`](#modules_items_anyOf_i1_oneOf_i62_condition)
-      - [5.1.2.64. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title`](#modules_items_anyOf_i1_oneOf_i63)
-        - [5.1.2.64.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > type`](#modules_items_anyOf_i1_oneOf_i63_type)
-        - [5.1.2.64.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > fqdn`](#modules_items_anyOf_i1_oneOf_i63_fqdn)
-        - [5.1.2.64.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > color`](#modules_items_anyOf_i1_oneOf_i63_color)
-          - [5.1.2.64.3.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > color > user`](#modules_items_anyOf_i1_oneOf_i63_color_user)
-          - [5.1.2.64.3.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > color > at`](#modules_items_anyOf_i1_oneOf_i63_color_at)
-          - [5.1.2.64.3.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > color > host`](#modules_items_anyOf_i1_oneOf_i63_color_host)
-        - [5.1.2.64.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > key`](#modules_items_anyOf_i1_oneOf_i63_key)
-        - [5.1.2.64.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > keyColor`](#modules_items_anyOf_i1_oneOf_i63_keyColor)
-        - [5.1.2.64.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > keyIcon`](#modules_items_anyOf_i1_oneOf_i63_keyIcon)
-        - [5.1.2.64.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > keyWidth`](#modules_items_anyOf_i1_oneOf_i63_keyWidth)
-        - [5.1.2.64.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > outputColor`](#modules_items_anyOf_i1_oneOf_i63_outputColor)
-        - [5.1.2.64.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > format`](#modules_items_anyOf_i1_oneOf_i63_format)
-        - [5.1.2.64.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > condition`](#modules_items_anyOf_i1_oneOf_i63_condition)
-      - [5.1.2.65. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top`](#modules_items_anyOf_i1_oneOf_i64)
-        - [5.1.2.65.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > type`](#modules_items_anyOf_i1_oneOf_i64_type)
-        - [5.1.2.65.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > sort`](#modules_items_anyOf_i1_oneOf_i64_sort)
-        - [5.1.2.65.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > showTypes`](#modules_items_anyOf_i1_oneOf_i64_showTypes)
-          - [5.1.2.65.3.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > showTypes > oneOf > item 0`](#modules_items_anyOf_i1_oneOf_i64_showTypes_oneOf_i0)
-          - [5.1.2.65.3.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > showTypes > oneOf > item 1`](#modules_items_anyOf_i1_oneOf_i64_showTypes_oneOf_i1)
-            - [5.1.2.65.3.2.1. JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > showTypes > oneOf > item 1 > item 1 items](#modules_items_anyOf_i1_oneOf_i64_showTypes_oneOf_i1_items)
-        - [5.1.2.65.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > processes`](#modules_items_anyOf_i1_oneOf_i64_processes)
-        - [5.1.2.65.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > waitTime`](#modules_items_anyOf_i1_oneOf_i64_waitTime)
-        - [5.1.2.65.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > compact`](#modules_items_anyOf_i1_oneOf_i64_compact)
-        - [5.1.2.65.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > percent`](#modules_items_anyOf_i1_oneOf_i64_percent)
-        - [5.1.2.65.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > key`](#modules_items_anyOf_i1_oneOf_i64_key)
-        - [5.1.2.65.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > keyColor`](#modules_items_anyOf_i1_oneOf_i64_keyColor)
-        - [5.1.2.65.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > keyIcon`](#modules_items_anyOf_i1_oneOf_i64_keyIcon)
-        - [5.1.2.65.11. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > keyWidth`](#modules_items_anyOf_i1_oneOf_i64_keyWidth)
-        - [5.1.2.65.12. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > outputColor`](#modules_items_anyOf_i1_oneOf_i64_outputColor)
-        - [5.1.2.65.13. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > format`](#modules_items_anyOf_i1_oneOf_i64_format)
-        - [5.1.2.65.14. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > condition`](#modules_items_anyOf_i1_oneOf_i64_condition)
-      - [5.1.2.66. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM`](#modules_items_anyOf_i1_oneOf_i65)
-        - [5.1.2.66.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > type`](#modules_items_anyOf_i1_oneOf_i65_type)
-        - [5.1.2.66.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > key`](#modules_items_anyOf_i1_oneOf_i65_key)
-        - [5.1.2.66.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > keyColor`](#modules_items_anyOf_i1_oneOf_i65_keyColor)
-        - [5.1.2.66.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > keyIcon`](#modules_items_anyOf_i1_oneOf_i65_keyIcon)
-        - [5.1.2.66.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > keyWidth`](#modules_items_anyOf_i1_oneOf_i65_keyWidth)
-        - [5.1.2.66.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > outputColor`](#modules_items_anyOf_i1_oneOf_i65_outputColor)
-        - [5.1.2.66.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > format`](#modules_items_anyOf_i1_oneOf_i65_format)
-        - [5.1.2.66.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > condition`](#modules_items_anyOf_i1_oneOf_i65_condition)
-      - [5.1.2.67. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users`](#modules_items_anyOf_i1_oneOf_i66)
-        - [5.1.2.67.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > type`](#modules_items_anyOf_i1_oneOf_i66_type)
-        - [5.1.2.67.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > compact`](#modules_items_anyOf_i1_oneOf_i66_compact)
-        - [5.1.2.67.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > myselfOnly`](#modules_items_anyOf_i1_oneOf_i66_myselfOnly)
-        - [5.1.2.67.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > key`](#modules_items_anyOf_i1_oneOf_i66_key)
-        - [5.1.2.67.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > keyColor`](#modules_items_anyOf_i1_oneOf_i66_keyColor)
-        - [5.1.2.67.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > keyIcon`](#modules_items_anyOf_i1_oneOf_i66_keyIcon)
-        - [5.1.2.67.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > keyWidth`](#modules_items_anyOf_i1_oneOf_i66_keyWidth)
-        - [5.1.2.67.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > outputColor`](#modules_items_anyOf_i1_oneOf_i66_outputColor)
-        - [5.1.2.67.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > format`](#modules_items_anyOf_i1_oneOf_i66_format)
-        - [5.1.2.67.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > condition`](#modules_items_anyOf_i1_oneOf_i66_condition)
-      - [5.1.2.68. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime`](#modules_items_anyOf_i1_oneOf_i67)
-        - [5.1.2.68.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > type`](#modules_items_anyOf_i1_oneOf_i67_type)
-        - [5.1.2.68.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > key`](#modules_items_anyOf_i1_oneOf_i67_key)
-        - [5.1.2.68.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > keyColor`](#modules_items_anyOf_i1_oneOf_i67_keyColor)
-        - [5.1.2.68.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > keyIcon`](#modules_items_anyOf_i1_oneOf_i67_keyIcon)
-        - [5.1.2.68.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > keyWidth`](#modules_items_anyOf_i1_oneOf_i67_keyWidth)
-        - [5.1.2.68.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > outputColor`](#modules_items_anyOf_i1_oneOf_i67_outputColor)
-        - [5.1.2.68.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > format`](#modules_items_anyOf_i1_oneOf_i67_format)
-        - [5.1.2.68.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > condition`](#modules_items_anyOf_i1_oneOf_i67_condition)
-      - [5.1.2.69. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version`](#modules_items_anyOf_i1_oneOf_i68)
-        - [5.1.2.69.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > type`](#modules_items_anyOf_i1_oneOf_i68_type)
-        - [5.1.2.69.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > key`](#modules_items_anyOf_i1_oneOf_i68_key)
-        - [5.1.2.69.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > keyColor`](#modules_items_anyOf_i1_oneOf_i68_keyColor)
-        - [5.1.2.69.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > keyIcon`](#modules_items_anyOf_i1_oneOf_i68_keyIcon)
-        - [5.1.2.69.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > keyWidth`](#modules_items_anyOf_i1_oneOf_i68_keyWidth)
-        - [5.1.2.69.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > outputColor`](#modules_items_anyOf_i1_oneOf_i68_outputColor)
-        - [5.1.2.69.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > format`](#modules_items_anyOf_i1_oneOf_i68_format)
-        - [5.1.2.69.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > condition`](#modules_items_anyOf_i1_oneOf_i68_condition)
-      - [5.1.2.70. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan`](#modules_items_anyOf_i1_oneOf_i69)
-        - [5.1.2.70.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > type`](#modules_items_anyOf_i1_oneOf_i69_type)
-        - [5.1.2.70.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > key`](#modules_items_anyOf_i1_oneOf_i69_key)
-        - [5.1.2.70.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > keyColor`](#modules_items_anyOf_i1_oneOf_i69_keyColor)
-        - [5.1.2.70.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > keyIcon`](#modules_items_anyOf_i1_oneOf_i69_keyIcon)
-        - [5.1.2.70.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > keyWidth`](#modules_items_anyOf_i1_oneOf_i69_keyWidth)
-        - [5.1.2.70.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > outputColor`](#modules_items_anyOf_i1_oneOf_i69_outputColor)
-        - [5.1.2.70.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > format`](#modules_items_anyOf_i1_oneOf_i69_format)
-        - [5.1.2.70.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > condition`](#modules_items_anyOf_i1_oneOf_i69_condition)
-      - [5.1.2.71. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper`](#modules_items_anyOf_i1_oneOf_i70)
-        - [5.1.2.71.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > type`](#modules_items_anyOf_i1_oneOf_i70_type)
-        - [5.1.2.71.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > key`](#modules_items_anyOf_i1_oneOf_i70_key)
-        - [5.1.2.71.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > keyColor`](#modules_items_anyOf_i1_oneOf_i70_keyColor)
-        - [5.1.2.71.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > keyIcon`](#modules_items_anyOf_i1_oneOf_i70_keyIcon)
-        - [5.1.2.71.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > keyWidth`](#modules_items_anyOf_i1_oneOf_i70_keyWidth)
-        - [5.1.2.71.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > outputColor`](#modules_items_anyOf_i1_oneOf_i70_outputColor)
-        - [5.1.2.71.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > format`](#modules_items_anyOf_i1_oneOf_i70_format)
-        - [5.1.2.71.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > condition`](#modules_items_anyOf_i1_oneOf_i70_condition)
-      - [5.1.2.72. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather`](#modules_items_anyOf_i1_oneOf_i71)
-        - [5.1.2.72.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > type`](#modules_items_anyOf_i1_oneOf_i71_type)
-        - [5.1.2.72.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > location`](#modules_items_anyOf_i1_oneOf_i71_location)
-        - [5.1.2.72.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > timeout`](#modules_items_anyOf_i1_oneOf_i71_timeout)
-        - [5.1.2.72.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > outputFormat`](#modules_items_anyOf_i1_oneOf_i71_outputFormat)
-        - [5.1.2.72.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > key`](#modules_items_anyOf_i1_oneOf_i71_key)
-        - [5.1.2.72.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > keyColor`](#modules_items_anyOf_i1_oneOf_i71_keyColor)
-        - [5.1.2.72.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > keyIcon`](#modules_items_anyOf_i1_oneOf_i71_keyIcon)
-        - [5.1.2.72.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > keyWidth`](#modules_items_anyOf_i1_oneOf_i71_keyWidth)
-        - [5.1.2.72.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > outputColor`](#modules_items_anyOf_i1_oneOf_i71_outputColor)
-        - [5.1.2.72.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > format`](#modules_items_anyOf_i1_oneOf_i71_format)
-        - [5.1.2.72.11. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > condition`](#modules_items_anyOf_i1_oneOf_i71_condition)
-      - [5.1.2.73. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi`](#modules_items_anyOf_i1_oneOf_i72)
-        - [5.1.2.73.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > type`](#modules_items_anyOf_i1_oneOf_i72_type)
-        - [5.1.2.73.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > percent`](#modules_items_anyOf_i1_oneOf_i72_percent)
-        - [5.1.2.73.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > key`](#modules_items_anyOf_i1_oneOf_i72_key)
-        - [5.1.2.73.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > keyColor`](#modules_items_anyOf_i1_oneOf_i72_keyColor)
-        - [5.1.2.73.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > keyIcon`](#modules_items_anyOf_i1_oneOf_i72_keyIcon)
-        - [5.1.2.73.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > keyWidth`](#modules_items_anyOf_i1_oneOf_i72_keyWidth)
-        - [5.1.2.73.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > outputColor`](#modules_items_anyOf_i1_oneOf_i72_outputColor)
-        - [5.1.2.73.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > format`](#modules_items_anyOf_i1_oneOf_i72_format)
-        - [5.1.2.73.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > condition`](#modules_items_anyOf_i1_oneOf_i72_condition)
-      - [5.1.2.74. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager`](#modules_items_anyOf_i1_oneOf_i73)
-        - [5.1.2.74.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > type`](#modules_items_anyOf_i1_oneOf_i73_type)
-        - [5.1.2.74.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > detectPlugin`](#modules_items_anyOf_i1_oneOf_i73_detectPlugin)
-        - [5.1.2.74.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > key`](#modules_items_anyOf_i1_oneOf_i73_key)
-        - [5.1.2.74.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > keyColor`](#modules_items_anyOf_i1_oneOf_i73_keyColor)
-        - [5.1.2.74.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > keyIcon`](#modules_items_anyOf_i1_oneOf_i73_keyIcon)
-        - [5.1.2.74.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > keyWidth`](#modules_items_anyOf_i1_oneOf_i73_keyWidth)
-        - [5.1.2.74.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > outputColor`](#modules_items_anyOf_i1_oneOf_i73_outputColor)
-        - [5.1.2.74.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > format`](#modules_items_anyOf_i1_oneOf_i73_format)
-        - [5.1.2.74.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > condition`](#modules_items_anyOf_i1_oneOf_i73_condition)
-      - [5.1.2.75. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme`](#modules_items_anyOf_i1_oneOf_i74)
-        - [5.1.2.75.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > type`](#modules_items_anyOf_i1_oneOf_i74_type)
-        - [5.1.2.75.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > key`](#modules_items_anyOf_i1_oneOf_i74_key)
-        - [5.1.2.75.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > keyColor`](#modules_items_anyOf_i1_oneOf_i74_keyColor)
-        - [5.1.2.75.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > keyIcon`](#modules_items_anyOf_i1_oneOf_i74_keyIcon)
-        - [5.1.2.75.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > keyWidth`](#modules_items_anyOf_i1_oneOf_i74_keyWidth)
-        - [5.1.2.75.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > outputColor`](#modules_items_anyOf_i1_oneOf_i74_outputColor)
-        - [5.1.2.75.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > format`](#modules_items_anyOf_i1_oneOf_i74_format)
-        - [5.1.2.75.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > condition`](#modules_items_anyOf_i1_oneOf_i74_condition)
-      - [5.1.2.76. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool`](#modules_items_anyOf_i1_oneOf_i75)
-        - [5.1.2.76.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > type`](#modules_items_anyOf_i1_oneOf_i75_type)
-        - [5.1.2.76.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > percent`](#modules_items_anyOf_i1_oneOf_i75_percent)
-        - [5.1.2.76.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > key`](#modules_items_anyOf_i1_oneOf_i75_key)
-        - [5.1.2.76.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > keyColor`](#modules_items_anyOf_i1_oneOf_i75_keyColor)
-        - [5.1.2.76.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > keyIcon`](#modules_items_anyOf_i1_oneOf_i75_keyIcon)
-        - [5.1.2.76.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > keyWidth`](#modules_items_anyOf_i1_oneOf_i75_keyWidth)
-        - [5.1.2.76.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > outputColor`](#modules_items_anyOf_i1_oneOf_i75_outputColor)
-        - [5.1.2.76.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > format`](#modules_items_anyOf_i1_oneOf_i75_format)
-        - [5.1.2.76.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > condition`](#modules_items_anyOf_i1_oneOf_i75_condition)
-      - [5.1.2.77. Property `JSON config > modules > modules items > anyOf > item 1 > type`](#modules_items_anyOf_i1_type)
+      - [5.1.2.44. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NPU`](#modules_items_anyOf_i1_oneOf_i43)
+        - [5.1.2.44.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NPU > type`](#modules_items_anyOf_i1_oneOf_i43_type)
+        - [5.1.2.44.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NPU > key`](#modules_items_anyOf_i1_oneOf_i43_key)
+        - [5.1.2.44.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NPU > keyColor`](#modules_items_anyOf_i1_oneOf_i43_keyColor)
+        - [5.1.2.44.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NPU > keyIcon`](#modules_items_anyOf_i1_oneOf_i43_keyIcon)
+        - [5.1.2.44.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NPU > keyWidth`](#modules_items_anyOf_i1_oneOf_i43_keyWidth)
+        - [5.1.2.44.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NPU > outputColor`](#modules_items_anyOf_i1_oneOf_i43_outputColor)
+        - [5.1.2.44.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NPU > format`](#modules_items_anyOf_i1_oneOf_i43_format)
+        - [5.1.2.44.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NPU > condition`](#modules_items_anyOf_i1_oneOf_i43_condition)
+      - [5.1.2.45. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO`](#modules_items_anyOf_i1_oneOf_i44)
+        - [5.1.2.45.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > type`](#modules_items_anyOf_i1_oneOf_i44_type)
+        - [5.1.2.45.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > namePrefix`](#modules_items_anyOf_i1_oneOf_i44_namePrefix)
+        - [5.1.2.45.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > defaultRouteOnly`](#modules_items_anyOf_i1_oneOf_i44_defaultRouteOnly)
+        - [5.1.2.45.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > detectTotal`](#modules_items_anyOf_i1_oneOf_i44_detectTotal)
+        - [5.1.2.45.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > waitTime`](#modules_items_anyOf_i1_oneOf_i44_waitTime)
+        - [5.1.2.45.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > key`](#modules_items_anyOf_i1_oneOf_i44_key)
+        - [5.1.2.45.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > keyColor`](#modules_items_anyOf_i1_oneOf_i44_keyColor)
+        - [5.1.2.45.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > keyIcon`](#modules_items_anyOf_i1_oneOf_i44_keyIcon)
+        - [5.1.2.45.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > keyWidth`](#modules_items_anyOf_i1_oneOf_i44_keyWidth)
+        - [5.1.2.45.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > outputColor`](#modules_items_anyOf_i1_oneOf_i44_outputColor)
+        - [5.1.2.45.11. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > format`](#modules_items_anyOf_i1_oneOf_i44_format)
+        - [5.1.2.45.12. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > condition`](#modules_items_anyOf_i1_oneOf_i44_condition)
+      - [5.1.2.46. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL`](#modules_items_anyOf_i1_oneOf_i45)
+        - [5.1.2.46.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > type`](#modules_items_anyOf_i1_oneOf_i45_type)
+        - [5.1.2.46.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > key`](#modules_items_anyOf_i1_oneOf_i45_key)
+        - [5.1.2.46.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > keyColor`](#modules_items_anyOf_i1_oneOf_i45_keyColor)
+        - [5.1.2.46.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > keyIcon`](#modules_items_anyOf_i1_oneOf_i45_keyIcon)
+        - [5.1.2.46.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > keyWidth`](#modules_items_anyOf_i1_oneOf_i45_keyWidth)
+        - [5.1.2.46.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > outputColor`](#modules_items_anyOf_i1_oneOf_i45_outputColor)
+        - [5.1.2.46.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > format`](#modules_items_anyOf_i1_oneOf_i45_format)
+        - [5.1.2.46.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > condition`](#modules_items_anyOf_i1_oneOf_i45_condition)
+      - [5.1.2.47. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL`](#modules_items_anyOf_i1_oneOf_i46)
+        - [5.1.2.47.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > type`](#modules_items_anyOf_i1_oneOf_i46_type)
+        - [5.1.2.47.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > library`](#modules_items_anyOf_i1_oneOf_i46_library)
+          - [5.1.2.47.2.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > library > oneOf > item 0`](#modules_items_anyOf_i1_oneOf_i46_library_oneOf_i0)
+          - [5.1.2.47.2.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > library > oneOf > item 1`](#modules_items_anyOf_i1_oneOf_i46_library_oneOf_i1)
+          - [5.1.2.47.2.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > library > oneOf > item 2`](#modules_items_anyOf_i1_oneOf_i46_library_oneOf_i2)
+        - [5.1.2.47.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > key`](#modules_items_anyOf_i1_oneOf_i46_key)
+        - [5.1.2.47.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > keyColor`](#modules_items_anyOf_i1_oneOf_i46_keyColor)
+        - [5.1.2.47.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > keyIcon`](#modules_items_anyOf_i1_oneOf_i46_keyIcon)
+        - [5.1.2.47.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > keyWidth`](#modules_items_anyOf_i1_oneOf_i46_keyWidth)
+        - [5.1.2.47.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > outputColor`](#modules_items_anyOf_i1_oneOf_i46_outputColor)
+        - [5.1.2.47.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > format`](#modules_items_anyOf_i1_oneOf_i46_format)
+        - [5.1.2.47.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > condition`](#modules_items_anyOf_i1_oneOf_i46_condition)
+      - [5.1.2.48. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System`](#modules_items_anyOf_i1_oneOf_i47)
+        - [5.1.2.48.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > type`](#modules_items_anyOf_i1_oneOf_i47_type)
+        - [5.1.2.48.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > key`](#modules_items_anyOf_i1_oneOf_i47_key)
+        - [5.1.2.48.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > keyColor`](#modules_items_anyOf_i1_oneOf_i47_keyColor)
+        - [5.1.2.48.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > keyIcon`](#modules_items_anyOf_i1_oneOf_i47_keyIcon)
+        - [5.1.2.48.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > keyWidth`](#modules_items_anyOf_i1_oneOf_i47_keyWidth)
+        - [5.1.2.48.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > outputColor`](#modules_items_anyOf_i1_oneOf_i47_outputColor)
+        - [5.1.2.48.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > format`](#modules_items_anyOf_i1_oneOf_i47_format)
+        - [5.1.2.48.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > condition`](#modules_items_anyOf_i1_oneOf_i47_condition)
+      - [5.1.2.49. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages`](#modules_items_anyOf_i1_oneOf_i48)
+        - [5.1.2.49.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > type`](#modules_items_anyOf_i1_oneOf_i48_type)
+        - [5.1.2.49.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > disabled`](#modules_items_anyOf_i1_oneOf_i48_disabled)
+          - [5.1.2.49.2.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > disabled > oneOf > item 0`](#modules_items_anyOf_i1_oneOf_i48_disabled_oneOf_i0)
+            - [5.1.2.49.2.1.1. JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > disabled > oneOf > item 0 > item 0 items](#modules_items_anyOf_i1_oneOf_i48_disabled_oneOf_i0_items)
+          - [5.1.2.49.2.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > disabled > oneOf > item 1`](#modules_items_anyOf_i1_oneOf_i48_disabled_oneOf_i1)
+        - [5.1.2.49.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > combined`](#modules_items_anyOf_i1_oneOf_i48_combined)
+        - [5.1.2.49.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > key`](#modules_items_anyOf_i1_oneOf_i48_key)
+        - [5.1.2.49.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > keyColor`](#modules_items_anyOf_i1_oneOf_i48_keyColor)
+        - [5.1.2.49.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > keyIcon`](#modules_items_anyOf_i1_oneOf_i48_keyIcon)
+        - [5.1.2.49.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > keyWidth`](#modules_items_anyOf_i1_oneOf_i48_keyWidth)
+        - [5.1.2.49.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > outputColor`](#modules_items_anyOf_i1_oneOf_i48_outputColor)
+        - [5.1.2.49.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > format`](#modules_items_anyOf_i1_oneOf_i48_format)
+        - [5.1.2.49.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > condition`](#modules_items_anyOf_i1_oneOf_i48_condition)
+      - [5.1.2.50. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk`](#modules_items_anyOf_i1_oneOf_i49)
+        - [5.1.2.50.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > type`](#modules_items_anyOf_i1_oneOf_i49_type)
+        - [5.1.2.50.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > namePrefix`](#modules_items_anyOf_i1_oneOf_i49_namePrefix)
+        - [5.1.2.50.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > hideVirtual`](#modules_items_anyOf_i1_oneOf_i49_hideVirtual)
+        - [5.1.2.50.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > hideUnused`](#modules_items_anyOf_i1_oneOf_i49_hideUnused)
+        - [5.1.2.50.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > temp`](#modules_items_anyOf_i1_oneOf_i49_temp)
+        - [5.1.2.50.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > health`](#modules_items_anyOf_i1_oneOf_i49_health)
+        - [5.1.2.50.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > percent`](#modules_items_anyOf_i1_oneOf_i49_percent)
+        - [5.1.2.50.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > key`](#modules_items_anyOf_i1_oneOf_i49_key)
+        - [5.1.2.50.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > keyColor`](#modules_items_anyOf_i1_oneOf_i49_keyColor)
+        - [5.1.2.50.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > keyIcon`](#modules_items_anyOf_i1_oneOf_i49_keyIcon)
+        - [5.1.2.50.11. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > keyWidth`](#modules_items_anyOf_i1_oneOf_i49_keyWidth)
+        - [5.1.2.50.12. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > outputColor`](#modules_items_anyOf_i1_oneOf_i49_outputColor)
+        - [5.1.2.50.13. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > format`](#modules_items_anyOf_i1_oneOf_i49_format)
+        - [5.1.2.50.14. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > condition`](#modules_items_anyOf_i1_oneOf_i49_condition)
+      - [5.1.2.51. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory`](#modules_items_anyOf_i1_oneOf_i50)
+        - [5.1.2.51.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > type`](#modules_items_anyOf_i1_oneOf_i50_type)
+        - [5.1.2.51.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > showEmptySlots`](#modules_items_anyOf_i1_oneOf_i50_showEmptySlots)
+        - [5.1.2.51.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > key`](#modules_items_anyOf_i1_oneOf_i50_key)
+        - [5.1.2.51.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > keyColor`](#modules_items_anyOf_i1_oneOf_i50_keyColor)
+        - [5.1.2.51.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > keyIcon`](#modules_items_anyOf_i1_oneOf_i50_keyIcon)
+        - [5.1.2.51.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > keyWidth`](#modules_items_anyOf_i1_oneOf_i50_keyWidth)
+        - [5.1.2.51.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > outputColor`](#modules_items_anyOf_i1_oneOf_i50_outputColor)
+        - [5.1.2.51.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > format`](#modules_items_anyOf_i1_oneOf_i50_format)
+        - [5.1.2.51.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > condition`](#modules_items_anyOf_i1_oneOf_i50_condition)
+      - [5.1.2.52. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player`](#modules_items_anyOf_i1_oneOf_i51)
+        - [5.1.2.52.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > type`](#modules_items_anyOf_i1_oneOf_i51_type)
+        - [5.1.2.52.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > key`](#modules_items_anyOf_i1_oneOf_i51_key)
+        - [5.1.2.52.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > keyColor`](#modules_items_anyOf_i1_oneOf_i51_keyColor)
+        - [5.1.2.52.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > keyIcon`](#modules_items_anyOf_i1_oneOf_i51_keyIcon)
+        - [5.1.2.52.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > keyWidth`](#modules_items_anyOf_i1_oneOf_i51_keyWidth)
+        - [5.1.2.52.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > outputColor`](#modules_items_anyOf_i1_oneOf_i51_outputColor)
+        - [5.1.2.52.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > format`](#modules_items_anyOf_i1_oneOf_i51_format)
+        - [5.1.2.52.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > condition`](#modules_items_anyOf_i1_oneOf_i51_condition)
+      - [5.1.2.53. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter`](#modules_items_anyOf_i1_oneOf_i52)
+        - [5.1.2.53.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > type`](#modules_items_anyOf_i1_oneOf_i52_type)
+        - [5.1.2.53.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > key`](#modules_items_anyOf_i1_oneOf_i52_key)
+        - [5.1.2.53.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > keyColor`](#modules_items_anyOf_i1_oneOf_i52_keyColor)
+        - [5.1.2.53.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > keyIcon`](#modules_items_anyOf_i1_oneOf_i52_keyIcon)
+        - [5.1.2.53.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > keyWidth`](#modules_items_anyOf_i1_oneOf_i52_keyWidth)
+        - [5.1.2.53.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > outputColor`](#modules_items_anyOf_i1_oneOf_i52_outputColor)
+        - [5.1.2.53.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > format`](#modules_items_anyOf_i1_oneOf_i52_format)
+        - [5.1.2.53.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > condition`](#modules_items_anyOf_i1_oneOf_i52_condition)
+      - [5.1.2.54. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Profile`](#modules_items_anyOf_i1_oneOf_i53)
+        - [5.1.2.54.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Profile > type`](#modules_items_anyOf_i1_oneOf_i53_type)
+        - [5.1.2.54.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Profile > key`](#modules_items_anyOf_i1_oneOf_i53_key)
+        - [5.1.2.54.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Profile > keyColor`](#modules_items_anyOf_i1_oneOf_i53_keyColor)
+        - [5.1.2.54.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Profile > keyIcon`](#modules_items_anyOf_i1_oneOf_i53_keyIcon)
+        - [5.1.2.54.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Profile > keyWidth`](#modules_items_anyOf_i1_oneOf_i53_keyWidth)
+        - [5.1.2.54.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Profile > outputColor`](#modules_items_anyOf_i1_oneOf_i53_outputColor)
+        - [5.1.2.54.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Profile > format`](#modules_items_anyOf_i1_oneOf_i53_format)
+        - [5.1.2.54.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Profile > condition`](#modules_items_anyOf_i1_oneOf_i53_condition)
+      - [5.1.2.55. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes`](#modules_items_anyOf_i1_oneOf_i54)
+        - [5.1.2.55.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > type`](#modules_items_anyOf_i1_oneOf_i54_type)
+        - [5.1.2.55.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > countKprocs`](#modules_items_anyOf_i1_oneOf_i54_countKprocs)
+        - [5.1.2.55.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > key`](#modules_items_anyOf_i1_oneOf_i54_key)
+        - [5.1.2.55.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > keyColor`](#modules_items_anyOf_i1_oneOf_i54_keyColor)
+        - [5.1.2.55.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > keyIcon`](#modules_items_anyOf_i1_oneOf_i54_keyIcon)
+        - [5.1.2.55.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > keyWidth`](#modules_items_anyOf_i1_oneOf_i54_keyWidth)
+        - [5.1.2.55.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > outputColor`](#modules_items_anyOf_i1_oneOf_i54_outputColor)
+        - [5.1.2.55.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > format`](#modules_items_anyOf_i1_oneOf_i54_format)
+        - [5.1.2.55.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > condition`](#modules_items_anyOf_i1_oneOf_i54_condition)
+      - [5.1.2.56. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP`](#modules_items_anyOf_i1_oneOf_i55)
+        - [5.1.2.56.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > type`](#modules_items_anyOf_i1_oneOf_i55_type)
+        - [5.1.2.56.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > url`](#modules_items_anyOf_i1_oneOf_i55_url)
+        - [5.1.2.56.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > timeout`](#modules_items_anyOf_i1_oneOf_i55_timeout)
+        - [5.1.2.56.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > ipv6`](#modules_items_anyOf_i1_oneOf_i55_ipv6)
+        - [5.1.2.56.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > key`](#modules_items_anyOf_i1_oneOf_i55_key)
+        - [5.1.2.56.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > keyColor`](#modules_items_anyOf_i1_oneOf_i55_keyColor)
+        - [5.1.2.56.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > keyIcon`](#modules_items_anyOf_i1_oneOf_i55_keyIcon)
+        - [5.1.2.56.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > keyWidth`](#modules_items_anyOf_i1_oneOf_i55_keyWidth)
+        - [5.1.2.56.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > outputColor`](#modules_items_anyOf_i1_oneOf_i55_outputColor)
+        - [5.1.2.56.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > format`](#modules_items_anyOf_i1_oneOf_i55_format)
+        - [5.1.2.56.11. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > condition`](#modules_items_anyOf_i1_oneOf_i55_condition)
+      - [5.1.2.57. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator`](#modules_items_anyOf_i1_oneOf_i56)
+        - [5.1.2.57.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator > type`](#modules_items_anyOf_i1_oneOf_i56_type)
+        - [5.1.2.57.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator > string`](#modules_items_anyOf_i1_oneOf_i56_string)
+        - [5.1.2.57.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator > outputColor`](#modules_items_anyOf_i1_oneOf_i56_outputColor)
+        - [5.1.2.57.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator > times`](#modules_items_anyOf_i1_oneOf_i56_times)
+        - [5.1.2.57.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator > condition`](#modules_items_anyOf_i1_oneOf_i56_condition)
+      - [5.1.2.58. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell`](#modules_items_anyOf_i1_oneOf_i57)
+        - [5.1.2.58.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > type`](#modules_items_anyOf_i1_oneOf_i57_type)
+        - [5.1.2.58.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > key`](#modules_items_anyOf_i1_oneOf_i57_key)
+        - [5.1.2.58.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > keyColor`](#modules_items_anyOf_i1_oneOf_i57_keyColor)
+        - [5.1.2.58.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > keyIcon`](#modules_items_anyOf_i1_oneOf_i57_keyIcon)
+        - [5.1.2.58.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > keyWidth`](#modules_items_anyOf_i1_oneOf_i57_keyWidth)
+        - [5.1.2.58.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > outputColor`](#modules_items_anyOf_i1_oneOf_i57_outputColor)
+        - [5.1.2.58.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > format`](#modules_items_anyOf_i1_oneOf_i57_format)
+        - [5.1.2.58.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > condition`](#modules_items_anyOf_i1_oneOf_i57_condition)
+      - [5.1.2.59. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound`](#modules_items_anyOf_i1_oneOf_i58)
+        - [5.1.2.59.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > type`](#modules_items_anyOf_i1_oneOf_i58_type)
+        - [5.1.2.59.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > soundType`](#modules_items_anyOf_i1_oneOf_i58_soundType)
+          - [5.1.2.59.2.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > soundType > oneOf > item 0`](#modules_items_anyOf_i1_oneOf_i58_soundType_oneOf_i0)
+          - [5.1.2.59.2.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > soundType > oneOf > item 1`](#modules_items_anyOf_i1_oneOf_i58_soundType_oneOf_i1)
+          - [5.1.2.59.2.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > soundType > oneOf > item 2`](#modules_items_anyOf_i1_oneOf_i58_soundType_oneOf_i2)
+        - [5.1.2.59.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > percent`](#modules_items_anyOf_i1_oneOf_i58_percent)
+        - [5.1.2.59.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > key`](#modules_items_anyOf_i1_oneOf_i58_key)
+        - [5.1.2.59.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > keyColor`](#modules_items_anyOf_i1_oneOf_i58_keyColor)
+        - [5.1.2.59.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > keyIcon`](#modules_items_anyOf_i1_oneOf_i58_keyIcon)
+        - [5.1.2.59.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > keyWidth`](#modules_items_anyOf_i1_oneOf_i58_keyWidth)
+        - [5.1.2.59.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > outputColor`](#modules_items_anyOf_i1_oneOf_i58_outputColor)
+        - [5.1.2.59.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > format`](#modules_items_anyOf_i1_oneOf_i58_format)
+        - [5.1.2.59.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > condition`](#modules_items_anyOf_i1_oneOf_i58_condition)
+      - [5.1.2.60. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap`](#modules_items_anyOf_i1_oneOf_i59)
+        - [5.1.2.60.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > type`](#modules_items_anyOf_i1_oneOf_i59_type)
+        - [5.1.2.60.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > separate`](#modules_items_anyOf_i1_oneOf_i59_separate)
+        - [5.1.2.60.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > percent`](#modules_items_anyOf_i1_oneOf_i59_percent)
+        - [5.1.2.60.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > key`](#modules_items_anyOf_i1_oneOf_i59_key)
+        - [5.1.2.60.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > keyColor`](#modules_items_anyOf_i1_oneOf_i59_keyColor)
+        - [5.1.2.60.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > keyIcon`](#modules_items_anyOf_i1_oneOf_i59_keyIcon)
+        - [5.1.2.60.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > keyWidth`](#modules_items_anyOf_i1_oneOf_i59_keyWidth)
+        - [5.1.2.60.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > outputColor`](#modules_items_anyOf_i1_oneOf_i59_outputColor)
+        - [5.1.2.60.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > format`](#modules_items_anyOf_i1_oneOf_i59_format)
+        - [5.1.2.60.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > condition`](#modules_items_anyOf_i1_oneOf_i59_condition)
+      - [5.1.2.61. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal`](#modules_items_anyOf_i1_oneOf_i60)
+        - [5.1.2.61.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > type`](#modules_items_anyOf_i1_oneOf_i60_type)
+        - [5.1.2.61.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > key`](#modules_items_anyOf_i1_oneOf_i60_key)
+        - [5.1.2.61.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > keyColor`](#modules_items_anyOf_i1_oneOf_i60_keyColor)
+        - [5.1.2.61.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > keyIcon`](#modules_items_anyOf_i1_oneOf_i60_keyIcon)
+        - [5.1.2.61.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > keyWidth`](#modules_items_anyOf_i1_oneOf_i60_keyWidth)
+        - [5.1.2.61.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > outputColor`](#modules_items_anyOf_i1_oneOf_i60_outputColor)
+        - [5.1.2.61.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > format`](#modules_items_anyOf_i1_oneOf_i60_format)
+        - [5.1.2.61.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > condition`](#modules_items_anyOf_i1_oneOf_i60_condition)
+      - [5.1.2.62. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font`](#modules_items_anyOf_i1_oneOf_i61)
+        - [5.1.2.62.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > type`](#modules_items_anyOf_i1_oneOf_i61_type)
+        - [5.1.2.62.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > key`](#modules_items_anyOf_i1_oneOf_i61_key)
+        - [5.1.2.62.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > keyColor`](#modules_items_anyOf_i1_oneOf_i61_keyColor)
+        - [5.1.2.62.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > keyIcon`](#modules_items_anyOf_i1_oneOf_i61_keyIcon)
+        - [5.1.2.62.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > keyWidth`](#modules_items_anyOf_i1_oneOf_i61_keyWidth)
+        - [5.1.2.62.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > outputColor`](#modules_items_anyOf_i1_oneOf_i61_outputColor)
+        - [5.1.2.62.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > format`](#modules_items_anyOf_i1_oneOf_i61_format)
+        - [5.1.2.62.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > condition`](#modules_items_anyOf_i1_oneOf_i61_condition)
+      - [5.1.2.63. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size`](#modules_items_anyOf_i1_oneOf_i62)
+        - [5.1.2.63.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > type`](#modules_items_anyOf_i1_oneOf_i62_type)
+        - [5.1.2.63.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > key`](#modules_items_anyOf_i1_oneOf_i62_key)
+        - [5.1.2.63.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > keyColor`](#modules_items_anyOf_i1_oneOf_i62_keyColor)
+        - [5.1.2.63.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > keyIcon`](#modules_items_anyOf_i1_oneOf_i62_keyIcon)
+        - [5.1.2.63.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > keyWidth`](#modules_items_anyOf_i1_oneOf_i62_keyWidth)
+        - [5.1.2.63.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > outputColor`](#modules_items_anyOf_i1_oneOf_i62_outputColor)
+        - [5.1.2.63.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > format`](#modules_items_anyOf_i1_oneOf_i62_format)
+        - [5.1.2.63.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > condition`](#modules_items_anyOf_i1_oneOf_i62_condition)
+      - [5.1.2.64. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme`](#modules_items_anyOf_i1_oneOf_i63)
+        - [5.1.2.64.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > type`](#modules_items_anyOf_i1_oneOf_i63_type)
+        - [5.1.2.64.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > key`](#modules_items_anyOf_i1_oneOf_i63_key)
+        - [5.1.2.64.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > keyColor`](#modules_items_anyOf_i1_oneOf_i63_keyColor)
+        - [5.1.2.64.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > keyIcon`](#modules_items_anyOf_i1_oneOf_i63_keyIcon)
+        - [5.1.2.64.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > keyWidth`](#modules_items_anyOf_i1_oneOf_i63_keyWidth)
+        - [5.1.2.64.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > outputColor`](#modules_items_anyOf_i1_oneOf_i63_outputColor)
+        - [5.1.2.64.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > format`](#modules_items_anyOf_i1_oneOf_i63_format)
+        - [5.1.2.64.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > condition`](#modules_items_anyOf_i1_oneOf_i63_condition)
+      - [5.1.2.65. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme`](#modules_items_anyOf_i1_oneOf_i64)
+        - [5.1.2.65.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > type`](#modules_items_anyOf_i1_oneOf_i64_type)
+        - [5.1.2.65.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > key`](#modules_items_anyOf_i1_oneOf_i64_key)
+        - [5.1.2.65.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > keyColor`](#modules_items_anyOf_i1_oneOf_i64_keyColor)
+        - [5.1.2.65.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > keyIcon`](#modules_items_anyOf_i1_oneOf_i64_keyIcon)
+        - [5.1.2.65.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > keyWidth`](#modules_items_anyOf_i1_oneOf_i64_keyWidth)
+        - [5.1.2.65.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > outputColor`](#modules_items_anyOf_i1_oneOf_i64_outputColor)
+        - [5.1.2.65.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > format`](#modules_items_anyOf_i1_oneOf_i64_format)
+        - [5.1.2.65.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > condition`](#modules_items_anyOf_i1_oneOf_i64_condition)
+      - [5.1.2.66. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title`](#modules_items_anyOf_i1_oneOf_i65)
+        - [5.1.2.66.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > type`](#modules_items_anyOf_i1_oneOf_i65_type)
+        - [5.1.2.66.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > fqdn`](#modules_items_anyOf_i1_oneOf_i65_fqdn)
+        - [5.1.2.66.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > color`](#modules_items_anyOf_i1_oneOf_i65_color)
+          - [5.1.2.66.3.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > color > user`](#modules_items_anyOf_i1_oneOf_i65_color_user)
+          - [5.1.2.66.3.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > color > at`](#modules_items_anyOf_i1_oneOf_i65_color_at)
+          - [5.1.2.66.3.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > color > host`](#modules_items_anyOf_i1_oneOf_i65_color_host)
+        - [5.1.2.66.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > key`](#modules_items_anyOf_i1_oneOf_i65_key)
+        - [5.1.2.66.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > keyColor`](#modules_items_anyOf_i1_oneOf_i65_keyColor)
+        - [5.1.2.66.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > keyIcon`](#modules_items_anyOf_i1_oneOf_i65_keyIcon)
+        - [5.1.2.66.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > keyWidth`](#modules_items_anyOf_i1_oneOf_i65_keyWidth)
+        - [5.1.2.66.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > outputColor`](#modules_items_anyOf_i1_oneOf_i65_outputColor)
+        - [5.1.2.66.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > format`](#modules_items_anyOf_i1_oneOf_i65_format)
+        - [5.1.2.66.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > condition`](#modules_items_anyOf_i1_oneOf_i65_condition)
+      - [5.1.2.67. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top`](#modules_items_anyOf_i1_oneOf_i66)
+        - [5.1.2.67.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > type`](#modules_items_anyOf_i1_oneOf_i66_type)
+        - [5.1.2.67.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > sort`](#modules_items_anyOf_i1_oneOf_i66_sort)
+        - [5.1.2.67.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > showTypes`](#modules_items_anyOf_i1_oneOf_i66_showTypes)
+          - [5.1.2.67.3.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > showTypes > oneOf > item 0`](#modules_items_anyOf_i1_oneOf_i66_showTypes_oneOf_i0)
+          - [5.1.2.67.3.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > showTypes > oneOf > item 1`](#modules_items_anyOf_i1_oneOf_i66_showTypes_oneOf_i1)
+            - [5.1.2.67.3.2.1. JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > showTypes > oneOf > item 1 > item 1 items](#modules_items_anyOf_i1_oneOf_i66_showTypes_oneOf_i1_items)
+        - [5.1.2.67.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > processes`](#modules_items_anyOf_i1_oneOf_i66_processes)
+        - [5.1.2.67.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > waitTime`](#modules_items_anyOf_i1_oneOf_i66_waitTime)
+        - [5.1.2.67.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > compact`](#modules_items_anyOf_i1_oneOf_i66_compact)
+        - [5.1.2.67.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > percent`](#modules_items_anyOf_i1_oneOf_i66_percent)
+        - [5.1.2.67.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > key`](#modules_items_anyOf_i1_oneOf_i66_key)
+        - [5.1.2.67.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > keyColor`](#modules_items_anyOf_i1_oneOf_i66_keyColor)
+        - [5.1.2.67.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > keyIcon`](#modules_items_anyOf_i1_oneOf_i66_keyIcon)
+        - [5.1.2.67.11. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > keyWidth`](#modules_items_anyOf_i1_oneOf_i66_keyWidth)
+        - [5.1.2.67.12. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > outputColor`](#modules_items_anyOf_i1_oneOf_i66_outputColor)
+        - [5.1.2.67.13. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > format`](#modules_items_anyOf_i1_oneOf_i66_format)
+        - [5.1.2.67.14. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > condition`](#modules_items_anyOf_i1_oneOf_i66_condition)
+      - [5.1.2.68. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM`](#modules_items_anyOf_i1_oneOf_i67)
+        - [5.1.2.68.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > type`](#modules_items_anyOf_i1_oneOf_i67_type)
+        - [5.1.2.68.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > key`](#modules_items_anyOf_i1_oneOf_i67_key)
+        - [5.1.2.68.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > keyColor`](#modules_items_anyOf_i1_oneOf_i67_keyColor)
+        - [5.1.2.68.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > keyIcon`](#modules_items_anyOf_i1_oneOf_i67_keyIcon)
+        - [5.1.2.68.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > keyWidth`](#modules_items_anyOf_i1_oneOf_i67_keyWidth)
+        - [5.1.2.68.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > outputColor`](#modules_items_anyOf_i1_oneOf_i67_outputColor)
+        - [5.1.2.68.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > format`](#modules_items_anyOf_i1_oneOf_i67_format)
+        - [5.1.2.68.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > condition`](#modules_items_anyOf_i1_oneOf_i67_condition)
+      - [5.1.2.69. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users`](#modules_items_anyOf_i1_oneOf_i68)
+        - [5.1.2.69.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > type`](#modules_items_anyOf_i1_oneOf_i68_type)
+        - [5.1.2.69.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > compact`](#modules_items_anyOf_i1_oneOf_i68_compact)
+        - [5.1.2.69.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > myselfOnly`](#modules_items_anyOf_i1_oneOf_i68_myselfOnly)
+        - [5.1.2.69.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > key`](#modules_items_anyOf_i1_oneOf_i68_key)
+        - [5.1.2.69.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > keyColor`](#modules_items_anyOf_i1_oneOf_i68_keyColor)
+        - [5.1.2.69.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > keyIcon`](#modules_items_anyOf_i1_oneOf_i68_keyIcon)
+        - [5.1.2.69.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > keyWidth`](#modules_items_anyOf_i1_oneOf_i68_keyWidth)
+        - [5.1.2.69.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > outputColor`](#modules_items_anyOf_i1_oneOf_i68_outputColor)
+        - [5.1.2.69.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > format`](#modules_items_anyOf_i1_oneOf_i68_format)
+        - [5.1.2.69.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > condition`](#modules_items_anyOf_i1_oneOf_i68_condition)
+      - [5.1.2.70. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime`](#modules_items_anyOf_i1_oneOf_i69)
+        - [5.1.2.70.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > type`](#modules_items_anyOf_i1_oneOf_i69_type)
+        - [5.1.2.70.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > key`](#modules_items_anyOf_i1_oneOf_i69_key)
+        - [5.1.2.70.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > keyColor`](#modules_items_anyOf_i1_oneOf_i69_keyColor)
+        - [5.1.2.70.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > keyIcon`](#modules_items_anyOf_i1_oneOf_i69_keyIcon)
+        - [5.1.2.70.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > keyWidth`](#modules_items_anyOf_i1_oneOf_i69_keyWidth)
+        - [5.1.2.70.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > outputColor`](#modules_items_anyOf_i1_oneOf_i69_outputColor)
+        - [5.1.2.70.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > format`](#modules_items_anyOf_i1_oneOf_i69_format)
+        - [5.1.2.70.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > condition`](#modules_items_anyOf_i1_oneOf_i69_condition)
+      - [5.1.2.71. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version`](#modules_items_anyOf_i1_oneOf_i70)
+        - [5.1.2.71.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > type`](#modules_items_anyOf_i1_oneOf_i70_type)
+        - [5.1.2.71.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > key`](#modules_items_anyOf_i1_oneOf_i70_key)
+        - [5.1.2.71.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > keyColor`](#modules_items_anyOf_i1_oneOf_i70_keyColor)
+        - [5.1.2.71.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > keyIcon`](#modules_items_anyOf_i1_oneOf_i70_keyIcon)
+        - [5.1.2.71.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > keyWidth`](#modules_items_anyOf_i1_oneOf_i70_keyWidth)
+        - [5.1.2.71.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > outputColor`](#modules_items_anyOf_i1_oneOf_i70_outputColor)
+        - [5.1.2.71.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > format`](#modules_items_anyOf_i1_oneOf_i70_format)
+        - [5.1.2.71.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > condition`](#modules_items_anyOf_i1_oneOf_i70_condition)
+      - [5.1.2.72. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan`](#modules_items_anyOf_i1_oneOf_i71)
+        - [5.1.2.72.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > type`](#modules_items_anyOf_i1_oneOf_i71_type)
+        - [5.1.2.72.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > key`](#modules_items_anyOf_i1_oneOf_i71_key)
+        - [5.1.2.72.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > keyColor`](#modules_items_anyOf_i1_oneOf_i71_keyColor)
+        - [5.1.2.72.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > keyIcon`](#modules_items_anyOf_i1_oneOf_i71_keyIcon)
+        - [5.1.2.72.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > keyWidth`](#modules_items_anyOf_i1_oneOf_i71_keyWidth)
+        - [5.1.2.72.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > outputColor`](#modules_items_anyOf_i1_oneOf_i71_outputColor)
+        - [5.1.2.72.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > format`](#modules_items_anyOf_i1_oneOf_i71_format)
+        - [5.1.2.72.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > condition`](#modules_items_anyOf_i1_oneOf_i71_condition)
+      - [5.1.2.73. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper`](#modules_items_anyOf_i1_oneOf_i72)
+        - [5.1.2.73.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > type`](#modules_items_anyOf_i1_oneOf_i72_type)
+        - [5.1.2.73.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > key`](#modules_items_anyOf_i1_oneOf_i72_key)
+        - [5.1.2.73.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > keyColor`](#modules_items_anyOf_i1_oneOf_i72_keyColor)
+        - [5.1.2.73.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > keyIcon`](#modules_items_anyOf_i1_oneOf_i72_keyIcon)
+        - [5.1.2.73.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > keyWidth`](#modules_items_anyOf_i1_oneOf_i72_keyWidth)
+        - [5.1.2.73.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > outputColor`](#modules_items_anyOf_i1_oneOf_i72_outputColor)
+        - [5.1.2.73.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > format`](#modules_items_anyOf_i1_oneOf_i72_format)
+        - [5.1.2.73.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > condition`](#modules_items_anyOf_i1_oneOf_i72_condition)
+      - [5.1.2.74. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather`](#modules_items_anyOf_i1_oneOf_i73)
+        - [5.1.2.74.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > type`](#modules_items_anyOf_i1_oneOf_i73_type)
+        - [5.1.2.74.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > location`](#modules_items_anyOf_i1_oneOf_i73_location)
+        - [5.1.2.74.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > timeout`](#modules_items_anyOf_i1_oneOf_i73_timeout)
+        - [5.1.2.74.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > outputFormat`](#modules_items_anyOf_i1_oneOf_i73_outputFormat)
+        - [5.1.2.74.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > key`](#modules_items_anyOf_i1_oneOf_i73_key)
+        - [5.1.2.74.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > keyColor`](#modules_items_anyOf_i1_oneOf_i73_keyColor)
+        - [5.1.2.74.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > keyIcon`](#modules_items_anyOf_i1_oneOf_i73_keyIcon)
+        - [5.1.2.74.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > keyWidth`](#modules_items_anyOf_i1_oneOf_i73_keyWidth)
+        - [5.1.2.74.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > outputColor`](#modules_items_anyOf_i1_oneOf_i73_outputColor)
+        - [5.1.2.74.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > format`](#modules_items_anyOf_i1_oneOf_i73_format)
+        - [5.1.2.74.11. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > condition`](#modules_items_anyOf_i1_oneOf_i73_condition)
+      - [5.1.2.75. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi`](#modules_items_anyOf_i1_oneOf_i74)
+        - [5.1.2.75.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > type`](#modules_items_anyOf_i1_oneOf_i74_type)
+        - [5.1.2.75.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > percent`](#modules_items_anyOf_i1_oneOf_i74_percent)
+        - [5.1.2.75.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > key`](#modules_items_anyOf_i1_oneOf_i74_key)
+        - [5.1.2.75.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > keyColor`](#modules_items_anyOf_i1_oneOf_i74_keyColor)
+        - [5.1.2.75.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > keyIcon`](#modules_items_anyOf_i1_oneOf_i74_keyIcon)
+        - [5.1.2.75.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > keyWidth`](#modules_items_anyOf_i1_oneOf_i74_keyWidth)
+        - [5.1.2.75.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > outputColor`](#modules_items_anyOf_i1_oneOf_i74_outputColor)
+        - [5.1.2.75.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > format`](#modules_items_anyOf_i1_oneOf_i74_format)
+        - [5.1.2.75.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > condition`](#modules_items_anyOf_i1_oneOf_i74_condition)
+      - [5.1.2.76. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager`](#modules_items_anyOf_i1_oneOf_i75)
+        - [5.1.2.76.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > type`](#modules_items_anyOf_i1_oneOf_i75_type)
+        - [5.1.2.76.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > detectPlugin`](#modules_items_anyOf_i1_oneOf_i75_detectPlugin)
+        - [5.1.2.76.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > key`](#modules_items_anyOf_i1_oneOf_i75_key)
+        - [5.1.2.76.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > keyColor`](#modules_items_anyOf_i1_oneOf_i75_keyColor)
+        - [5.1.2.76.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > keyIcon`](#modules_items_anyOf_i1_oneOf_i75_keyIcon)
+        - [5.1.2.76.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > keyWidth`](#modules_items_anyOf_i1_oneOf_i75_keyWidth)
+        - [5.1.2.76.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > outputColor`](#modules_items_anyOf_i1_oneOf_i75_outputColor)
+        - [5.1.2.76.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > format`](#modules_items_anyOf_i1_oneOf_i75_format)
+        - [5.1.2.76.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > condition`](#modules_items_anyOf_i1_oneOf_i75_condition)
+      - [5.1.2.77. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme`](#modules_items_anyOf_i1_oneOf_i76)
+        - [5.1.2.77.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > type`](#modules_items_anyOf_i1_oneOf_i76_type)
+        - [5.1.2.77.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > key`](#modules_items_anyOf_i1_oneOf_i76_key)
+        - [5.1.2.77.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > keyColor`](#modules_items_anyOf_i1_oneOf_i76_keyColor)
+        - [5.1.2.77.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > keyIcon`](#modules_items_anyOf_i1_oneOf_i76_keyIcon)
+        - [5.1.2.77.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > keyWidth`](#modules_items_anyOf_i1_oneOf_i76_keyWidth)
+        - [5.1.2.77.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > outputColor`](#modules_items_anyOf_i1_oneOf_i76_outputColor)
+        - [5.1.2.77.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > format`](#modules_items_anyOf_i1_oneOf_i76_format)
+        - [5.1.2.77.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > condition`](#modules_items_anyOf_i1_oneOf_i76_condition)
+      - [5.1.2.78. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool`](#modules_items_anyOf_i1_oneOf_i77)
+        - [5.1.2.78.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > type`](#modules_items_anyOf_i1_oneOf_i77_type)
+        - [5.1.2.78.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > percent`](#modules_items_anyOf_i1_oneOf_i77_percent)
+        - [5.1.2.78.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > key`](#modules_items_anyOf_i1_oneOf_i77_key)
+        - [5.1.2.78.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > keyColor`](#modules_items_anyOf_i1_oneOf_i77_keyColor)
+        - [5.1.2.78.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > keyIcon`](#modules_items_anyOf_i1_oneOf_i77_keyIcon)
+        - [5.1.2.78.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > keyWidth`](#modules_items_anyOf_i1_oneOf_i77_keyWidth)
+        - [5.1.2.78.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > outputColor`](#modules_items_anyOf_i1_oneOf_i77_outputColor)
+        - [5.1.2.78.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > format`](#modules_items_anyOf_i1_oneOf_i77_format)
+        - [5.1.2.78.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > condition`](#modules_items_anyOf_i1_oneOf_i77_condition)
+      - [5.1.2.79. Property `JSON config > modules > modules items > anyOf > item 1 > type`](#modules_items_anyOf_i1_type)
 
 **Title:** JSON config
 
@@ -4961,6 +4979,7 @@ Must be one of:
 * "monitor"
 * "mouse"
 * "netio"
+* "npu"
 * "opencl"
 * "opengl"
 * "os"
@@ -4969,6 +4988,7 @@ Must be one of:
 * "physicalmemory"
 * "player"
 * "poweradapter"
+* "powerprofile"
 * "processes"
 * "publicip"
 * "top"
@@ -5053,39 +5073,41 @@ Must be one of:
 | [Memory](#modules_items_anyOf_i1_oneOf_i40)              |
 | [Mouse](#modules_items_anyOf_i1_oneOf_i41)               |
 | [Monitor](#modules_items_anyOf_i1_oneOf_i42)             |
-| [NetIO](#modules_items_anyOf_i1_oneOf_i43)               |
-| [OpenCL](#modules_items_anyOf_i1_oneOf_i44)              |
-| [OpenGL](#modules_items_anyOf_i1_oneOf_i45)              |
-| [Operating System](#modules_items_anyOf_i1_oneOf_i46)    |
-| [Packages](#modules_items_anyOf_i1_oneOf_i47)            |
-| [Physical Disk](#modules_items_anyOf_i1_oneOf_i48)       |
-| [Physical Memory](#modules_items_anyOf_i1_oneOf_i49)     |
-| [Player](#modules_items_anyOf_i1_oneOf_i50)              |
-| [Power Adapter](#modules_items_anyOf_i1_oneOf_i51)       |
-| [Processes](#modules_items_anyOf_i1_oneOf_i52)           |
-| [Public IP](#modules_items_anyOf_i1_oneOf_i53)           |
-| [Separator](#modules_items_anyOf_i1_oneOf_i54)           |
-| [Shell](#modules_items_anyOf_i1_oneOf_i55)               |
-| [Sound](#modules_items_anyOf_i1_oneOf_i56)               |
-| [Swap](#modules_items_anyOf_i1_oneOf_i57)                |
-| [Terminal](#modules_items_anyOf_i1_oneOf_i58)            |
-| [Terminal Font](#modules_items_anyOf_i1_oneOf_i59)       |
-| [Terminal Size](#modules_items_anyOf_i1_oneOf_i60)       |
-| [Terminal Theme](#modules_items_anyOf_i1_oneOf_i61)      |
-| [Theme](#modules_items_anyOf_i1_oneOf_i62)               |
-| [Title](#modules_items_anyOf_i1_oneOf_i63)               |
-| [Top](#modules_items_anyOf_i1_oneOf_i64)                 |
-| [TPM](#modules_items_anyOf_i1_oneOf_i65)                 |
-| [Users](#modules_items_anyOf_i1_oneOf_i66)               |
-| [Uptime](#modules_items_anyOf_i1_oneOf_i67)              |
-| [Version](#modules_items_anyOf_i1_oneOf_i68)             |
-| [Vulkan](#modules_items_anyOf_i1_oneOf_i69)              |
-| [Wallpaper](#modules_items_anyOf_i1_oneOf_i70)           |
-| [Weather](#modules_items_anyOf_i1_oneOf_i71)             |
-| [Wi-Fi](#modules_items_anyOf_i1_oneOf_i72)               |
-| [Window Manager](#modules_items_anyOf_i1_oneOf_i73)      |
-| [WM Theme](#modules_items_anyOf_i1_oneOf_i74)            |
-| [Zpool](#modules_items_anyOf_i1_oneOf_i75)               |
+| [NPU](#modules_items_anyOf_i1_oneOf_i43)                 |
+| [NetIO](#modules_items_anyOf_i1_oneOf_i44)               |
+| [OpenCL](#modules_items_anyOf_i1_oneOf_i45)              |
+| [OpenGL](#modules_items_anyOf_i1_oneOf_i46)              |
+| [Operating System](#modules_items_anyOf_i1_oneOf_i47)    |
+| [Packages](#modules_items_anyOf_i1_oneOf_i48)            |
+| [Physical Disk](#modules_items_anyOf_i1_oneOf_i49)       |
+| [Physical Memory](#modules_items_anyOf_i1_oneOf_i50)     |
+| [Player](#modules_items_anyOf_i1_oneOf_i51)              |
+| [Power Adapter](#modules_items_anyOf_i1_oneOf_i52)       |
+| [Power Profile](#modules_items_anyOf_i1_oneOf_i53)       |
+| [Processes](#modules_items_anyOf_i1_oneOf_i54)           |
+| [Public IP](#modules_items_anyOf_i1_oneOf_i55)           |
+| [Separator](#modules_items_anyOf_i1_oneOf_i56)           |
+| [Shell](#modules_items_anyOf_i1_oneOf_i57)               |
+| [Sound](#modules_items_anyOf_i1_oneOf_i58)               |
+| [Swap](#modules_items_anyOf_i1_oneOf_i59)                |
+| [Terminal](#modules_items_anyOf_i1_oneOf_i60)            |
+| [Terminal Font](#modules_items_anyOf_i1_oneOf_i61)       |
+| [Terminal Size](#modules_items_anyOf_i1_oneOf_i62)       |
+| [Terminal Theme](#modules_items_anyOf_i1_oneOf_i63)      |
+| [Theme](#modules_items_anyOf_i1_oneOf_i64)               |
+| [Title](#modules_items_anyOf_i1_oneOf_i65)               |
+| [Top](#modules_items_anyOf_i1_oneOf_i66)                 |
+| [TPM](#modules_items_anyOf_i1_oneOf_i67)                 |
+| [Users](#modules_items_anyOf_i1_oneOf_i68)               |
+| [Uptime](#modules_items_anyOf_i1_oneOf_i69)              |
+| [Version](#modules_items_anyOf_i1_oneOf_i70)             |
+| [Vulkan](#modules_items_anyOf_i1_oneOf_i71)              |
+| [Wallpaper](#modules_items_anyOf_i1_oneOf_i72)           |
+| [Weather](#modules_items_anyOf_i1_oneOf_i73)             |
+| [Wi-Fi](#modules_items_anyOf_i1_oneOf_i74)               |
+| [Window Manager](#modules_items_anyOf_i1_oneOf_i75)      |
+| [WM Theme](#modules_items_anyOf_i1_oneOf_i76)            |
+| [Zpool](#modules_items_anyOf_i1_oneOf_i77)               |
 
 ##### <a name="modules_items_anyOf_i1_oneOf_i0"></a>5.1.2.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Break`
 
@@ -11951,7 +11973,116 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i43"></a>5.1.2.44. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO`
+##### <a name="modules_items_anyOf_i1_oneOf_i43"></a>5.1.2.44. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NPU`
+
+**Title:** NPU
+
+|                           |             |
+| ------------------------- | ----------- |
+| **Type**                  | `object`    |
+| **Required**              | No          |
+| **Additional properties** | Not allowed |
+
+| Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                        |
+| --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| - [type](#modules_items_anyOf_i1_oneOf_i43_type )               | No      | const   | No         | -                                                                    | Print information about Neural Processing Units                                                                                                                                                                                                          |
+| - [key](#modules_items_anyOf_i1_oneOf_i43_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                               |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i43_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i43_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                             |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i43_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                 |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i43_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                           |
+| - [format](#modules_items_anyOf_i1_oneOf_i43_format )           | No      | string  | No         | In #/$defs/npuFormat                                                 | Output format for the \`NPU\` module. See Wiki for formatting syntax<br />    1. {name}: NPU model name<br />    2. {frequency}: Maximum frequency (e.g. 1200 MHz; empty when unavailable)<br />    3. {core-count}: Core count (empty when unavailable) |
+| - [condition](#modules_items_anyOf_i1_oneOf_i43_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                         |
+
+###### <a name="modules_items_anyOf_i1_oneOf_i43_type"></a>5.1.2.44.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NPU > type`
+
+|              |         |
+| ------------ | ------- |
+| **Type**     | `const` |
+| **Required** | No      |
+
+**Description:** Print information about Neural Processing Units
+
+Specific value: `"npu"`
+
+###### <a name="modules_items_anyOf_i1_oneOf_i43_key"></a>5.1.2.44.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NPU > key`
+
+|                        |                                             |
+| ---------------------- | ------------------------------------------- |
+| **Type**               | `string`                                    |
+| **Required**           | No                                          |
+| **Same definition as** | [key](#modules_items_anyOf_i1_oneOf_i1_key) |
+
+**Description:** Module key
+Use a single space (` `) to hide the key
+
+###### <a name="modules_items_anyOf_i1_oneOf_i43_keyColor"></a>5.1.2.44.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NPU > keyColor`
+
+|                           |                                                       |
+| ------------------------- | ----------------------------------------------------- |
+| **Type**                  | `object`                                              |
+| **Required**              | No                                                    |
+| **Additional properties** | Any type allowed                                      |
+| **Same definition as**    | [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor) |
+
+**Description:** Color of the module key. Overrides `display.color.keys`
+
+###### <a name="modules_items_anyOf_i1_oneOf_i43_keyIcon"></a>5.1.2.44.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NPU > keyIcon`
+
+|                        |                                                     |
+| ---------------------- | --------------------------------------------------- |
+| **Type**               | `string`                                            |
+| **Required**           | No                                                  |
+| **Same definition as** | [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon) |
+
+**Description:** Icon to display when `display.key.type` is set to `icon`
+
+###### <a name="modules_items_anyOf_i1_oneOf_i43_keyWidth"></a>5.1.2.44.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NPU > keyWidth`
+
+|                        |                                                       |
+| ---------------------- | ----------------------------------------------------- |
+| **Type**               | `integer`                                             |
+| **Required**           | No                                                    |
+| **Same definition as** | [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth) |
+
+**Description:** Width of the module key. Overrides `display.key.width`
+
+###### <a name="modules_items_anyOf_i1_oneOf_i43_outputColor"></a>5.1.2.44.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NPU > outputColor`
+
+|                           |                                                             |
+| ------------------------- | ----------------------------------------------------------- |
+| **Type**                  | `object`                                                    |
+| **Required**              | No                                                          |
+| **Additional properties** | Any type allowed                                            |
+| **Same definition as**    | [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor) |
+
+**Description:** Color of the module output. Overrides `display.color.output`
+
+###### <a name="modules_items_anyOf_i1_oneOf_i43_format"></a>5.1.2.44.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NPU > format`
+
+|                |                   |
+| -------------- | ----------------- |
+| **Type**       | `string`          |
+| **Required**   | No                |
+| **Defined in** | #/$defs/npuFormat |
+
+**Description:** Output format for the `NPU` module. See Wiki for formatting syntax
+    1. {name}: NPU model name
+    2. {frequency}: Maximum frequency (e.g. 1200 MHz; empty when unavailable)
+    3. {core-count}: Core count (empty when unavailable)
+
+###### <a name="modules_items_anyOf_i1_oneOf_i43_condition"></a>5.1.2.44.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NPU > condition`
+
+|                           |                                                         |
+| ------------------------- | ------------------------------------------------------- |
+| **Type**                  | `object`                                                |
+| **Required**              | No                                                      |
+| **Additional properties** | Not allowed                                             |
+| **Same definition as**    | [condition](#modules_items_anyOf_i1_oneOf_i0_condition) |
+
+**Description:** Show the module only if these conditions are met
+
+##### <a name="modules_items_anyOf_i1_oneOf_i44"></a>5.1.2.45. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO`
 
 **Title:** NetIO
 
@@ -11963,20 +12094,20 @@ Use a single space (` `) to hide the key
 
 | Property                                                                  | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | ------------------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i43_type )                         | No      | const   | No         | -                                                                    | Print network I/O throughput                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| - [namePrefix](#modules_items_anyOf_i1_oneOf_i43_namePrefix )             | No      | string  | No         | -                                                                    | Show only interfaces whose names start with this prefix                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| - [defaultRouteOnly](#modules_items_anyOf_i1_oneOf_i43_defaultRouteOnly ) | No      | boolean | No         | -                                                                    | Show only interfaces used for the default route<br />Does not work on Android                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| - [detectTotal](#modules_items_anyOf_i1_oneOf_i43_detectTotal )           | No      | boolean | No         | -                                                                    | Detect total bytes instead of current rate                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| - [waitTime](#modules_items_anyOf_i1_oneOf_i43_waitTime )                 | No      | integer | No         | -                                                                    | Wait time (in ms) used to measure the I/O rate (calculated in bytes/sec).<br />Avoid setting this too low, as the kernel requires time to accurately update counters.<br />Ignored if 'detectTotal' is true.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| - [key](#modules_items_anyOf_i1_oneOf_i43_key )                           | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i43_keyColor )                 | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i43_keyIcon )                   | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i43_keyWidth )                 | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i43_outputColor )           | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| - [format](#modules_items_anyOf_i1_oneOf_i43_format )                     | No      | string  | No         | In #/$defs/netioFormat                                               | Output format for the \`NetIO\` module. See Wiki for formatting syntax<br />    1. {rx-size}: Size of data received [per second] (formatted)<br />    2. {tx-size}: Size of data sent [per second] (formatted)<br />    3. {ifname}: Interface name *<br />    4. {is-default-route}: Is default route<br />    5. {rx-bytes}: Size of data received [per second] (in bytes)<br />    6. {tx-bytes}: Size of data sent [per second] (in bytes)<br />    7. {rx-packets}: Number of packets received [per second]<br />    8. {tx-packets}: Number of packets sent [per second]<br />    9. {rx-errors}: Number of errors received [per second]<br />    10. {tx-errors}: Number of errors sent [per second]<br />    11. {rx-drops}: Number of packets dropped when receiving [per second]<br />    12. {tx-drops}: Number of packets dropped when sending [per second] |
-| - [condition](#modules_items_anyOf_i1_oneOf_i43_condition )               | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| - [type](#modules_items_anyOf_i1_oneOf_i44_type )                         | No      | const   | No         | -                                                                    | Print network I/O throughput                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| - [namePrefix](#modules_items_anyOf_i1_oneOf_i44_namePrefix )             | No      | string  | No         | -                                                                    | Show only interfaces whose names start with this prefix                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| - [defaultRouteOnly](#modules_items_anyOf_i1_oneOf_i44_defaultRouteOnly ) | No      | boolean | No         | -                                                                    | Show only interfaces used for the default route<br />Does not work on Android                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| - [detectTotal](#modules_items_anyOf_i1_oneOf_i44_detectTotal )           | No      | boolean | No         | -                                                                    | Detect total bytes instead of current rate                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| - [waitTime](#modules_items_anyOf_i1_oneOf_i44_waitTime )                 | No      | integer | No         | -                                                                    | Wait time (in ms) used to measure the I/O rate (calculated in bytes/sec).<br />Avoid setting this too low, as the kernel requires time to accurately update counters.<br />Ignored if 'detectTotal' is true.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| - [key](#modules_items_anyOf_i1_oneOf_i44_key )                           | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i44_keyColor )                 | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i44_keyIcon )                   | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i44_keyWidth )                 | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i44_outputColor )           | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| - [format](#modules_items_anyOf_i1_oneOf_i44_format )                     | No      | string  | No         | In #/$defs/netioFormat                                               | Output format for the \`NetIO\` module. See Wiki for formatting syntax<br />    1. {rx-size}: Size of data received [per second] (formatted)<br />    2. {tx-size}: Size of data sent [per second] (formatted)<br />    3. {ifname}: Interface name *<br />    4. {is-default-route}: Is default route<br />    5. {rx-bytes}: Size of data received [per second] (in bytes)<br />    6. {tx-bytes}: Size of data sent [per second] (in bytes)<br />    7. {rx-packets}: Number of packets received [per second]<br />    8. {tx-packets}: Number of packets sent [per second]<br />    9. {rx-errors}: Number of errors received [per second]<br />    10. {tx-errors}: Number of errors sent [per second]<br />    11. {rx-drops}: Number of packets dropped when receiving [per second]<br />    12. {tx-drops}: Number of packets dropped when sending [per second] |
+| - [condition](#modules_items_anyOf_i1_oneOf_i44_condition )               | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i43_type"></a>5.1.2.44.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i44_type"></a>5.1.2.45.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > type`
 
 |              |         |
 | ------------ | ------- |
@@ -11987,7 +12118,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"netio"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i43_namePrefix"></a>5.1.2.44.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > namePrefix`
+###### <a name="modules_items_anyOf_i1_oneOf_i44_namePrefix"></a>5.1.2.45.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > namePrefix`
 
 |              |          |
 | ------------ | -------- |
@@ -11996,7 +12127,7 @@ Specific value: `"netio"`
 
 **Description:** Show only interfaces whose names start with this prefix
 
-###### <a name="modules_items_anyOf_i1_oneOf_i43_defaultRouteOnly"></a>5.1.2.44.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > defaultRouteOnly`
+###### <a name="modules_items_anyOf_i1_oneOf_i44_defaultRouteOnly"></a>5.1.2.45.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > defaultRouteOnly`
 
 |              |           |
 | ------------ | --------- |
@@ -12007,7 +12138,7 @@ Specific value: `"netio"`
 **Description:** Show only interfaces used for the default route
 Does not work on Android
 
-###### <a name="modules_items_anyOf_i1_oneOf_i43_detectTotal"></a>5.1.2.44.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > detectTotal`
+###### <a name="modules_items_anyOf_i1_oneOf_i44_detectTotal"></a>5.1.2.45.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > detectTotal`
 
 |              |           |
 | ------------ | --------- |
@@ -12017,7 +12148,7 @@ Does not work on Android
 
 **Description:** Detect total bytes instead of current rate
 
-###### <a name="modules_items_anyOf_i1_oneOf_i43_waitTime"></a>5.1.2.44.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > waitTime`
+###### <a name="modules_items_anyOf_i1_oneOf_i44_waitTime"></a>5.1.2.45.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > waitTime`
 
 |              |           |
 | ------------ | --------- |
@@ -12033,7 +12164,7 @@ Ignored if 'detectTotal' is true.
 | ------------ | ------ |
 | **Minimum**  | &ge; 1 |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i43_key"></a>5.1.2.44.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i44_key"></a>5.1.2.45.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -12044,7 +12175,7 @@ Ignored if 'detectTotal' is true.
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i43_keyColor"></a>5.1.2.44.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i44_keyColor"></a>5.1.2.45.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -12055,7 +12186,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i43_keyIcon"></a>5.1.2.44.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i44_keyIcon"></a>5.1.2.45.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -12065,7 +12196,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i43_keyWidth"></a>5.1.2.44.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i44_keyWidth"></a>5.1.2.45.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -12075,7 +12206,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i43_outputColor"></a>5.1.2.44.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i44_outputColor"></a>5.1.2.45.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -12086,7 +12217,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i43_format"></a>5.1.2.44.11. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i44_format"></a>5.1.2.45.11. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > format`
 
 |                |                     |
 | -------------- | ------------------- |
@@ -12108,7 +12239,7 @@ Use a single space (` `) to hide the key
     11. {rx-drops}: Number of packets dropped when receiving [per second]
     12. {tx-drops}: Number of packets dropped when sending [per second]
 
-###### <a name="modules_items_anyOf_i1_oneOf_i43_condition"></a>5.1.2.44.12. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i44_condition"></a>5.1.2.45.12. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > NetIO > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -12119,7 +12250,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i44"></a>5.1.2.45. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL`
+##### <a name="modules_items_anyOf_i1_oneOf_i45"></a>5.1.2.46. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL`
 
 **Title:** OpenCL
 
@@ -12131,16 +12262,16 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                       |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i44_type )               | No      | const   | No         | -                                                                    | Print the highest OpenCL version supported by the GPU                                                                                                                                   |
-| - [key](#modules_items_anyOf_i1_oneOf_i44_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                              |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i44_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                               |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i44_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                            |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i44_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i44_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                          |
-| - [format](#modules_items_anyOf_i1_oneOf_i44_format )           | No      | string  | No         | In #/$defs/openclFormat                                              | Output format for the \`OpenCL\` module. See Wiki for formatting syntax<br />    1. {version}: Platform version<br />    2. {name}: Platform name<br />    3. {vendor}: Platform vendor |
-| - [condition](#modules_items_anyOf_i1_oneOf_i44_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                        |
+| - [type](#modules_items_anyOf_i1_oneOf_i45_type )               | No      | const   | No         | -                                                                    | Print the highest OpenCL version supported by the GPU                                                                                                                                   |
+| - [key](#modules_items_anyOf_i1_oneOf_i45_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                              |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i45_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                               |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i45_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                            |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i45_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i45_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                          |
+| - [format](#modules_items_anyOf_i1_oneOf_i45_format )           | No      | string  | No         | In #/$defs/openclFormat                                              | Output format for the \`OpenCL\` module. See Wiki for formatting syntax<br />    1. {version}: Platform version<br />    2. {name}: Platform name<br />    3. {vendor}: Platform vendor |
+| - [condition](#modules_items_anyOf_i1_oneOf_i45_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                        |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i44_type"></a>5.1.2.45.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i45_type"></a>5.1.2.46.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > type`
 
 |              |         |
 | ------------ | ------- |
@@ -12151,7 +12282,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"opencl"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i44_key"></a>5.1.2.45.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i45_key"></a>5.1.2.46.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -12162,7 +12293,7 @@ Specific value: `"opencl"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i44_keyColor"></a>5.1.2.45.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i45_keyColor"></a>5.1.2.46.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -12173,7 +12304,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i44_keyIcon"></a>5.1.2.45.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i45_keyIcon"></a>5.1.2.46.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -12183,7 +12314,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i44_keyWidth"></a>5.1.2.45.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i45_keyWidth"></a>5.1.2.46.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -12193,7 +12324,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i44_outputColor"></a>5.1.2.45.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i45_outputColor"></a>5.1.2.46.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -12204,7 +12335,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i44_format"></a>5.1.2.45.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i45_format"></a>5.1.2.46.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > format`
 
 |                |                      |
 | -------------- | -------------------- |
@@ -12217,7 +12348,7 @@ Use a single space (` `) to hide the key
     2. {name}: Platform name
     3. {vendor}: Platform vendor
 
-###### <a name="modules_items_anyOf_i1_oneOf_i44_condition"></a>5.1.2.45.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i45_condition"></a>5.1.2.46.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenCL > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -12228,7 +12359,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i45"></a>5.1.2.46. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL`
+##### <a name="modules_items_anyOf_i1_oneOf_i46"></a>5.1.2.47. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL`
 
 **Title:** OpenGL
 
@@ -12240,17 +12371,17 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type        | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                                                       |
 | --------------------------------------------------------------- | ------- | ----------- | ---------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i45_type )               | No      | const       | No         | -                                                                    | Print the highest OpenGL version supported by the GPU                                                                                                                                                                                                                                   |
-| - [library](#modules_items_anyOf_i1_oneOf_i45_library )         | No      | Combination | No         | -                                                                    | Set the OpenGL context creation library to use                                                                                                                                                                                                                                          |
-| - [key](#modules_items_anyOf_i1_oneOf_i45_key )                 | No      | string      | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                              |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i45_keyColor )       | No      | object      | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                               |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i45_keyIcon )         | No      | string      | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                            |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i45_keyWidth )       | No      | integer     | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i45_outputColor ) | No      | object      | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                          |
-| - [format](#modules_items_anyOf_i1_oneOf_i45_format )           | No      | string      | No         | In #/$defs/openglFormat                                              | Output format for the \`OpenGL\` module. See Wiki for formatting syntax<br />    1. {version}: OpenGL version<br />    2. {renderer}: OpenGL renderer<br />    3. {vendor}: OpenGL vendor<br />    4. {slv}: OpenGL shading language version<br />    5. {library}: OpenGL library used |
-| - [condition](#modules_items_anyOf_i1_oneOf_i45_condition )     | No      | object      | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                        |
+| - [type](#modules_items_anyOf_i1_oneOf_i46_type )               | No      | const       | No         | -                                                                    | Print the highest OpenGL version supported by the GPU                                                                                                                                                                                                                                   |
+| - [library](#modules_items_anyOf_i1_oneOf_i46_library )         | No      | Combination | No         | -                                                                    | Set the OpenGL context creation library to use                                                                                                                                                                                                                                          |
+| - [key](#modules_items_anyOf_i1_oneOf_i46_key )                 | No      | string      | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                              |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i46_keyColor )       | No      | object      | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                               |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i46_keyIcon )         | No      | string      | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                            |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i46_keyWidth )       | No      | integer     | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i46_outputColor ) | No      | object      | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                          |
+| - [format](#modules_items_anyOf_i1_oneOf_i46_format )           | No      | string      | No         | In #/$defs/openglFormat                                              | Output format for the \`OpenGL\` module. See Wiki for formatting syntax<br />    1. {version}: OpenGL version<br />    2. {renderer}: OpenGL renderer<br />    3. {vendor}: OpenGL vendor<br />    4. {slv}: OpenGL shading language version<br />    5. {library}: OpenGL library used |
+| - [condition](#modules_items_anyOf_i1_oneOf_i46_condition )     | No      | object      | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                        |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i45_type"></a>5.1.2.46.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i46_type"></a>5.1.2.47.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > type`
 
 |              |         |
 | ------------ | ------- |
@@ -12261,7 +12392,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"opengl"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i45_library"></a>5.1.2.46.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > library`
+###### <a name="modules_items_anyOf_i1_oneOf_i46_library"></a>5.1.2.47.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > library`
 
 |                           |                  |
 | ------------------------- | ---------------- |
@@ -12274,11 +12405,11 @@ Specific value: `"opengl"`
 
 | One of(Option)                                               |
 | ------------------------------------------------------------ |
-| [item 0](#modules_items_anyOf_i1_oneOf_i45_library_oneOf_i0) |
-| [item 1](#modules_items_anyOf_i1_oneOf_i45_library_oneOf_i1) |
-| [item 2](#modules_items_anyOf_i1_oneOf_i45_library_oneOf_i2) |
+| [item 0](#modules_items_anyOf_i1_oneOf_i46_library_oneOf_i0) |
+| [item 1](#modules_items_anyOf_i1_oneOf_i46_library_oneOf_i1) |
+| [item 2](#modules_items_anyOf_i1_oneOf_i46_library_oneOf_i2) |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i45_library_oneOf_i0"></a>5.1.2.46.2.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > library > oneOf > item 0`
+###### <a name="modules_items_anyOf_i1_oneOf_i46_library_oneOf_i0"></a>5.1.2.47.2.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > library > oneOf > item 0`
 
 |              |         |
 | ------------ | ------- |
@@ -12289,7 +12420,7 @@ Specific value: `"opengl"`
 
 Specific value: `"auto"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i45_library_oneOf_i1"></a>5.1.2.46.2.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > library > oneOf > item 1`
+###### <a name="modules_items_anyOf_i1_oneOf_i46_library_oneOf_i1"></a>5.1.2.47.2.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > library > oneOf > item 1`
 
 |              |         |
 | ------------ | ------- |
@@ -12300,7 +12431,7 @@ Specific value: `"auto"`
 
 Specific value: `"egl"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i45_library_oneOf_i2"></a>5.1.2.46.2.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > library > oneOf > item 2`
+###### <a name="modules_items_anyOf_i1_oneOf_i46_library_oneOf_i2"></a>5.1.2.47.2.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > library > oneOf > item 2`
 
 |              |         |
 | ------------ | ------- |
@@ -12311,7 +12442,7 @@ Specific value: `"egl"`
 
 Specific value: `"glx"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i45_key"></a>5.1.2.46.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i46_key"></a>5.1.2.47.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -12322,7 +12453,7 @@ Specific value: `"glx"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i45_keyColor"></a>5.1.2.46.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i46_keyColor"></a>5.1.2.47.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -12333,7 +12464,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i45_keyIcon"></a>5.1.2.46.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i46_keyIcon"></a>5.1.2.47.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -12343,7 +12474,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i45_keyWidth"></a>5.1.2.46.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i46_keyWidth"></a>5.1.2.47.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -12353,7 +12484,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i45_outputColor"></a>5.1.2.46.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i46_outputColor"></a>5.1.2.47.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -12364,7 +12495,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i45_format"></a>5.1.2.46.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i46_format"></a>5.1.2.47.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > format`
 
 |                |                      |
 | -------------- | -------------------- |
@@ -12379,7 +12510,7 @@ Use a single space (` `) to hide the key
     4. {slv}: OpenGL shading language version
     5. {library}: OpenGL library used
 
-###### <a name="modules_items_anyOf_i1_oneOf_i45_condition"></a>5.1.2.46.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i46_condition"></a>5.1.2.47.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > OpenGL > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -12390,7 +12521,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i46"></a>5.1.2.47. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System`
+##### <a name="modules_items_anyOf_i1_oneOf_i47"></a>5.1.2.48. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System`
 
 **Title:** Operating System
 
@@ -12402,16 +12533,16 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i46_type )               | No      | const   | No         | -                                                                    | Print the OS or Linux distribution name and version                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| - [key](#modules_items_anyOf_i1_oneOf_i46_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i46_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i46_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i46_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i46_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| - [format](#modules_items_anyOf_i1_oneOf_i46_format )           | No      | string  | No         | In #/$defs/osFormat                                                  | Output format for the \`OS\` module. See Wiki for formatting syntax<br />    1. {sysname}: Name of the kernel *<br />    2. {name}: Name of the OS *<br />    3. {pretty-name}: Pretty name of the OS, if available<br />    4. {id}: ID of the OS<br />    5. {id-like}: ID like of the OS<br />    6. {variant}: Variant of the OS<br />    7. {variant-id}: Variant ID of the OS<br />    8. {version}: Version of the OS<br />    9. {version-id}: Version ID of the OS<br />    10. {codename}: Version codename of the OS<br />    11. {build-id}: Build ID of the OS<br />    12. {arch}: Architecture of the OS<br />    13. {kernel-release}: Release of the kernel |
-| - [condition](#modules_items_anyOf_i1_oneOf_i46_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| - [type](#modules_items_anyOf_i1_oneOf_i47_type )               | No      | const   | No         | -                                                                    | Print the OS or Linux distribution name and version                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| - [key](#modules_items_anyOf_i1_oneOf_i47_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i47_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i47_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i47_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i47_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| - [format](#modules_items_anyOf_i1_oneOf_i47_format )           | No      | string  | No         | In #/$defs/osFormat                                                  | Output format for the \`OS\` module. See Wiki for formatting syntax<br />    1. {sysname}: Name of the kernel *<br />    2. {name}: Name of the OS *<br />    3. {pretty-name}: Pretty name of the OS, if available<br />    4. {id}: ID of the OS<br />    5. {id-like}: ID like of the OS<br />    6. {variant}: Variant of the OS<br />    7. {variant-id}: Variant ID of the OS<br />    8. {version}: Version of the OS<br />    9. {version-id}: Version ID of the OS<br />    10. {codename}: Version codename of the OS<br />    11. {build-id}: Build ID of the OS<br />    12. {arch}: Architecture of the OS<br />    13. {kernel-release}: Release of the kernel |
+| - [condition](#modules_items_anyOf_i1_oneOf_i47_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i46_type"></a>5.1.2.47.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i47_type"></a>5.1.2.48.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > type`
 
 |              |         |
 | ------------ | ------- |
@@ -12422,7 +12553,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"os"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i46_key"></a>5.1.2.47.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i47_key"></a>5.1.2.48.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -12433,7 +12564,7 @@ Specific value: `"os"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i46_keyColor"></a>5.1.2.47.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i47_keyColor"></a>5.1.2.48.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -12444,7 +12575,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i46_keyIcon"></a>5.1.2.47.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i47_keyIcon"></a>5.1.2.48.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -12454,7 +12585,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i46_keyWidth"></a>5.1.2.47.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i47_keyWidth"></a>5.1.2.48.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -12464,7 +12595,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i46_outputColor"></a>5.1.2.47.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i47_outputColor"></a>5.1.2.48.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -12475,7 +12606,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i46_format"></a>5.1.2.47.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i47_format"></a>5.1.2.48.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > format`
 
 |                |                  |
 | -------------- | ---------------- |
@@ -12498,7 +12629,7 @@ Use a single space (` `) to hide the key
     12. {arch}: Architecture of the OS
     13. {kernel-release}: Release of the kernel
 
-###### <a name="modules_items_anyOf_i1_oneOf_i46_condition"></a>5.1.2.47.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i47_condition"></a>5.1.2.48.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Operating System > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -12509,7 +12640,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i47"></a>5.1.2.48. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages`
+##### <a name="modules_items_anyOf_i1_oneOf_i48"></a>5.1.2.49. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages`
 
 **Title:** Packages
 
@@ -12521,18 +12652,18 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type        | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | --------------------------------------------------------------- | ------- | ----------- | ---------- | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| - [type](#modules_items_anyOf_i1_oneOf_i47_type )               | No      | const       | No         | -                                                                    | List installed package managers and count of installed packages                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| - [disabled](#modules_items_anyOf_i1_oneOf_i47_disabled )       | No      | Combination | No         | -                                                                    | -                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| - [combined](#modules_items_anyOf_i1_oneOf_i47_combined )       | No      | boolean     | No         | -                                                                    | Whether to combine related package managers into single counts (e.g., nix-system + nix-user = nix)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| - [key](#modules_items_anyOf_i1_oneOf_i47_key )                 | No      | string      | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i47_keyColor )       | No      | object      | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i47_keyIcon )         | No      | string      | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i47_keyWidth )       | No      | integer     | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i47_outputColor ) | No      | object      | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| - [format](#modules_items_anyOf_i1_oneOf_i47_format )           | No      | string      | No         | In #/$defs/packagesFormat                                            | Output format for the \`Packages\` module. See Wiki for formatting syntax<br />    1. {am-system}: Number of am-system packages<br />    2. {am-user}: Number of am-user (aka appman) packages<br />    3. {appimage}: Number of appimage packages<br />    4. {apk}: Number of apk packages<br />    5. {brew}: Number of brew packages<br />    6. {brew-cask}: Number of brew-cask packages<br />    7. {cards}: Number of cards packages<br />    8. {choco}: Number of choco packages<br />    9. {crux}: Number of crux packages<br />    10. {dpkg}: Number of dpkg packages<br />    11. {emerge}: Number of emerge packages<br />    12. {eopkg}: Number of eopkg packages<br />    13. {flatpak-system}: Number of flatpak-system app packages<br />    14. {flatpak-user}: Number of flatpak-user app packages<br />    15. {guix-home}: Number of guix-home packages<br />    16. {guix-system}: Number of guix-system packages<br />    17. {guix-user}: Number of guix-user packages<br />    18. {hpkg-system}: Number of hpkg-system packages<br />    19. {hpkg-user}: Number of hpkg-user packages<br />    20. {install-release}: Number of install-release packages<br />    21. {kiss}: Number of kiss packages<br />    22. {linglong}: Number of linglong packages<br />    23. {lpkg}: Number of lpkg packages<br />    24. {lpkgbuild}: Number of lpkgbuild packages<br />    25. {macports}: Number of macports packages<br />    26. {mport}: Number of mport packages<br />    27. {moss}: Number of moss packages<br />    28. {nix-default}: Number of nix-default packages<br />    29. {nix-system}: Number of nix-system packages<br />    30. {nix-user}: Number of nix-user packages<br />    31. {opkg}: Number of opkg packages<br />    32. {pacman}: Number of pacman packages<br />    33. {pacman-branch}: Pacman branch on manjaro<br />    34. {pacstall}: Number of pacstall packages<br />    35. {paludis}: Number of paludis packages<br />    36. {pisi}: Number of pisi packages<br />    37. {pkg}: Number of pkg packages<br />    38. {pkgsrc}: Number of pkgsrc packages<br />    39. {pkgtool}: Number of pkgtool packages<br />    40. {porg}: Number of porg packages<br />    41. {rpm}: Number of rpm packages<br />    42. {rum}: Number of rum overlay packages<br />    43. {scoop-global}: Number of scoop-global packages<br />    44. {scoop-user}: Number of scoop-user packages<br />    45. {snap}: Number of snap packages<br />    46. {soar}: Number of soar packages<br />    47. {sorcery}: Number of sorcery packages<br />    48. {winget}: Number of winget packages<br />    49. {xbps}: Number of xbps packages<br />    50. {brew-all}: Total number of all brew packages<br />    51. {flatpak-all}: Total number of all flatpak app packages<br />    52. {guix-all}: Total number of all guix packages<br />    53. {hpkg-all}: Total number of all hpkg packages<br />    54. {nix-all}: Total number of all nix packages<br />    55. {all}: Number of all packages |
-| - [condition](#modules_items_anyOf_i1_oneOf_i47_condition )     | No      | object      | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| - [type](#modules_items_anyOf_i1_oneOf_i48_type )               | No      | const       | No         | -                                                                    | List installed package managers and count of installed packages                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| - [disabled](#modules_items_anyOf_i1_oneOf_i48_disabled )       | No      | Combination | No         | -                                                                    | -                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| - [combined](#modules_items_anyOf_i1_oneOf_i48_combined )       | No      | boolean     | No         | -                                                                    | Whether to combine related package managers into single counts (e.g., nix-system + nix-user = nix)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| - [key](#modules_items_anyOf_i1_oneOf_i48_key )                 | No      | string      | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i48_keyColor )       | No      | object      | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i48_keyIcon )         | No      | string      | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i48_keyWidth )       | No      | integer     | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i48_outputColor ) | No      | object      | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| - [format](#modules_items_anyOf_i1_oneOf_i48_format )           | No      | string      | No         | In #/$defs/packagesFormat                                            | Output format for the \`Packages\` module. See Wiki for formatting syntax<br />    1. {am-system}: Number of am-system packages<br />    2. {am-user}: Number of am-user (aka appman) packages<br />    3. {appimage}: Number of appimage packages<br />    4. {apk}: Number of apk packages<br />    5. {brew}: Number of brew packages<br />    6. {brew-cask}: Number of brew-cask packages<br />    7. {cards}: Number of cards packages<br />    8. {choco}: Number of choco packages<br />    9. {crux}: Number of crux packages<br />    10. {dpkg}: Number of dpkg packages<br />    11. {emerge}: Number of emerge packages<br />    12. {eopkg}: Number of eopkg packages<br />    13. {flatpak-system}: Number of flatpak-system app packages<br />    14. {flatpak-user}: Number of flatpak-user app packages<br />    15. {guix-home}: Number of guix-home packages<br />    16. {guix-system}: Number of guix-system packages<br />    17. {guix-user}: Number of guix-user packages<br />    18. {hpkg-system}: Number of hpkg-system packages<br />    19. {hpkg-user}: Number of hpkg-user packages<br />    20. {install-release}: Number of install-release packages<br />    21. {kiss}: Number of kiss packages<br />    22. {linglong}: Number of linglong packages<br />    23. {lpkg}: Number of lpkg packages<br />    24. {lpkgbuild}: Number of lpkgbuild packages<br />    25. {macports}: Number of macports packages<br />    26. {mport}: Number of mport packages<br />    27. {moss}: Number of moss packages<br />    28. {nix-default}: Number of nix-default packages<br />    29. {nix-system}: Number of nix-system packages<br />    30. {nix-user}: Number of nix-user packages<br />    31. {opkg}: Number of opkg packages<br />    32. {pacman}: Number of pacman packages<br />    33. {pacman-branch}: Pacman branch on manjaro<br />    34. {pacstall}: Number of pacstall packages<br />    35. {paludis}: Number of paludis packages<br />    36. {pisi}: Number of pisi packages<br />    37. {pkg}: Number of pkg packages<br />    38. {pkgsrc}: Number of pkgsrc packages<br />    39. {pkgtool}: Number of pkgtool packages<br />    40. {porg}: Number of porg packages<br />    41. {rpm}: Number of rpm packages<br />    42. {rum}: Number of rum overlay packages<br />    43. {scoop-global}: Number of scoop-global packages<br />    44. {scoop-user}: Number of scoop-user packages<br />    45. {snap}: Number of snap packages<br />    46. {soar}: Number of soar packages<br />    47. {sorcery}: Number of sorcery packages<br />    48. {winget}: Number of winget packages<br />    49. {xbps}: Number of xbps packages<br />    50. {brew-all}: Total number of all brew packages<br />    51. {flatpak-all}: Total number of all flatpak app packages<br />    52. {guix-all}: Total number of all guix packages<br />    53. {hpkg-all}: Total number of all hpkg packages<br />    54. {nix-all}: Total number of all nix packages<br />    55. {all}: Number of all packages |
+| - [condition](#modules_items_anyOf_i1_oneOf_i48_condition )     | No      | object      | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i47_type"></a>5.1.2.48.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i48_type"></a>5.1.2.49.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > type`
 
 |              |         |
 | ------------ | ------- |
@@ -12543,7 +12674,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"packages"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i47_disabled"></a>5.1.2.48.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > disabled`
+###### <a name="modules_items_anyOf_i1_oneOf_i48_disabled"></a>5.1.2.49.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > disabled`
 
 |                           |                  |
 | ------------------------- | ---------------- |
@@ -12553,10 +12684,10 @@ Specific value: `"packages"`
 
 | One of(Option)                                                |
 | ------------------------------------------------------------- |
-| [item 0](#modules_items_anyOf_i1_oneOf_i47_disabled_oneOf_i0) |
-| [item 1](#modules_items_anyOf_i1_oneOf_i47_disabled_oneOf_i1) |
+| [item 0](#modules_items_anyOf_i1_oneOf_i48_disabled_oneOf_i0) |
+| [item 1](#modules_items_anyOf_i1_oneOf_i48_disabled_oneOf_i1) |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i47_disabled_oneOf_i0"></a>5.1.2.48.2.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > disabled > oneOf > item 0`
+###### <a name="modules_items_anyOf_i1_oneOf_i48_disabled_oneOf_i0"></a>5.1.2.49.2.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > disabled > oneOf > item 0`
 
 |              |                             |
 | ------------ | --------------------------- |
@@ -12576,9 +12707,9 @@ Warning: Some detection methods can be very slow.
 
 | Each item of this array must be                                           | Description |
 | ------------------------------------------------------------------------- | ----------- |
-| [item 0 items](#modules_items_anyOf_i1_oneOf_i47_disabled_oneOf_i0_items) | -           |
+| [item 0 items](#modules_items_anyOf_i1_oneOf_i48_disabled_oneOf_i0_items) | -           |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i47_disabled_oneOf_i0_items"></a>5.1.2.48.2.1.1. JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > disabled > oneOf > item 0 > item 0 items
+###### <a name="modules_items_anyOf_i1_oneOf_i48_disabled_oneOf_i0_items"></a>5.1.2.49.2.1.1. JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > disabled > oneOf > item 0 > item 0 items
 
 |              |                    |
 | ------------ | ------------------ |
@@ -12626,7 +12757,7 @@ Must be one of:
 * "winget"
 * "xbps"
 
-###### <a name="modules_items_anyOf_i1_oneOf_i47_disabled_oneOf_i1"></a>5.1.2.48.2.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > disabled > oneOf > item 1`
+###### <a name="modules_items_anyOf_i1_oneOf_i48_disabled_oneOf_i1"></a>5.1.2.49.2.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > disabled > oneOf > item 1`
 
 |              |        |
 | ------------ | ------ |
@@ -12635,7 +12766,7 @@ Must be one of:
 
 **Description:** Enable all package managers
 
-###### <a name="modules_items_anyOf_i1_oneOf_i47_combined"></a>5.1.2.48.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > combined`
+###### <a name="modules_items_anyOf_i1_oneOf_i48_combined"></a>5.1.2.49.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > combined`
 
 |              |           |
 | ------------ | --------- |
@@ -12645,7 +12776,7 @@ Must be one of:
 
 **Description:** Whether to combine related package managers into single counts (e.g., nix-system + nix-user = nix)
 
-###### <a name="modules_items_anyOf_i1_oneOf_i47_key"></a>5.1.2.48.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i48_key"></a>5.1.2.49.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -12656,7 +12787,7 @@ Must be one of:
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i47_keyColor"></a>5.1.2.48.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i48_keyColor"></a>5.1.2.49.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -12667,7 +12798,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i47_keyIcon"></a>5.1.2.48.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i48_keyIcon"></a>5.1.2.49.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -12677,7 +12808,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i47_keyWidth"></a>5.1.2.48.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i48_keyWidth"></a>5.1.2.49.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -12687,7 +12818,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i47_outputColor"></a>5.1.2.48.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i48_outputColor"></a>5.1.2.49.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -12698,7 +12829,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i47_format"></a>5.1.2.48.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i48_format"></a>5.1.2.49.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > format`
 
 |                |                        |
 | -------------- | ---------------------- |
@@ -12763,7 +12894,7 @@ Use a single space (` `) to hide the key
     54. {nix-all}: Total number of all nix packages
     55. {all}: Number of all packages
 
-###### <a name="modules_items_anyOf_i1_oneOf_i47_condition"></a>5.1.2.48.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i48_condition"></a>5.1.2.49.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Packages > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -12774,7 +12905,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i48"></a>5.1.2.49. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk`
+##### <a name="modules_items_anyOf_i1_oneOf_i49"></a>5.1.2.50. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk`
 
 **Title:** Physical Disk
 
@@ -12786,22 +12917,22 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i48_type )               | No      | const   | No         | -                                                                    | Print physical disk information                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| - [namePrefix](#modules_items_anyOf_i1_oneOf_i48_namePrefix )   | No      | string  | No         | -                                                                    | Show disks with given name prefix only                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| - [hideVirtual](#modules_items_anyOf_i1_oneOf_i48_hideVirtual ) | No      | boolean | No         | -                                                                    | Hide virtual disks (e.g. loop, RAM or file baked disks)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| - [hideUnused](#modules_items_anyOf_i1_oneOf_i48_hideUnused )   | No      | boolean | No         | -                                                                    | Hide disks with \`size == 0\` (likely unused/unconnected)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| - [temp](#modules_items_anyOf_i1_oneOf_i48_temp )               | No      | object  | No         | Same as [temp](#modules_items_anyOf_i1_oneOf_i1_temp )               | Whether to detect and display temperature, if supported                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| - [health](#modules_items_anyOf_i1_oneOf_i48_health )           | No      | boolean | No         | -                                                                    | Whether to detect and display drive health (NVMe wear / SMART status), if supported. On Windows and macOS, checking ATA disks may wake them from sleep                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| - [percent](#modules_items_anyOf_i1_oneOf_i48_percent )         | No      | object  | No         | Same as [percent](#modules_items_anyOf_i1_oneOf_i1_percent )         | Color thresholds for percentage output                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| - [key](#modules_items_anyOf_i1_oneOf_i48_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i48_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i48_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i48_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i48_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| - [format](#modules_items_anyOf_i1_oneOf_i48_format )           | No      | string  | No         | In #/$defs/physicaldiskFormat                                        | Output format for the \`PhysicalDisk\` module. See Wiki for formatting syntax<br />    1. {size}: Device size (formatted)<br />    2. {name}: Device name *<br />    3. {interconnect}: Device interconnect type<br />    4. {dev-path}: Device raw file path *<br />    5. {serial}: Serial number<br />    6. {physical-type}: Device kind (SSD or HDD)<br />    7. {removable-type}: Device kind (Removable or Fixed)<br />    8. {readonly-type}: Device kind (Read-only or Read-write)<br />    9. {revision}: Product revision<br />    10. {temperature}: Device temperature (formatted)<br />    11. {health}: Device health, 100 - percentage used (formatted)<br />    12. {percent-used}: Percentage of rated endurance used<br />    13. {available-spare}: Remaining spare capacity<br />    14. {critical-warning}: Critical warnings (NVMe warnings or ATA SMART failing status) |
-| - [condition](#modules_items_anyOf_i1_oneOf_i48_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| - [type](#modules_items_anyOf_i1_oneOf_i49_type )               | No      | const   | No         | -                                                                    | Print physical disk information                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| - [namePrefix](#modules_items_anyOf_i1_oneOf_i49_namePrefix )   | No      | string  | No         | -                                                                    | Show disks with given name prefix only                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| - [hideVirtual](#modules_items_anyOf_i1_oneOf_i49_hideVirtual ) | No      | boolean | No         | -                                                                    | Hide virtual disks (e.g. loop, RAM or file baked disks)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| - [hideUnused](#modules_items_anyOf_i1_oneOf_i49_hideUnused )   | No      | boolean | No         | -                                                                    | Hide disks with \`size == 0\` (likely unused/unconnected)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| - [temp](#modules_items_anyOf_i1_oneOf_i49_temp )               | No      | object  | No         | Same as [temp](#modules_items_anyOf_i1_oneOf_i1_temp )               | Whether to detect and display temperature, if supported                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| - [health](#modules_items_anyOf_i1_oneOf_i49_health )           | No      | boolean | No         | -                                                                    | Whether to detect and display drive health (NVMe wear / SMART status), if supported. On Windows and macOS, checking ATA disks may wake them from sleep                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| - [percent](#modules_items_anyOf_i1_oneOf_i49_percent )         | No      | object  | No         | Same as [percent](#modules_items_anyOf_i1_oneOf_i1_percent )         | Color thresholds for percentage output                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| - [key](#modules_items_anyOf_i1_oneOf_i49_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i49_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i49_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i49_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i49_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| - [format](#modules_items_anyOf_i1_oneOf_i49_format )           | No      | string  | No         | In #/$defs/physicaldiskFormat                                        | Output format for the \`PhysicalDisk\` module. See Wiki for formatting syntax<br />    1. {size}: Device size (formatted)<br />    2. {name}: Device name *<br />    3. {interconnect}: Device interconnect type<br />    4. {dev-path}: Device raw file path *<br />    5. {serial}: Serial number<br />    6. {physical-type}: Device kind (SSD or HDD)<br />    7. {removable-type}: Device kind (Removable or Fixed)<br />    8. {readonly-type}: Device kind (Read-only or Read-write)<br />    9. {revision}: Product revision<br />    10. {temperature}: Device temperature (formatted)<br />    11. {health}: Device health, 100 - percentage used (formatted)<br />    12. {percent-used}: Percentage of rated endurance used<br />    13. {available-spare}: Remaining spare capacity<br />    14. {critical-warning}: Critical warnings (NVMe warnings or ATA SMART failing status) |
+| - [condition](#modules_items_anyOf_i1_oneOf_i49_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i48_type"></a>5.1.2.49.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i49_type"></a>5.1.2.50.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > type`
 
 |              |         |
 | ------------ | ------- |
@@ -12812,7 +12943,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"physicaldisk"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i48_namePrefix"></a>5.1.2.49.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > namePrefix`
+###### <a name="modules_items_anyOf_i1_oneOf_i49_namePrefix"></a>5.1.2.50.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > namePrefix`
 
 |              |          |
 | ------------ | -------- |
@@ -12821,7 +12952,7 @@ Specific value: `"physicaldisk"`
 
 **Description:** Show disks with given name prefix only
 
-###### <a name="modules_items_anyOf_i1_oneOf_i48_hideVirtual"></a>5.1.2.49.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > hideVirtual`
+###### <a name="modules_items_anyOf_i1_oneOf_i49_hideVirtual"></a>5.1.2.50.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > hideVirtual`
 
 |              |           |
 | ------------ | --------- |
@@ -12831,7 +12962,7 @@ Specific value: `"physicaldisk"`
 
 **Description:** Hide virtual disks (e.g. loop, RAM or file baked disks)
 
-###### <a name="modules_items_anyOf_i1_oneOf_i48_hideUnused"></a>5.1.2.49.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > hideUnused`
+###### <a name="modules_items_anyOf_i1_oneOf_i49_hideUnused"></a>5.1.2.50.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > hideUnused`
 
 |              |           |
 | ------------ | --------- |
@@ -12841,7 +12972,7 @@ Specific value: `"physicaldisk"`
 
 **Description:** Hide disks with `size == 0` (likely unused/unconnected)
 
-###### <a name="modules_items_anyOf_i1_oneOf_i48_temp"></a>5.1.2.49.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > temp`
+###### <a name="modules_items_anyOf_i1_oneOf_i49_temp"></a>5.1.2.50.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > temp`
 
 |                           |                                               |
 | ------------------------- | --------------------------------------------- |
@@ -12852,7 +12983,7 @@ Specific value: `"physicaldisk"`
 
 **Description:** Whether to detect and display temperature, if supported
 
-###### <a name="modules_items_anyOf_i1_oneOf_i48_health"></a>5.1.2.49.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > health`
+###### <a name="modules_items_anyOf_i1_oneOf_i49_health"></a>5.1.2.50.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > health`
 
 |              |           |
 | ------------ | --------- |
@@ -12862,7 +12993,7 @@ Specific value: `"physicaldisk"`
 
 **Description:** Whether to detect and display drive health (NVMe wear / SMART status), if supported. On Windows and macOS, checking ATA disks may wake them from sleep
 
-###### <a name="modules_items_anyOf_i1_oneOf_i48_percent"></a>5.1.2.49.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > percent`
+###### <a name="modules_items_anyOf_i1_oneOf_i49_percent"></a>5.1.2.50.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > percent`
 
 |                           |                                                     |
 | ------------------------- | --------------------------------------------------- |
@@ -12873,7 +13004,7 @@ Specific value: `"physicaldisk"`
 
 **Description:** Color thresholds for percentage output
 
-###### <a name="modules_items_anyOf_i1_oneOf_i48_key"></a>5.1.2.49.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i49_key"></a>5.1.2.50.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -12884,7 +13015,7 @@ Specific value: `"physicaldisk"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i48_keyColor"></a>5.1.2.49.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i49_keyColor"></a>5.1.2.50.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -12895,7 +13026,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i48_keyIcon"></a>5.1.2.49.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i49_keyIcon"></a>5.1.2.50.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -12905,7 +13036,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i48_keyWidth"></a>5.1.2.49.11. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i49_keyWidth"></a>5.1.2.50.11. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -12915,7 +13046,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i48_outputColor"></a>5.1.2.49.12. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i49_outputColor"></a>5.1.2.50.12. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -12926,7 +13057,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i48_format"></a>5.1.2.49.13. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i49_format"></a>5.1.2.50.13. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > format`
 
 |                |                            |
 | -------------- | -------------------------- |
@@ -12950,7 +13081,7 @@ Use a single space (` `) to hide the key
     13. {available-spare}: Remaining spare capacity
     14. {critical-warning}: Critical warnings (NVMe warnings or ATA SMART failing status)
 
-###### <a name="modules_items_anyOf_i1_oneOf_i48_condition"></a>5.1.2.49.14. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i49_condition"></a>5.1.2.50.14. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Disk > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -12961,7 +13092,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i49"></a>5.1.2.50. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory`
+##### <a name="modules_items_anyOf_i1_oneOf_i50"></a>5.1.2.51. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory`
 
 **Title:** Physical Memory
 
@@ -12973,17 +13104,17 @@ Use a single space (` `) to hide the key
 
 | Property                                                              | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | --------------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i49_type )                     | No      | const   | No         | -                                                                    | Print system physical memory devices                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| - [showEmptySlots](#modules_items_anyOf_i1_oneOf_i49_showEmptySlots ) | No      | boolean | No         | -                                                                    | Whether to show uninstalled memory slots                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| - [key](#modules_items_anyOf_i1_oneOf_i49_key )                       | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i49_keyColor )             | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i49_keyIcon )               | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i49_keyWidth )             | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i49_outputColor )       | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| - [format](#modules_items_anyOf_i1_oneOf_i49_format )                 | No      | string  | No         | In #/$defs/physicalmemoryFormat                                      | Output format for the \`PhysicalMemory\` module. See Wiki for formatting syntax<br />    1. {bytes}: Size (in bytes)<br />    2. {size}: Size formatted<br />    3. {max-speed}: Max speed (in MT/s)<br />    4. {running-speed}: Running speed (in MT/s)<br />    5. {type}: Type (DDR4, DDR5, etc.)<br />    6. {form-factor}: Form factor (SODIMM, DIMM, etc.)<br />    7. {locator}: Bank/Device Locator (BANK0/SIMM0, BANK0/SIMM1, etc.)<br />    8. {vendor}: Vendor<br />    9. {serial}: Serial number<br />    10. {part-number}: Part number<br />    11. {is-ecc-enabled}: True if ECC enabled<br />    12. {is-installed}: True if a memory module is installed in the slot |
-| - [condition](#modules_items_anyOf_i1_oneOf_i49_condition )           | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| - [type](#modules_items_anyOf_i1_oneOf_i50_type )                     | No      | const   | No         | -                                                                    | Print system physical memory devices                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| - [showEmptySlots](#modules_items_anyOf_i1_oneOf_i50_showEmptySlots ) | No      | boolean | No         | -                                                                    | Whether to show uninstalled memory slots                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| - [key](#modules_items_anyOf_i1_oneOf_i50_key )                       | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i50_keyColor )             | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i50_keyIcon )               | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i50_keyWidth )             | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i50_outputColor )       | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| - [format](#modules_items_anyOf_i1_oneOf_i50_format )                 | No      | string  | No         | In #/$defs/physicalmemoryFormat                                      | Output format for the \`PhysicalMemory\` module. See Wiki for formatting syntax<br />    1. {bytes}: Size (in bytes)<br />    2. {size}: Size formatted<br />    3. {max-speed}: Max speed (in MT/s)<br />    4. {running-speed}: Running speed (in MT/s)<br />    5. {type}: Type (DDR4, DDR5, etc.)<br />    6. {form-factor}: Form factor (SODIMM, DIMM, etc.)<br />    7. {locator}: Bank/Device Locator (BANK0/SIMM0, BANK0/SIMM1, etc.)<br />    8. {vendor}: Vendor<br />    9. {serial}: Serial number<br />    10. {part-number}: Part number<br />    11. {is-ecc-enabled}: True if ECC enabled<br />    12. {is-installed}: True if a memory module is installed in the slot |
+| - [condition](#modules_items_anyOf_i1_oneOf_i50_condition )           | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i49_type"></a>5.1.2.50.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i50_type"></a>5.1.2.51.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > type`
 
 |              |         |
 | ------------ | ------- |
@@ -12994,7 +13125,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"physicalmemory"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i49_showEmptySlots"></a>5.1.2.50.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > showEmptySlots`
+###### <a name="modules_items_anyOf_i1_oneOf_i50_showEmptySlots"></a>5.1.2.51.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > showEmptySlots`
 
 |              |           |
 | ------------ | --------- |
@@ -13004,7 +13135,7 @@ Specific value: `"physicalmemory"`
 
 **Description:** Whether to show uninstalled memory slots
 
-###### <a name="modules_items_anyOf_i1_oneOf_i49_key"></a>5.1.2.50.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i50_key"></a>5.1.2.51.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -13015,7 +13146,7 @@ Specific value: `"physicalmemory"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i49_keyColor"></a>5.1.2.50.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i50_keyColor"></a>5.1.2.51.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -13026,7 +13157,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i49_keyIcon"></a>5.1.2.50.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i50_keyIcon"></a>5.1.2.51.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -13036,7 +13167,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i49_keyWidth"></a>5.1.2.50.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i50_keyWidth"></a>5.1.2.51.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -13046,7 +13177,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i49_outputColor"></a>5.1.2.50.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i50_outputColor"></a>5.1.2.51.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -13057,7 +13188,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i49_format"></a>5.1.2.50.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i50_format"></a>5.1.2.51.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > format`
 
 |                |                              |
 | -------------- | ---------------------------- |
@@ -13079,7 +13210,7 @@ Use a single space (` `) to hide the key
     11. {is-ecc-enabled}: True if ECC enabled
     12. {is-installed}: True if a memory module is installed in the slot
 
-###### <a name="modules_items_anyOf_i1_oneOf_i49_condition"></a>5.1.2.50.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i50_condition"></a>5.1.2.51.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Physical Memory > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -13090,7 +13221,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i50"></a>5.1.2.51. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player`
+##### <a name="modules_items_anyOf_i1_oneOf_i51"></a>5.1.2.52. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player`
 
 **Title:** Player
 
@@ -13102,16 +13233,16 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i50_type )               | No      | const   | No         | -                                                                    | Print the music player name that is currently active                                                                                                                                                             |
-| - [key](#modules_items_anyOf_i1_oneOf_i50_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                       |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i50_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                        |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i50_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                     |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i50_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                         |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i50_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                   |
-| - [format](#modules_items_anyOf_i1_oneOf_i50_format )           | No      | string  | No         | In #/$defs/playerFormat                                              | Output format for the \`Player\` module. See Wiki for formatting syntax<br />    1. {player}: Pretty player name<br />    2. {name}: Player name<br />    3. {id}: Player Identifier<br />    4. {url}: URL name |
-| - [condition](#modules_items_anyOf_i1_oneOf_i50_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                 |
+| - [type](#modules_items_anyOf_i1_oneOf_i51_type )               | No      | const   | No         | -                                                                    | Print the music player name that is currently active                                                                                                                                                             |
+| - [key](#modules_items_anyOf_i1_oneOf_i51_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                       |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i51_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                        |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i51_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                     |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i51_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                         |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i51_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                   |
+| - [format](#modules_items_anyOf_i1_oneOf_i51_format )           | No      | string  | No         | In #/$defs/playerFormat                                              | Output format for the \`Player\` module. See Wiki for formatting syntax<br />    1. {player}: Pretty player name<br />    2. {name}: Player name<br />    3. {id}: Player Identifier<br />    4. {url}: URL name |
+| - [condition](#modules_items_anyOf_i1_oneOf_i51_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                 |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i50_type"></a>5.1.2.51.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i51_type"></a>5.1.2.52.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > type`
 
 |              |         |
 | ------------ | ------- |
@@ -13122,7 +13253,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"player"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i50_key"></a>5.1.2.51.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i51_key"></a>5.1.2.52.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -13133,7 +13264,7 @@ Specific value: `"player"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i50_keyColor"></a>5.1.2.51.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i51_keyColor"></a>5.1.2.52.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -13144,7 +13275,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i50_keyIcon"></a>5.1.2.51.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i51_keyIcon"></a>5.1.2.52.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -13154,7 +13285,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i50_keyWidth"></a>5.1.2.51.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i51_keyWidth"></a>5.1.2.52.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -13164,7 +13295,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i50_outputColor"></a>5.1.2.51.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i51_outputColor"></a>5.1.2.52.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -13175,7 +13306,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i50_format"></a>5.1.2.51.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i51_format"></a>5.1.2.52.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > format`
 
 |                |                      |
 | -------------- | -------------------- |
@@ -13189,7 +13320,7 @@ Use a single space (` `) to hide the key
     3. {id}: Player Identifier
     4. {url}: URL name
 
-###### <a name="modules_items_anyOf_i1_oneOf_i50_condition"></a>5.1.2.51.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i51_condition"></a>5.1.2.52.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Player > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -13200,7 +13331,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i51"></a>5.1.2.52. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter`
+##### <a name="modules_items_anyOf_i1_oneOf_i52"></a>5.1.2.53. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter`
 
 **Title:** Power Adapter
 
@@ -13212,16 +13343,16 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                                                                                                                                              |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| - [type](#modules_items_anyOf_i1_oneOf_i51_type )               | No      | const   | No         | -                                                                    | Print power adapter name and charging watts                                                                                                                                                                                                                                                                                                                                    |
-| - [key](#modules_items_anyOf_i1_oneOf_i51_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                     |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i51_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                      |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i51_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                   |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i51_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                       |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i51_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                 |
-| - [format](#modules_items_anyOf_i1_oneOf_i51_format )           | No      | string  | No         | In #/$defs/poweradapterFormat                                        | Output format for the \`PowerAdapter\` module. See Wiki for formatting syntax<br />    1. {watts}: Power adapter watts<br />    2. {name}: Power adapter name<br />    3. {manufacturer}: Power adapter manufacturer<br />    4. {model-name}: Power adapter model name<br />    5. {description}: Power adapter description<br />    6. {serial}: Power adapter serial number |
-| - [condition](#modules_items_anyOf_i1_oneOf_i51_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                               |
+| - [type](#modules_items_anyOf_i1_oneOf_i52_type )               | No      | const   | No         | -                                                                    | Print power adapter name and charging watts                                                                                                                                                                                                                                                                                                                                    |
+| - [key](#modules_items_anyOf_i1_oneOf_i52_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                     |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i52_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                      |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i52_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                   |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i52_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                       |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i52_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                 |
+| - [format](#modules_items_anyOf_i1_oneOf_i52_format )           | No      | string  | No         | In #/$defs/poweradapterFormat                                        | Output format for the \`PowerAdapter\` module. See Wiki for formatting syntax<br />    1. {watts}: Power adapter watts<br />    2. {name}: Power adapter name<br />    3. {manufacturer}: Power adapter manufacturer<br />    4. {model-name}: Power adapter model name<br />    5. {description}: Power adapter description<br />    6. {serial}: Power adapter serial number |
+| - [condition](#modules_items_anyOf_i1_oneOf_i52_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                               |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i51_type"></a>5.1.2.52.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i52_type"></a>5.1.2.53.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > type`
 
 |              |         |
 | ------------ | ------- |
@@ -13232,7 +13363,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"poweradapter"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i51_key"></a>5.1.2.52.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i52_key"></a>5.1.2.53.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -13243,7 +13374,7 @@ Specific value: `"poweradapter"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i51_keyColor"></a>5.1.2.52.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i52_keyColor"></a>5.1.2.53.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -13254,7 +13385,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i51_keyIcon"></a>5.1.2.52.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i52_keyIcon"></a>5.1.2.53.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -13264,7 +13395,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i51_keyWidth"></a>5.1.2.52.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i52_keyWidth"></a>5.1.2.53.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -13274,7 +13405,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i51_outputColor"></a>5.1.2.52.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i52_outputColor"></a>5.1.2.53.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -13285,7 +13416,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i51_format"></a>5.1.2.52.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i52_format"></a>5.1.2.53.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > format`
 
 |                |                            |
 | -------------- | -------------------------- |
@@ -13301,7 +13432,7 @@ Use a single space (` `) to hide the key
     5. {description}: Power adapter description
     6. {serial}: Power adapter serial number
 
-###### <a name="modules_items_anyOf_i1_oneOf_i51_condition"></a>5.1.2.52.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i52_condition"></a>5.1.2.53.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Adapter > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -13312,7 +13443,115 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i52"></a>5.1.2.53. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes`
+##### <a name="modules_items_anyOf_i1_oneOf_i53"></a>5.1.2.54. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Profile`
+
+**Title:** Power Profile
+
+|                           |             |
+| ------------------------- | ----------- |
+| **Type**                  | `object`    |
+| **Required**              | No          |
+| **Additional properties** | Not allowed |
+
+| Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                   |
+| --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| - [type](#modules_items_anyOf_i1_oneOf_i53_type )               | No      | const   | No         | -                                                                    | Print the active OS power profile                                                                                                                                                   |
+| - [key](#modules_items_anyOf_i1_oneOf_i53_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                          |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i53_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                           |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i53_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                        |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i53_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                            |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i53_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                      |
+| - [format](#modules_items_anyOf_i1_oneOf_i53_format )           | No      | string  | No         | In #/$defs/powerprofileFormat                                        | Output format for the \`PowerProfile\` module. See Wiki for formatting syntax<br />    1. {profile}: Power profile name<br />    2. {platform-api}: Platform API used for detection |
+| - [condition](#modules_items_anyOf_i1_oneOf_i53_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                    |
+
+###### <a name="modules_items_anyOf_i1_oneOf_i53_type"></a>5.1.2.54.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Profile > type`
+
+|              |         |
+| ------------ | ------- |
+| **Type**     | `const` |
+| **Required** | No      |
+
+**Description:** Print the active OS power profile
+
+Specific value: `"powerprofile"`
+
+###### <a name="modules_items_anyOf_i1_oneOf_i53_key"></a>5.1.2.54.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Profile > key`
+
+|                        |                                             |
+| ---------------------- | ------------------------------------------- |
+| **Type**               | `string`                                    |
+| **Required**           | No                                          |
+| **Same definition as** | [key](#modules_items_anyOf_i1_oneOf_i1_key) |
+
+**Description:** Module key
+Use a single space (` `) to hide the key
+
+###### <a name="modules_items_anyOf_i1_oneOf_i53_keyColor"></a>5.1.2.54.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Profile > keyColor`
+
+|                           |                                                       |
+| ------------------------- | ----------------------------------------------------- |
+| **Type**                  | `object`                                              |
+| **Required**              | No                                                    |
+| **Additional properties** | Any type allowed                                      |
+| **Same definition as**    | [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor) |
+
+**Description:** Color of the module key. Overrides `display.color.keys`
+
+###### <a name="modules_items_anyOf_i1_oneOf_i53_keyIcon"></a>5.1.2.54.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Profile > keyIcon`
+
+|                        |                                                     |
+| ---------------------- | --------------------------------------------------- |
+| **Type**               | `string`                                            |
+| **Required**           | No                                                  |
+| **Same definition as** | [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon) |
+
+**Description:** Icon to display when `display.key.type` is set to `icon`
+
+###### <a name="modules_items_anyOf_i1_oneOf_i53_keyWidth"></a>5.1.2.54.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Profile > keyWidth`
+
+|                        |                                                       |
+| ---------------------- | ----------------------------------------------------- |
+| **Type**               | `integer`                                             |
+| **Required**           | No                                                    |
+| **Same definition as** | [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth) |
+
+**Description:** Width of the module key. Overrides `display.key.width`
+
+###### <a name="modules_items_anyOf_i1_oneOf_i53_outputColor"></a>5.1.2.54.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Profile > outputColor`
+
+|                           |                                                             |
+| ------------------------- | ----------------------------------------------------------- |
+| **Type**                  | `object`                                                    |
+| **Required**              | No                                                          |
+| **Additional properties** | Any type allowed                                            |
+| **Same definition as**    | [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor) |
+
+**Description:** Color of the module output. Overrides `display.color.output`
+
+###### <a name="modules_items_anyOf_i1_oneOf_i53_format"></a>5.1.2.54.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Profile > format`
+
+|                |                            |
+| -------------- | -------------------------- |
+| **Type**       | `string`                   |
+| **Required**   | No                         |
+| **Defined in** | #/$defs/powerprofileFormat |
+
+**Description:** Output format for the `PowerProfile` module. See Wiki for formatting syntax
+    1. {profile}: Power profile name
+    2. {platform-api}: Platform API used for detection
+
+###### <a name="modules_items_anyOf_i1_oneOf_i53_condition"></a>5.1.2.54.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Power Profile > condition`
+
+|                           |                                                         |
+| ------------------------- | ------------------------------------------------------- |
+| **Type**                  | `object`                                                |
+| **Required**              | No                                                      |
+| **Additional properties** | Not allowed                                             |
+| **Same definition as**    | [condition](#modules_items_anyOf_i1_oneOf_i0_condition) |
+
+**Description:** Show the module only if these conditions are met
+
+##### <a name="modules_items_anyOf_i1_oneOf_i54"></a>5.1.2.55. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes`
 
 **Title:** Processes
 
@@ -13324,17 +13563,17 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                  |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i52_type )               | No      | const   | No         | -                                                                    | Print the number of running processes and threads                                                                                                  |
-| - [countKprocs](#modules_items_anyOf_i1_oneOf_i52_countKprocs ) | No      | boolean | No         | -                                                                    | Whether to take kernel processes and threads into account                                                                                          |
-| - [key](#modules_items_anyOf_i1_oneOf_i52_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                         |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i52_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                          |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i52_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                       |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i52_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                           |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i52_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                     |
-| - [format](#modules_items_anyOf_i1_oneOf_i52_format )           | No      | string  | No         | In #/$defs/processesFormat                                           | Output format for the \`Processes\` module. See Wiki for formatting syntax<br />    1. {result}: Process count<br />    2. {threads}: Thread count |
-| - [condition](#modules_items_anyOf_i1_oneOf_i52_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                   |
+| - [type](#modules_items_anyOf_i1_oneOf_i54_type )               | No      | const   | No         | -                                                                    | Print the number of running processes and threads                                                                                                  |
+| - [countKprocs](#modules_items_anyOf_i1_oneOf_i54_countKprocs ) | No      | boolean | No         | -                                                                    | Whether to take kernel processes and threads into account                                                                                          |
+| - [key](#modules_items_anyOf_i1_oneOf_i54_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                         |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i54_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                          |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i54_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                       |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i54_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                           |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i54_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                     |
+| - [format](#modules_items_anyOf_i1_oneOf_i54_format )           | No      | string  | No         | In #/$defs/processesFormat                                           | Output format for the \`Processes\` module. See Wiki for formatting syntax<br />    1. {result}: Process count<br />    2. {threads}: Thread count |
+| - [condition](#modules_items_anyOf_i1_oneOf_i54_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                   |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i52_type"></a>5.1.2.53.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i54_type"></a>5.1.2.55.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > type`
 
 |              |         |
 | ------------ | ------- |
@@ -13345,7 +13584,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"processes"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i52_countKprocs"></a>5.1.2.53.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > countKprocs`
+###### <a name="modules_items_anyOf_i1_oneOf_i54_countKprocs"></a>5.1.2.55.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > countKprocs`
 
 |              |           |
 | ------------ | --------- |
@@ -13355,7 +13594,7 @@ Specific value: `"processes"`
 
 **Description:** Whether to take kernel processes and threads into account
 
-###### <a name="modules_items_anyOf_i1_oneOf_i52_key"></a>5.1.2.53.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i54_key"></a>5.1.2.55.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -13366,7 +13605,7 @@ Specific value: `"processes"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i52_keyColor"></a>5.1.2.53.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i54_keyColor"></a>5.1.2.55.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -13377,7 +13616,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i52_keyIcon"></a>5.1.2.53.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i54_keyIcon"></a>5.1.2.55.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -13387,7 +13626,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i52_keyWidth"></a>5.1.2.53.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i54_keyWidth"></a>5.1.2.55.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -13397,7 +13636,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i52_outputColor"></a>5.1.2.53.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i54_outputColor"></a>5.1.2.55.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -13408,7 +13647,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i52_format"></a>5.1.2.53.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i54_format"></a>5.1.2.55.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > format`
 
 |                |                         |
 | -------------- | ----------------------- |
@@ -13420,7 +13659,7 @@ Use a single space (` `) to hide the key
     1. {result}: Process count
     2. {threads}: Thread count
 
-###### <a name="modules_items_anyOf_i1_oneOf_i52_condition"></a>5.1.2.53.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i54_condition"></a>5.1.2.55.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Processes > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -13431,7 +13670,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i53"></a>5.1.2.54. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP`
+##### <a name="modules_items_anyOf_i1_oneOf_i55"></a>5.1.2.56. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP`
 
 **Title:** Public IP
 
@@ -13443,19 +13682,19 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                                           |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i53_type )               | No      | const   | No         | -                                                                    | Print your public IP address and related information                                                                                                                                                                                                                        |
-| - [url](#modules_items_anyOf_i1_oneOf_i53_url )                 | No      | string  | No         | -                                                                    | URL of the public IP detection server to use. Only HTTP is supported<br />If empty, \`http://ipinfo.io/json\` is requested (\`http://v6.ipinfo.io/json\` when \`ipv6\` is set), with TCP Fast Open enabled. A non-empty URL disables both and makes \`ipv6\` have no effect |
-| - [timeout](#modules_items_anyOf_i1_oneOf_i53_timeout )         | No      | integer | No         | -                                                                    | Time in milliseconds to wait for the public IP server to respond<br />Set to 0 to disable the timeout                                                                                                                                                                       |
-| - [ipv6](#modules_items_anyOf_i1_oneOf_i53_ipv6 )               | No      | boolean | No         | -                                                                    | Whether to use IPv6 for the public IP detection server                                                                                                                                                                                                                      |
-| - [key](#modules_items_anyOf_i1_oneOf_i53_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                  |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i53_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                   |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i53_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i53_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                    |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i53_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                              |
-| - [format](#modules_items_anyOf_i1_oneOf_i53_format )           | No      | string  | No         | In #/$defs/publicipFormat                                            | Output format for the \`PublicIp\` module. See Wiki for formatting syntax<br />    1. {ip}: Public IP address<br />    2. {location}: Location                                                                                                                              |
-| - [condition](#modules_items_anyOf_i1_oneOf_i53_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                            |
+| - [type](#modules_items_anyOf_i1_oneOf_i55_type )               | No      | const   | No         | -                                                                    | Print your public IP address and related information                                                                                                                                                                                                                        |
+| - [url](#modules_items_anyOf_i1_oneOf_i55_url )                 | No      | string  | No         | -                                                                    | URL of the public IP detection server to use. Only HTTP is supported<br />If empty, \`http://ipinfo.io/json\` is requested (\`http://v6.ipinfo.io/json\` when \`ipv6\` is set), with TCP Fast Open enabled. A non-empty URL disables both and makes \`ipv6\` have no effect |
+| - [timeout](#modules_items_anyOf_i1_oneOf_i55_timeout )         | No      | integer | No         | -                                                                    | Time in milliseconds to wait for the public IP server to respond<br />Set to 0 to disable the timeout                                                                                                                                                                       |
+| - [ipv6](#modules_items_anyOf_i1_oneOf_i55_ipv6 )               | No      | boolean | No         | -                                                                    | Whether to use IPv6 for the public IP detection server                                                                                                                                                                                                                      |
+| - [key](#modules_items_anyOf_i1_oneOf_i55_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                  |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i55_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                   |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i55_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i55_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                    |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i55_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                              |
+| - [format](#modules_items_anyOf_i1_oneOf_i55_format )           | No      | string  | No         | In #/$defs/publicipFormat                                            | Output format for the \`PublicIp\` module. See Wiki for formatting syntax<br />    1. {ip}: Public IP address<br />    2. {location}: Location                                                                                                                              |
+| - [condition](#modules_items_anyOf_i1_oneOf_i55_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                            |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i53_type"></a>5.1.2.54.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i55_type"></a>5.1.2.56.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > type`
 
 |              |         |
 | ------------ | ------- |
@@ -13466,7 +13705,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"publicip"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i53_url"></a>5.1.2.54.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > url`
+###### <a name="modules_items_anyOf_i1_oneOf_i55_url"></a>5.1.2.56.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > url`
 
 |              |          |
 | ------------ | -------- |
@@ -13477,7 +13716,7 @@ Specific value: `"publicip"`
 **Description:** URL of the public IP detection server to use. Only HTTP is supported
 If empty, `http://ipinfo.io/json` is requested (`http://v6.ipinfo.io/json` when `ipv6` is set), with TCP Fast Open enabled. A non-empty URL disables both and makes `ipv6` have no effect
 
-###### <a name="modules_items_anyOf_i1_oneOf_i53_timeout"></a>5.1.2.54.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > timeout`
+###### <a name="modules_items_anyOf_i1_oneOf_i55_timeout"></a>5.1.2.56.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > timeout`
 
 |              |           |
 | ------------ | --------- |
@@ -13492,7 +13731,7 @@ Set to 0 to disable the timeout
 | ------------ | ------ |
 | **Minimum**  | &ge; 0 |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i53_ipv6"></a>5.1.2.54.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > ipv6`
+###### <a name="modules_items_anyOf_i1_oneOf_i55_ipv6"></a>5.1.2.56.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > ipv6`
 
 |              |           |
 | ------------ | --------- |
@@ -13502,7 +13741,7 @@ Set to 0 to disable the timeout
 
 **Description:** Whether to use IPv6 for the public IP detection server
 
-###### <a name="modules_items_anyOf_i1_oneOf_i53_key"></a>5.1.2.54.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i55_key"></a>5.1.2.56.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -13513,7 +13752,7 @@ Set to 0 to disable the timeout
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i53_keyColor"></a>5.1.2.54.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i55_keyColor"></a>5.1.2.56.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -13524,7 +13763,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i53_keyIcon"></a>5.1.2.54.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i55_keyIcon"></a>5.1.2.56.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -13534,7 +13773,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i53_keyWidth"></a>5.1.2.54.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i55_keyWidth"></a>5.1.2.56.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -13544,7 +13783,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i53_outputColor"></a>5.1.2.54.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i55_outputColor"></a>5.1.2.56.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -13555,7 +13794,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i53_format"></a>5.1.2.54.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i55_format"></a>5.1.2.56.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > format`
 
 |                |                        |
 | -------------- | ---------------------- |
@@ -13567,7 +13806,7 @@ Use a single space (` `) to hide the key
     1. {ip}: Public IP address
     2. {location}: Location
 
-###### <a name="modules_items_anyOf_i1_oneOf_i53_condition"></a>5.1.2.54.11. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i55_condition"></a>5.1.2.56.11. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Public IP > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -13578,7 +13817,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i54"></a>5.1.2.55. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator`
+##### <a name="modules_items_anyOf_i1_oneOf_i56"></a>5.1.2.57. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator`
 
 **Title:** Separator
 
@@ -13590,13 +13829,13 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                   |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i54_type )               | No      | const   | No         | -                                                                    | Print a separator line                                              |
-| - [string](#modules_items_anyOf_i1_oneOf_i54_string )           | No      | string  | No         | -                                                                    | String to print for the separator line                              |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i54_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the separator line                                         |
-| - [times](#modules_items_anyOf_i1_oneOf_i54_times )             | No      | integer | No         | -                                                                    | Number of times to repeat the separator string, or 0 to auto-detect |
-| - [condition](#modules_items_anyOf_i1_oneOf_i54_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                    |
+| - [type](#modules_items_anyOf_i1_oneOf_i56_type )               | No      | const   | No         | -                                                                    | Print a separator line                                              |
+| - [string](#modules_items_anyOf_i1_oneOf_i56_string )           | No      | string  | No         | -                                                                    | String to print for the separator line                              |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i56_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the separator line                                         |
+| - [times](#modules_items_anyOf_i1_oneOf_i56_times )             | No      | integer | No         | -                                                                    | Number of times to repeat the separator string, or 0 to auto-detect |
+| - [condition](#modules_items_anyOf_i1_oneOf_i56_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                    |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i54_type"></a>5.1.2.55.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i56_type"></a>5.1.2.57.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator > type`
 
 |              |         |
 | ------------ | ------- |
@@ -13607,7 +13846,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"separator"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i54_string"></a>5.1.2.55.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator > string`
+###### <a name="modules_items_anyOf_i1_oneOf_i56_string"></a>5.1.2.57.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator > string`
 
 |              |          |
 | ------------ | -------- |
@@ -13621,7 +13860,7 @@ Specific value: `"separator"`
 | -------------- | - |
 | **Min length** | 1 |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i54_outputColor"></a>5.1.2.55.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i56_outputColor"></a>5.1.2.57.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -13632,7 +13871,7 @@ Specific value: `"separator"`
 
 **Description:** Color of the separator line
 
-###### <a name="modules_items_anyOf_i1_oneOf_i54_times"></a>5.1.2.55.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator > times`
+###### <a name="modules_items_anyOf_i1_oneOf_i56_times"></a>5.1.2.57.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator > times`
 
 |              |           |
 | ------------ | --------- |
@@ -13647,7 +13886,7 @@ Specific value: `"separator"`
 | **Minimum**  | &ge; 0          |
 | **Maximum**  | &le; 4294967295 |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i54_condition"></a>5.1.2.55.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i56_condition"></a>5.1.2.57.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Separator > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -13658,7 +13897,7 @@ Specific value: `"separator"`
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i55"></a>5.1.2.56. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell`
+##### <a name="modules_items_anyOf_i1_oneOf_i57"></a>5.1.2.58. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell`
 
 **Title:** Shell
 
@@ -13670,16 +13909,16 @@ Specific value: `"separator"`
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i55_type )               | No      | const   | No         | -                                                                    | Print the current shell name and version                                                                                                                                                                                                                                                                                                                                                                                                            |
-| - [key](#modules_items_anyOf_i1_oneOf_i55_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                          |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i55_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                           |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i55_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                        |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i55_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                            |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i55_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                      |
-| - [format](#modules_items_anyOf_i1_oneOf_i55_format )           | No      | string  | No         | In #/$defs/shellFormat                                               | Output format for the \`Shell\` module. See Wiki for formatting syntax<br />    1. {process-name}: Shell process name<br />    2. {exe}: The first argument of the command line when running the shell<br />    3. {exe-name}: Shell base name of arg0<br />    4. {version}: Shell version<br />    5. {pid}: Shell pid<br />    6. {pretty-name}: Shell pretty name<br />    7. {exe-path}: Shell full exe path<br />    8. {tty}: Shell tty used |
-| - [condition](#modules_items_anyOf_i1_oneOf_i55_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                    |
+| - [type](#modules_items_anyOf_i1_oneOf_i57_type )               | No      | const   | No         | -                                                                    | Print the current shell name and version                                                                                                                                                                                                                                                                                                                                                                                                            |
+| - [key](#modules_items_anyOf_i1_oneOf_i57_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                          |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i57_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                           |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i57_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                        |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i57_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                            |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i57_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                      |
+| - [format](#modules_items_anyOf_i1_oneOf_i57_format )           | No      | string  | No         | In #/$defs/shellFormat                                               | Output format for the \`Shell\` module. See Wiki for formatting syntax<br />    1. {process-name}: Shell process name<br />    2. {exe}: The first argument of the command line when running the shell<br />    3. {exe-name}: Shell base name of arg0<br />    4. {version}: Shell version<br />    5. {pid}: Shell pid<br />    6. {pretty-name}: Shell pretty name<br />    7. {exe-path}: Shell full exe path<br />    8. {tty}: Shell tty used |
+| - [condition](#modules_items_anyOf_i1_oneOf_i57_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                    |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i55_type"></a>5.1.2.56.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i57_type"></a>5.1.2.58.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > type`
 
 |              |         |
 | ------------ | ------- |
@@ -13690,7 +13929,7 @@ Specific value: `"separator"`
 
 Specific value: `"shell"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i55_key"></a>5.1.2.56.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i57_key"></a>5.1.2.58.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -13701,7 +13940,7 @@ Specific value: `"shell"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i55_keyColor"></a>5.1.2.56.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i57_keyColor"></a>5.1.2.58.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -13712,7 +13951,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i55_keyIcon"></a>5.1.2.56.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i57_keyIcon"></a>5.1.2.58.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -13722,7 +13961,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i55_keyWidth"></a>5.1.2.56.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i57_keyWidth"></a>5.1.2.58.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -13732,7 +13971,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i55_outputColor"></a>5.1.2.56.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i57_outputColor"></a>5.1.2.58.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -13743,7 +13982,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i55_format"></a>5.1.2.56.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i57_format"></a>5.1.2.58.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > format`
 
 |                |                     |
 | -------------- | ------------------- |
@@ -13761,7 +14000,7 @@ Use a single space (` `) to hide the key
     7. {exe-path}: Shell full exe path
     8. {tty}: Shell tty used
 
-###### <a name="modules_items_anyOf_i1_oneOf_i55_condition"></a>5.1.2.56.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i57_condition"></a>5.1.2.58.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Shell > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -13772,7 +14011,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i56"></a>5.1.2.57. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound`
+##### <a name="modules_items_anyOf_i1_oneOf_i58"></a>5.1.2.59. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound`
 
 **Title:** Sound
 
@@ -13784,18 +14023,18 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type        | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                                                                                                                                                                                 |
 | --------------------------------------------------------------- | ------- | ----------- | ---------- | -------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i56_type )               | No      | const       | No         | -                                                                    | Print sound devices, volume levels, etc.                                                                                                                                                                                                                                                                                                                                                                          |
-| - [soundType](#modules_items_anyOf_i1_oneOf_i56_soundType )     | No      | Combination | No         | -                                                                    | Which sound devices to print                                                                                                                                                                                                                                                                                                                                                                                      |
-| - [percent](#modules_items_anyOf_i1_oneOf_i56_percent )         | No      | object      | No         | Same as [percent](#modules_items_anyOf_i1_oneOf_i1_percent )         | Color thresholds for percentage output                                                                                                                                                                                                                                                                                                                                                                            |
-| - [key](#modules_items_anyOf_i1_oneOf_i56_key )                 | No      | string      | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                        |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i56_keyColor )       | No      | object      | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                         |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i56_keyIcon )         | No      | string      | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                      |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i56_keyWidth )       | No      | integer     | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                          |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i56_outputColor ) | No      | object      | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                    |
-| - [format](#modules_items_anyOf_i1_oneOf_i56_format )           | No      | string      | No         | In #/$defs/soundFormat                                               | Output format for the \`Sound\` module. See Wiki for formatting syntax<br />    1. {is-main}: Is main sound device<br />    2. {is-active}: Is active sound device<br />    3. {name}: Device name<br />    4. {volume-percentage}: Volume (in percentage num)<br />    5. {identifier}: Identifier<br />    6. {volume-percentage-bar}: Volume (in percentage bar)<br />    7. {platform-api}: Platform API used |
-| - [condition](#modules_items_anyOf_i1_oneOf_i56_condition )     | No      | object      | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                  |
+| - [type](#modules_items_anyOf_i1_oneOf_i58_type )               | No      | const       | No         | -                                                                    | Print sound devices, volume levels, etc.                                                                                                                                                                                                                                                                                                                                                                          |
+| - [soundType](#modules_items_anyOf_i1_oneOf_i58_soundType )     | No      | Combination | No         | -                                                                    | Which sound devices to print                                                                                                                                                                                                                                                                                                                                                                                      |
+| - [percent](#modules_items_anyOf_i1_oneOf_i58_percent )         | No      | object      | No         | Same as [percent](#modules_items_anyOf_i1_oneOf_i1_percent )         | Color thresholds for percentage output                                                                                                                                                                                                                                                                                                                                                                            |
+| - [key](#modules_items_anyOf_i1_oneOf_i58_key )                 | No      | string      | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                        |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i58_keyColor )       | No      | object      | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                         |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i58_keyIcon )         | No      | string      | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                      |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i58_keyWidth )       | No      | integer     | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                          |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i58_outputColor ) | No      | object      | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                    |
+| - [format](#modules_items_anyOf_i1_oneOf_i58_format )           | No      | string      | No         | In #/$defs/soundFormat                                               | Output format for the \`Sound\` module. See Wiki for formatting syntax<br />    1. {is-main}: Is main sound device<br />    2. {is-active}: Is active sound device<br />    3. {name}: Device name<br />    4. {volume-percentage}: Volume (in percentage num)<br />    5. {identifier}: Identifier<br />    6. {volume-percentage-bar}: Volume (in percentage bar)<br />    7. {platform-api}: Platform API used |
+| - [condition](#modules_items_anyOf_i1_oneOf_i58_condition )     | No      | object      | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                  |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i56_type"></a>5.1.2.57.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i58_type"></a>5.1.2.59.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > type`
 
 |              |         |
 | ------------ | ------- |
@@ -13806,7 +14045,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"sound"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i56_soundType"></a>5.1.2.57.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > soundType`
+###### <a name="modules_items_anyOf_i1_oneOf_i58_soundType"></a>5.1.2.59.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > soundType`
 
 |              |             |
 | ------------ | ----------- |
@@ -13818,11 +14057,11 @@ Specific value: `"sound"`
 
 | One of(Option)                                                 |
 | -------------------------------------------------------------- |
-| [item 0](#modules_items_anyOf_i1_oneOf_i56_soundType_oneOf_i0) |
-| [item 1](#modules_items_anyOf_i1_oneOf_i56_soundType_oneOf_i1) |
-| [item 2](#modules_items_anyOf_i1_oneOf_i56_soundType_oneOf_i2) |
+| [item 0](#modules_items_anyOf_i1_oneOf_i58_soundType_oneOf_i0) |
+| [item 1](#modules_items_anyOf_i1_oneOf_i58_soundType_oneOf_i1) |
+| [item 2](#modules_items_anyOf_i1_oneOf_i58_soundType_oneOf_i2) |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i56_soundType_oneOf_i0"></a>5.1.2.57.2.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > soundType > oneOf > item 0`
+###### <a name="modules_items_anyOf_i1_oneOf_i58_soundType_oneOf_i0"></a>5.1.2.59.2.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > soundType > oneOf > item 0`
 
 |              |         |
 | ------------ | ------- |
@@ -13833,7 +14072,7 @@ Specific value: `"sound"`
 
 Specific value: `"main"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i56_soundType_oneOf_i1"></a>5.1.2.57.2.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > soundType > oneOf > item 1`
+###### <a name="modules_items_anyOf_i1_oneOf_i58_soundType_oneOf_i1"></a>5.1.2.59.2.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > soundType > oneOf > item 1`
 
 |              |         |
 | ------------ | ------- |
@@ -13844,7 +14083,7 @@ Specific value: `"main"`
 
 Specific value: `"active"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i56_soundType_oneOf_i2"></a>5.1.2.57.2.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > soundType > oneOf > item 2`
+###### <a name="modules_items_anyOf_i1_oneOf_i58_soundType_oneOf_i2"></a>5.1.2.59.2.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > soundType > oneOf > item 2`
 
 |              |         |
 | ------------ | ------- |
@@ -13855,7 +14094,7 @@ Specific value: `"active"`
 
 Specific value: `"all"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i56_percent"></a>5.1.2.57.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > percent`
+###### <a name="modules_items_anyOf_i1_oneOf_i58_percent"></a>5.1.2.59.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > percent`
 
 |                           |                                                     |
 | ------------------------- | --------------------------------------------------- |
@@ -13866,7 +14105,7 @@ Specific value: `"all"`
 
 **Description:** Color thresholds for percentage output
 
-###### <a name="modules_items_anyOf_i1_oneOf_i56_key"></a>5.1.2.57.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i58_key"></a>5.1.2.59.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -13877,7 +14116,7 @@ Specific value: `"all"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i56_keyColor"></a>5.1.2.57.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i58_keyColor"></a>5.1.2.59.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -13888,7 +14127,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i56_keyIcon"></a>5.1.2.57.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i58_keyIcon"></a>5.1.2.59.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -13898,7 +14137,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i56_keyWidth"></a>5.1.2.57.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i58_keyWidth"></a>5.1.2.59.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -13908,7 +14147,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i56_outputColor"></a>5.1.2.57.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i58_outputColor"></a>5.1.2.59.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -13919,7 +14158,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i56_format"></a>5.1.2.57.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i58_format"></a>5.1.2.59.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > format`
 
 |                |                     |
 | -------------- | ------------------- |
@@ -13936,7 +14175,7 @@ Use a single space (` `) to hide the key
     6. {volume-percentage-bar}: Volume (in percentage bar)
     7. {platform-api}: Platform API used
 
-###### <a name="modules_items_anyOf_i1_oneOf_i56_condition"></a>5.1.2.57.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i58_condition"></a>5.1.2.59.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Sound > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -13947,7 +14186,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i57"></a>5.1.2.58. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap`
+##### <a name="modules_items_anyOf_i1_oneOf_i59"></a>5.1.2.60. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap`
 
 **Title:** Swap
 
@@ -13959,18 +14198,18 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                                  |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| - [type](#modules_items_anyOf_i1_oneOf_i57_type )               | No      | const   | No         | -                                                                    | Print swap (paging file) space usage                                                                                                                                                                                                                               |
-| - [separate](#modules_items_anyOf_i1_oneOf_i57_separate )       | No      | boolean | No         | -                                                                    | Whether to report individual swap devices on separate lines instead of showing a summary                                                                                                                                                                           |
-| - [percent](#modules_items_anyOf_i1_oneOf_i57_percent )         | No      | object  | No         | Same as [percent](#modules_items_anyOf_i1_oneOf_i1_percent )         | Color thresholds for percentage output                                                                                                                                                                                                                             |
-| - [key](#modules_items_anyOf_i1_oneOf_i57_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                         |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i57_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                          |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i57_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                       |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i57_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                           |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i57_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                     |
-| - [format](#modules_items_anyOf_i1_oneOf_i57_format )           | No      | string  | No         | In #/$defs/swapFormat                                                | Output format for the \`Swap\` module. See Wiki for formatting syntax<br />    1. {used}: Used size<br />    2. {total}: Total size<br />    3. {percentage}: Percentage used (num)<br />    4. {percentage-bar}: Percentage used (bar)<br />    5. {name}: Name * |
-| - [condition](#modules_items_anyOf_i1_oneOf_i57_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                   |
+| - [type](#modules_items_anyOf_i1_oneOf_i59_type )               | No      | const   | No         | -                                                                    | Print swap (paging file) space usage                                                                                                                                                                                                                               |
+| - [separate](#modules_items_anyOf_i1_oneOf_i59_separate )       | No      | boolean | No         | -                                                                    | Whether to report individual swap devices on separate lines instead of showing a summary                                                                                                                                                                           |
+| - [percent](#modules_items_anyOf_i1_oneOf_i59_percent )         | No      | object  | No         | Same as [percent](#modules_items_anyOf_i1_oneOf_i1_percent )         | Color thresholds for percentage output                                                                                                                                                                                                                             |
+| - [key](#modules_items_anyOf_i1_oneOf_i59_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                         |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i59_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                          |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i59_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                       |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i59_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                           |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i59_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                     |
+| - [format](#modules_items_anyOf_i1_oneOf_i59_format )           | No      | string  | No         | In #/$defs/swapFormat                                                | Output format for the \`Swap\` module. See Wiki for formatting syntax<br />    1. {used}: Used size<br />    2. {total}: Total size<br />    3. {percentage}: Percentage used (num)<br />    4. {percentage-bar}: Percentage used (bar)<br />    5. {name}: Name * |
+| - [condition](#modules_items_anyOf_i1_oneOf_i59_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                   |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i57_type"></a>5.1.2.58.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i59_type"></a>5.1.2.60.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > type`
 
 |              |         |
 | ------------ | ------- |
@@ -13981,7 +14220,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"swap"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i57_separate"></a>5.1.2.58.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > separate`
+###### <a name="modules_items_anyOf_i1_oneOf_i59_separate"></a>5.1.2.60.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > separate`
 
 |              |           |
 | ------------ | --------- |
@@ -13991,7 +14230,7 @@ Specific value: `"swap"`
 
 **Description:** Whether to report individual swap devices on separate lines instead of showing a summary
 
-###### <a name="modules_items_anyOf_i1_oneOf_i57_percent"></a>5.1.2.58.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > percent`
+###### <a name="modules_items_anyOf_i1_oneOf_i59_percent"></a>5.1.2.60.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > percent`
 
 |                           |                                                     |
 | ------------------------- | --------------------------------------------------- |
@@ -14002,7 +14241,7 @@ Specific value: `"swap"`
 
 **Description:** Color thresholds for percentage output
 
-###### <a name="modules_items_anyOf_i1_oneOf_i57_key"></a>5.1.2.58.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i59_key"></a>5.1.2.60.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -14013,7 +14252,7 @@ Specific value: `"swap"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i57_keyColor"></a>5.1.2.58.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i59_keyColor"></a>5.1.2.60.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -14024,7 +14263,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i57_keyIcon"></a>5.1.2.58.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i59_keyIcon"></a>5.1.2.60.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -14034,7 +14273,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i57_keyWidth"></a>5.1.2.58.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i59_keyWidth"></a>5.1.2.60.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -14044,7 +14283,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i57_outputColor"></a>5.1.2.58.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i59_outputColor"></a>5.1.2.60.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -14055,7 +14294,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i57_format"></a>5.1.2.58.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i59_format"></a>5.1.2.60.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > format`
 
 |                |                    |
 | -------------- | ------------------ |
@@ -14070,7 +14309,7 @@ Use a single space (` `) to hide the key
     4. {percentage-bar}: Percentage used (bar)
     5. {name}: Name *
 
-###### <a name="modules_items_anyOf_i1_oneOf_i57_condition"></a>5.1.2.58.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i59_condition"></a>5.1.2.60.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Swap > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -14081,7 +14320,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i58"></a>5.1.2.59. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal`
+##### <a name="modules_items_anyOf_i1_oneOf_i60"></a>5.1.2.61. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal`
 
 **Title:** Terminal
 
@@ -14093,16 +14332,16 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| - [type](#modules_items_anyOf_i1_oneOf_i58_type )               | No      | const   | No         | -                                                                    | Print the current terminal name and version                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| - [key](#modules_items_anyOf_i1_oneOf_i58_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i58_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i58_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i58_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i58_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| - [format](#modules_items_anyOf_i1_oneOf_i58_format )           | No      | string  | No         | In #/$defs/terminalFormat                                            | Output format for the \`Terminal\` module. See Wiki for formatting syntax<br />    1. {process-name}: Terminal process name<br />    2. {exe}: The first argument of the command line when running the terminal<br />    3. {exe-name}: Terminal base name of arg0<br />    4. {pid}: Terminal pid<br />    5. {pretty-name}: Terminal pretty name<br />    6. {version}: Terminal version<br />    7. {exe-path}: Terminal full exe path<br />    8. {tty}: Terminal tty / pts used |
-| - [condition](#modules_items_anyOf_i1_oneOf_i58_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| - [type](#modules_items_anyOf_i1_oneOf_i60_type )               | No      | const   | No         | -                                                                    | Print the current terminal name and version                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| - [key](#modules_items_anyOf_i1_oneOf_i60_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i60_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i60_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i60_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i60_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| - [format](#modules_items_anyOf_i1_oneOf_i60_format )           | No      | string  | No         | In #/$defs/terminalFormat                                            | Output format for the \`Terminal\` module. See Wiki for formatting syntax<br />    1. {process-name}: Terminal process name<br />    2. {exe}: The first argument of the command line when running the terminal<br />    3. {exe-name}: Terminal base name of arg0<br />    4. {pid}: Terminal pid<br />    5. {pretty-name}: Terminal pretty name<br />    6. {version}: Terminal version<br />    7. {exe-path}: Terminal full exe path<br />    8. {tty}: Terminal tty / pts used |
+| - [condition](#modules_items_anyOf_i1_oneOf_i60_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i58_type"></a>5.1.2.59.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i60_type"></a>5.1.2.61.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > type`
 
 |              |         |
 | ------------ | ------- |
@@ -14113,7 +14352,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"terminal"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i58_key"></a>5.1.2.59.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i60_key"></a>5.1.2.61.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -14124,7 +14363,7 @@ Specific value: `"terminal"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i58_keyColor"></a>5.1.2.59.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i60_keyColor"></a>5.1.2.61.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -14135,7 +14374,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i58_keyIcon"></a>5.1.2.59.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i60_keyIcon"></a>5.1.2.61.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -14145,7 +14384,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i58_keyWidth"></a>5.1.2.59.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i60_keyWidth"></a>5.1.2.61.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -14155,7 +14394,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i58_outputColor"></a>5.1.2.59.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i60_outputColor"></a>5.1.2.61.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -14166,7 +14405,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i58_format"></a>5.1.2.59.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i60_format"></a>5.1.2.61.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > format`
 
 |                |                        |
 | -------------- | ---------------------- |
@@ -14184,7 +14423,7 @@ Use a single space (` `) to hide the key
     7. {exe-path}: Terminal full exe path
     8. {tty}: Terminal tty / pts used
 
-###### <a name="modules_items_anyOf_i1_oneOf_i58_condition"></a>5.1.2.59.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i60_condition"></a>5.1.2.61.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -14195,7 +14434,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i59"></a>5.1.2.60. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font`
+##### <a name="modules_items_anyOf_i1_oneOf_i61"></a>5.1.2.62. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font`
 
 **Title:** Terminal Font
 
@@ -14207,16 +14446,16 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                     |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i59_type )               | No      | const   | No         | -                                                                    | Print the font name and size used by the current terminal                                                                                                                                                                                             |
-| - [key](#modules_items_anyOf_i1_oneOf_i59_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                            |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i59_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                             |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i59_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                          |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i59_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                              |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i59_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                        |
-| - [format](#modules_items_anyOf_i1_oneOf_i59_format )           | No      | string  | No         | In #/$defs/terminalfontFormat                                        | Output format for the \`TerminalFont\` module. See Wiki for formatting syntax<br />    1. {combined}: Terminal font combined<br />    2. {name}: Terminal font name<br />    3. {size}: Terminal font size<br />    4. {styles}: Terminal font styles |
-| - [condition](#modules_items_anyOf_i1_oneOf_i59_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                      |
+| - [type](#modules_items_anyOf_i1_oneOf_i61_type )               | No      | const   | No         | -                                                                    | Print the font name and size used by the current terminal                                                                                                                                                                                             |
+| - [key](#modules_items_anyOf_i1_oneOf_i61_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                            |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i61_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                             |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i61_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                          |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i61_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                              |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i61_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                        |
+| - [format](#modules_items_anyOf_i1_oneOf_i61_format )           | No      | string  | No         | In #/$defs/terminalfontFormat                                        | Output format for the \`TerminalFont\` module. See Wiki for formatting syntax<br />    1. {combined}: Terminal font combined<br />    2. {name}: Terminal font name<br />    3. {size}: Terminal font size<br />    4. {styles}: Terminal font styles |
+| - [condition](#modules_items_anyOf_i1_oneOf_i61_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                      |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i59_type"></a>5.1.2.60.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i61_type"></a>5.1.2.62.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > type`
 
 |              |         |
 | ------------ | ------- |
@@ -14227,7 +14466,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"terminalfont"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i59_key"></a>5.1.2.60.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i61_key"></a>5.1.2.62.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -14238,7 +14477,7 @@ Specific value: `"terminalfont"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i59_keyColor"></a>5.1.2.60.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i61_keyColor"></a>5.1.2.62.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -14249,7 +14488,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i59_keyIcon"></a>5.1.2.60.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i61_keyIcon"></a>5.1.2.62.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -14259,7 +14498,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i59_keyWidth"></a>5.1.2.60.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i61_keyWidth"></a>5.1.2.62.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -14269,7 +14508,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i59_outputColor"></a>5.1.2.60.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i61_outputColor"></a>5.1.2.62.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -14280,7 +14519,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i59_format"></a>5.1.2.60.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i61_format"></a>5.1.2.62.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > format`
 
 |                |                            |
 | -------------- | -------------------------- |
@@ -14294,7 +14533,7 @@ Use a single space (` `) to hide the key
     3. {size}: Terminal font size
     4. {styles}: Terminal font styles
 
-###### <a name="modules_items_anyOf_i1_oneOf_i59_condition"></a>5.1.2.60.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i61_condition"></a>5.1.2.62.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Font > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -14305,7 +14544,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i60"></a>5.1.2.61. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size`
+##### <a name="modules_items_anyOf_i1_oneOf_i62"></a>5.1.2.63. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size`
 
 **Title:** Terminal Size
 
@@ -14317,16 +14556,16 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                         |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i60_type )               | No      | const   | No         | -                                                                    | Print the current terminal size                                                                                                                                                                                                                           |
-| - [key](#modules_items_anyOf_i1_oneOf_i60_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i60_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                 |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i60_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                              |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i60_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                  |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i60_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                            |
-| - [format](#modules_items_anyOf_i1_oneOf_i60_format )           | No      | string  | No         | In #/$defs/terminalsizeFormat                                        | Output format for the \`TerminalSize\` module. See Wiki for formatting syntax<br />    1. {rows}: Terminal rows<br />    2. {columns}: Terminal columns<br />    3. {width}: Terminal width (in pixels)<br />    4. {height}: Terminal height (in pixels) |
-| - [condition](#modules_items_anyOf_i1_oneOf_i60_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                          |
+| - [type](#modules_items_anyOf_i1_oneOf_i62_type )               | No      | const   | No         | -                                                                    | Print the current terminal size                                                                                                                                                                                                                           |
+| - [key](#modules_items_anyOf_i1_oneOf_i62_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i62_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                 |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i62_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                              |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i62_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                  |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i62_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                            |
+| - [format](#modules_items_anyOf_i1_oneOf_i62_format )           | No      | string  | No         | In #/$defs/terminalsizeFormat                                        | Output format for the \`TerminalSize\` module. See Wiki for formatting syntax<br />    1. {rows}: Terminal rows<br />    2. {columns}: Terminal columns<br />    3. {width}: Terminal width (in pixels)<br />    4. {height}: Terminal height (in pixels) |
+| - [condition](#modules_items_anyOf_i1_oneOf_i62_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                          |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i60_type"></a>5.1.2.61.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i62_type"></a>5.1.2.63.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > type`
 
 |              |         |
 | ------------ | ------- |
@@ -14337,7 +14576,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"terminalsize"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i60_key"></a>5.1.2.61.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i62_key"></a>5.1.2.63.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -14348,7 +14587,7 @@ Specific value: `"terminalsize"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i60_keyColor"></a>5.1.2.61.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i62_keyColor"></a>5.1.2.63.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -14359,7 +14598,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i60_keyIcon"></a>5.1.2.61.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i62_keyIcon"></a>5.1.2.63.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -14369,7 +14608,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i60_keyWidth"></a>5.1.2.61.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i62_keyWidth"></a>5.1.2.63.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -14379,7 +14618,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i60_outputColor"></a>5.1.2.61.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i62_outputColor"></a>5.1.2.63.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -14390,7 +14629,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i60_format"></a>5.1.2.61.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i62_format"></a>5.1.2.63.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > format`
 
 |                |                            |
 | -------------- | -------------------------- |
@@ -14404,7 +14643,7 @@ Use a single space (` `) to hide the key
     3. {width}: Terminal width (in pixels)
     4. {height}: Terminal height (in pixels)
 
-###### <a name="modules_items_anyOf_i1_oneOf_i60_condition"></a>5.1.2.61.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i62_condition"></a>5.1.2.63.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Size > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -14415,7 +14654,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i61"></a>5.1.2.62. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme`
+##### <a name="modules_items_anyOf_i1_oneOf_i63"></a>5.1.2.64. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme`
 
 **Title:** Terminal Theme
 
@@ -14427,16 +14666,16 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                                                                                |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i61_type )               | No      | const   | No         | -                                                                    | Print the current terminal theme (foreground and background colors)                                                                                                                                                                                                                                              |
-| - [key](#modules_items_anyOf_i1_oneOf_i61_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                       |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i61_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                        |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i61_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                     |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i61_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                         |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i61_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                   |
-| - [format](#modules_items_anyOf_i1_oneOf_i61_format )           | No      | string  | No         | In #/$defs/terminalthemeFormat                                       | Output format for the \`TerminalTheme\` module. See Wiki for formatting syntax<br />    1. {fg-color}: Terminal foreground color<br />    2. {fg-type}: Terminal foreground type (Dark / Light)<br />    3. {bg-color}: Terminal background color<br />    4. {bg-type}: Terminal background type (Dark / Light) |
-| - [condition](#modules_items_anyOf_i1_oneOf_i61_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                 |
+| - [type](#modules_items_anyOf_i1_oneOf_i63_type )               | No      | const   | No         | -                                                                    | Print the current terminal theme (foreground and background colors)                                                                                                                                                                                                                                              |
+| - [key](#modules_items_anyOf_i1_oneOf_i63_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                       |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i63_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                        |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i63_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                     |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i63_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                         |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i63_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                   |
+| - [format](#modules_items_anyOf_i1_oneOf_i63_format )           | No      | string  | No         | In #/$defs/terminalthemeFormat                                       | Output format for the \`TerminalTheme\` module. See Wiki for formatting syntax<br />    1. {fg-color}: Terminal foreground color<br />    2. {fg-type}: Terminal foreground type (Dark / Light)<br />    3. {bg-color}: Terminal background color<br />    4. {bg-type}: Terminal background type (Dark / Light) |
+| - [condition](#modules_items_anyOf_i1_oneOf_i63_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                 |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i61_type"></a>5.1.2.62.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i63_type"></a>5.1.2.64.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > type`
 
 |              |         |
 | ------------ | ------- |
@@ -14447,7 +14686,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"terminaltheme"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i61_key"></a>5.1.2.62.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i63_key"></a>5.1.2.64.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -14458,7 +14697,7 @@ Specific value: `"terminaltheme"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i61_keyColor"></a>5.1.2.62.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i63_keyColor"></a>5.1.2.64.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -14469,7 +14708,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i61_keyIcon"></a>5.1.2.62.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i63_keyIcon"></a>5.1.2.64.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -14479,7 +14718,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i61_keyWidth"></a>5.1.2.62.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i63_keyWidth"></a>5.1.2.64.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -14489,7 +14728,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i61_outputColor"></a>5.1.2.62.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i63_outputColor"></a>5.1.2.64.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -14500,7 +14739,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i61_format"></a>5.1.2.62.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i63_format"></a>5.1.2.64.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > format`
 
 |                |                             |
 | -------------- | --------------------------- |
@@ -14514,7 +14753,7 @@ Use a single space (` `) to hide the key
     3. {bg-color}: Terminal background color
     4. {bg-type}: Terminal background type (Dark / Light)
 
-###### <a name="modules_items_anyOf_i1_oneOf_i61_condition"></a>5.1.2.62.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i63_condition"></a>5.1.2.64.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Terminal Theme > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -14525,7 +14764,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i62"></a>5.1.2.63. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme`
+##### <a name="modules_items_anyOf_i1_oneOf_i64"></a>5.1.2.65. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme`
 
 **Title:** Theme
 
@@ -14537,16 +14776,16 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                            |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i62_type )               | No      | const   | No         | -                                                                    | Print the current desktop environment theme                                                                                                  |
-| - [key](#modules_items_anyOf_i1_oneOf_i62_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                   |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i62_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                    |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i62_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                 |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i62_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                     |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i62_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                               |
-| - [format](#modules_items_anyOf_i1_oneOf_i62_format )           | No      | string  | No         | In #/$defs/themeFormat                                               | Output format for the \`Theme\` module. See Wiki for formatting syntax<br />    1. {theme1}: Theme part 1<br />    2. {theme2}: Theme part 2 |
-| - [condition](#modules_items_anyOf_i1_oneOf_i62_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                             |
+| - [type](#modules_items_anyOf_i1_oneOf_i64_type )               | No      | const   | No         | -                                                                    | Print the current desktop environment theme                                                                                                  |
+| - [key](#modules_items_anyOf_i1_oneOf_i64_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                   |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i64_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                    |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i64_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                 |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i64_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                     |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i64_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                               |
+| - [format](#modules_items_anyOf_i1_oneOf_i64_format )           | No      | string  | No         | In #/$defs/themeFormat                                               | Output format for the \`Theme\` module. See Wiki for formatting syntax<br />    1. {theme1}: Theme part 1<br />    2. {theme2}: Theme part 2 |
+| - [condition](#modules_items_anyOf_i1_oneOf_i64_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                             |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i62_type"></a>5.1.2.63.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i64_type"></a>5.1.2.65.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > type`
 
 |              |         |
 | ------------ | ------- |
@@ -14557,7 +14796,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"theme"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i62_key"></a>5.1.2.63.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i64_key"></a>5.1.2.65.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -14568,7 +14807,7 @@ Specific value: `"theme"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i62_keyColor"></a>5.1.2.63.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i64_keyColor"></a>5.1.2.65.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -14579,7 +14818,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i62_keyIcon"></a>5.1.2.63.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i64_keyIcon"></a>5.1.2.65.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -14589,7 +14828,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i62_keyWidth"></a>5.1.2.63.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i64_keyWidth"></a>5.1.2.65.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -14599,7 +14838,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i62_outputColor"></a>5.1.2.63.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i64_outputColor"></a>5.1.2.65.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -14610,7 +14849,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i62_format"></a>5.1.2.63.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i64_format"></a>5.1.2.65.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > format`
 
 |                |                     |
 | -------------- | ------------------- |
@@ -14622,7 +14861,7 @@ Use a single space (` `) to hide the key
     1. {theme1}: Theme part 1
     2. {theme2}: Theme part 2
 
-###### <a name="modules_items_anyOf_i1_oneOf_i62_condition"></a>5.1.2.63.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i64_condition"></a>5.1.2.65.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Theme > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -14633,7 +14872,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i63"></a>5.1.2.64. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title`
+##### <a name="modules_items_anyOf_i1_oneOf_i65"></a>5.1.2.66. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title`
 
 **Title:** Title
 
@@ -14645,18 +14884,18 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i63_type )               | No      | const   | No         | -                                                                    | Print the title, including your username and hostname                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| - [fqdn](#modules_items_anyOf_i1_oneOf_i63_fqdn )               | No      | boolean | No         | -                                                                    | Whether to use the fully qualified domain name in the title                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| - [color](#modules_items_anyOf_i1_oneOf_i63_color )             | No      | object  | No         | -                                                                    | Colors for the different parts of the title                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| - [key](#modules_items_anyOf_i1_oneOf_i63_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i63_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i63_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i63_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i63_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| - [format](#modules_items_anyOf_i1_oneOf_i63_format )           | No      | string  | No         | In #/$defs/titleFormat                                               | Output format for the \`Title\` module. See Wiki for formatting syntax<br />    1. {user-name}: User name<br />    2. {host-name}: Host name<br />    3. {home-dir}: Home directory<br />    4. {exe-path}: Executable path of current process<br />    5. {user-shell}: User's default shell<br />    6. {user-name-colored}: User name (colored)<br />    7. {at-symbol-colored}: @ symbol (colored)<br />    8. {host-name-colored}: Host name (colored)<br />    9. {full-user-name}: Full user name<br />    10. {user-id}: UID (*nix) / SID (Windows)<br />    11. {pid}: PID of current process<br />    12. {cwd}: CWD with home dir replaced by \`~\` |
-| - [condition](#modules_items_anyOf_i1_oneOf_i63_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| - [type](#modules_items_anyOf_i1_oneOf_i65_type )               | No      | const   | No         | -                                                                    | Print the title, including your username and hostname                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| - [fqdn](#modules_items_anyOf_i1_oneOf_i65_fqdn )               | No      | boolean | No         | -                                                                    | Whether to use the fully qualified domain name in the title                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| - [color](#modules_items_anyOf_i1_oneOf_i65_color )             | No      | object  | No         | -                                                                    | Colors for the different parts of the title                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| - [key](#modules_items_anyOf_i1_oneOf_i65_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i65_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i65_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i65_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i65_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| - [format](#modules_items_anyOf_i1_oneOf_i65_format )           | No      | string  | No         | In #/$defs/titleFormat                                               | Output format for the \`Title\` module. See Wiki for formatting syntax<br />    1. {user-name}: User name<br />    2. {host-name}: Host name<br />    3. {home-dir}: Home directory<br />    4. {exe-path}: Executable path of current process<br />    5. {user-shell}: User's default shell<br />    6. {user-name-colored}: User name (colored)<br />    7. {at-symbol-colored}: @ symbol (colored)<br />    8. {host-name-colored}: Host name (colored)<br />    9. {full-user-name}: Full user name<br />    10. {user-id}: UID (*nix) / SID (Windows)<br />    11. {pid}: PID of current process<br />    12. {cwd}: CWD with home dir replaced by \`~\` |
+| - [condition](#modules_items_anyOf_i1_oneOf_i65_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i63_type"></a>5.1.2.64.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i65_type"></a>5.1.2.66.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > type`
 
 |              |         |
 | ------------ | ------- |
@@ -14667,7 +14906,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"title"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i63_fqdn"></a>5.1.2.64.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > fqdn`
+###### <a name="modules_items_anyOf_i1_oneOf_i65_fqdn"></a>5.1.2.66.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > fqdn`
 
 |              |           |
 | ------------ | --------- |
@@ -14677,7 +14916,7 @@ Specific value: `"title"`
 
 **Description:** Whether to use the fully qualified domain name in the title
 
-###### <a name="modules_items_anyOf_i1_oneOf_i63_color"></a>5.1.2.64.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > color`
+###### <a name="modules_items_anyOf_i1_oneOf_i65_color"></a>5.1.2.66.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > color`
 
 |                           |             |
 | ------------------------- | ----------- |
@@ -14689,11 +14928,11 @@ Specific value: `"title"`
 
 | Property                                                | Pattern | Type   | Deprecated | Definition                           | Title/Description                   |
 | ------------------------------------------------------- | ------- | ------ | ---------- | ------------------------------------ | ----------------------------------- |
-| - [user](#modules_items_anyOf_i1_oneOf_i63_color_user ) | No      | object | No         | Same as [1](#logo_oneOf_i2_color_1 ) | Color of the username (left part)   |
-| - [at](#modules_items_anyOf_i1_oneOf_i63_color_at )     | No      | object | No         | Same as [1](#logo_oneOf_i2_color_1 ) | Color of the @ symbol (middle part) |
-| - [host](#modules_items_anyOf_i1_oneOf_i63_color_host ) | No      | object | No         | Same as [1](#logo_oneOf_i2_color_1 ) | Color of the hostname (right part)  |
+| - [user](#modules_items_anyOf_i1_oneOf_i65_color_user ) | No      | object | No         | Same as [1](#logo_oneOf_i2_color_1 ) | Color of the username (left part)   |
+| - [at](#modules_items_anyOf_i1_oneOf_i65_color_at )     | No      | object | No         | Same as [1](#logo_oneOf_i2_color_1 ) | Color of the @ symbol (middle part) |
+| - [host](#modules_items_anyOf_i1_oneOf_i65_color_host ) | No      | object | No         | Same as [1](#logo_oneOf_i2_color_1 ) | Color of the hostname (right part)  |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i63_color_user"></a>5.1.2.64.3.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > color > user`
+###### <a name="modules_items_anyOf_i1_oneOf_i65_color_user"></a>5.1.2.66.3.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > color > user`
 
 |                           |                             |
 | ------------------------- | --------------------------- |
@@ -14704,7 +14943,7 @@ Specific value: `"title"`
 
 **Description:** Color of the username (left part)
 
-###### <a name="modules_items_anyOf_i1_oneOf_i63_color_at"></a>5.1.2.64.3.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > color > at`
+###### <a name="modules_items_anyOf_i1_oneOf_i65_color_at"></a>5.1.2.66.3.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > color > at`
 
 |                           |                             |
 | ------------------------- | --------------------------- |
@@ -14715,7 +14954,7 @@ Specific value: `"title"`
 
 **Description:** Color of the @ symbol (middle part)
 
-###### <a name="modules_items_anyOf_i1_oneOf_i63_color_host"></a>5.1.2.64.3.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > color > host`
+###### <a name="modules_items_anyOf_i1_oneOf_i65_color_host"></a>5.1.2.66.3.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > color > host`
 
 |                           |                             |
 | ------------------------- | --------------------------- |
@@ -14726,7 +14965,7 @@ Specific value: `"title"`
 
 **Description:** Color of the hostname (right part)
 
-###### <a name="modules_items_anyOf_i1_oneOf_i63_key"></a>5.1.2.64.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i65_key"></a>5.1.2.66.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -14737,7 +14976,7 @@ Specific value: `"title"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i63_keyColor"></a>5.1.2.64.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i65_keyColor"></a>5.1.2.66.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -14748,7 +14987,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i63_keyIcon"></a>5.1.2.64.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i65_keyIcon"></a>5.1.2.66.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -14758,7 +14997,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i63_keyWidth"></a>5.1.2.64.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i65_keyWidth"></a>5.1.2.66.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -14768,7 +15007,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i63_outputColor"></a>5.1.2.64.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i65_outputColor"></a>5.1.2.66.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -14779,7 +15018,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i63_format"></a>5.1.2.64.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i65_format"></a>5.1.2.66.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > format`
 
 |                |                     |
 | -------------- | ------------------- |
@@ -14801,7 +15040,7 @@ Use a single space (` `) to hide the key
     11. {pid}: PID of current process
     12. {cwd}: CWD with home dir replaced by `~`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i63_condition"></a>5.1.2.64.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i65_condition"></a>5.1.2.66.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Title > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -14812,7 +15051,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i64"></a>5.1.2.65. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top`
+##### <a name="modules_items_anyOf_i1_oneOf_i66"></a>5.1.2.67. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top`
 
 **Title:** Top
 
@@ -14824,22 +15063,22 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type             | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | --------------------------------------------------------------- | ------- | ---------------- | ---------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i64_type )               | No      | const            | No         | -                                                                    | Print processes with the highest CPU, memory, disk I/O usage, latest start time or thread count                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| - [sort](#modules_items_anyOf_i1_oneOf_i64_sort )               | No      | enum (of string) | No         | -                                                                    | Sort processes by CPU, memory, disk IO usage, start time or thread count                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| - [showTypes](#modules_items_anyOf_i1_oneOf_i64_showTypes )     | No      | Combination      | No         | -                                                                    | Specify which resource usages are detected and displayed.<br />If memory or threads is enabled is enabled alone, only a single process snapshot is taken and \`waitTime\` sampling wait is skipped                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| - [processes](#modules_items_anyOf_i1_oneOf_i64_processes )     | No      | integer          | No         | -                                                                    | Number of top processes to print                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| - [waitTime](#modules_items_anyOf_i1_oneOf_i64_waitTime )       | No      | integer          | No         | -                                                                    | Wait time between process samples, in milliseconds. Ignored when showTypes contains "memory" only                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| - [compact](#modules_items_anyOf_i1_oneOf_i64_compact )         | No      | boolean          | No         | -                                                                    | Print all process on a single line                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| - [percent](#modules_items_anyOf_i1_oneOf_i64_percent )         | No      | object           | No         | Same as [percent](#modules_items_anyOf_i1_oneOf_i1_percent )         | Color thresholds for percentage output                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| - [key](#modules_items_anyOf_i1_oneOf_i64_key )                 | No      | string           | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i64_keyColor )       | No      | object           | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i64_keyIcon )         | No      | string           | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i64_keyWidth )       | No      | integer          | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i64_outputColor ) | No      | object           | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| - [format](#modules_items_anyOf_i1_oneOf_i64_format )           | No      | string           | No         | In #/$defs/topFormat                                                 | Output format for the \`Top\` module. See Wiki for formatting syntax<br />    1. {name}: Process name<br />    2. {pid}: Process ID<br />    3. {cpu}: CPU usage<br />    4. {mem}: Memory usage (RSS) in bytes<br />    5. {disk-read}: Disk read bytes per second (0 if unsupported)<br />    6. {disk-write}: Disk write bytes per second (0 if unsupported)<br />    7. {threads}: Number of threads<br />    8. {cpu-percentage}: CPU usage percentage<br />    9. {mem-formatted}: Memory usage (RSS) formatted<br />    10. {disk-read-formatted}: Disk read formatted<br />    11. {disk-write-formatted}: Disk write formatted |
-| - [condition](#modules_items_anyOf_i1_oneOf_i64_condition )     | No      | object           | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| - [type](#modules_items_anyOf_i1_oneOf_i66_type )               | No      | const            | No         | -                                                                    | Print processes with the highest CPU, memory, disk I/O usage, latest start time or thread count                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| - [sort](#modules_items_anyOf_i1_oneOf_i66_sort )               | No      | enum (of string) | No         | -                                                                    | Sort processes by CPU, memory, disk IO usage, start time or thread count                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| - [showTypes](#modules_items_anyOf_i1_oneOf_i66_showTypes )     | No      | Combination      | No         | -                                                                    | Specify which resource usages are detected and displayed.<br />If memory or threads is enabled is enabled alone, only a single process snapshot is taken and \`waitTime\` sampling wait is skipped                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| - [processes](#modules_items_anyOf_i1_oneOf_i66_processes )     | No      | integer          | No         | -                                                                    | Number of top processes to print                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| - [waitTime](#modules_items_anyOf_i1_oneOf_i66_waitTime )       | No      | integer          | No         | -                                                                    | Wait time between process samples, in milliseconds. Ignored when showTypes contains "memory" only                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| - [compact](#modules_items_anyOf_i1_oneOf_i66_compact )         | No      | boolean          | No         | -                                                                    | Print all process on a single line                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| - [percent](#modules_items_anyOf_i1_oneOf_i66_percent )         | No      | object           | No         | Same as [percent](#modules_items_anyOf_i1_oneOf_i1_percent )         | Color thresholds for percentage output                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| - [key](#modules_items_anyOf_i1_oneOf_i66_key )                 | No      | string           | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i66_keyColor )       | No      | object           | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i66_keyIcon )         | No      | string           | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i66_keyWidth )       | No      | integer          | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i66_outputColor ) | No      | object           | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| - [format](#modules_items_anyOf_i1_oneOf_i66_format )           | No      | string           | No         | In #/$defs/topFormat                                                 | Output format for the \`Top\` module. See Wiki for formatting syntax<br />    1. {name}: Process name<br />    2. {pid}: Process ID<br />    3. {cpu}: CPU usage<br />    4. {mem}: Memory usage (RSS) in bytes<br />    5. {disk-read}: Disk read bytes per second (0 if unsupported)<br />    6. {disk-write}: Disk write bytes per second (0 if unsupported)<br />    7. {threads}: Number of threads<br />    8. {cpu-percentage}: CPU usage percentage<br />    9. {mem-formatted}: Memory usage (RSS) formatted<br />    10. {disk-read-formatted}: Disk read formatted<br />    11. {disk-write-formatted}: Disk write formatted |
+| - [condition](#modules_items_anyOf_i1_oneOf_i66_condition )     | No      | object           | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i64_type"></a>5.1.2.65.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i66_type"></a>5.1.2.67.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > type`
 
 |              |         |
 | ------------ | ------- |
@@ -14850,7 +15089,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"top"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i64_sort"></a>5.1.2.65.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > sort`
+###### <a name="modules_items_anyOf_i1_oneOf_i66_sort"></a>5.1.2.67.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > sort`
 
 |              |                    |
 | ------------ | ------------------ |
@@ -14868,7 +15107,7 @@ Must be one of:
 * "start-time"
 * "threads"
 
-###### <a name="modules_items_anyOf_i1_oneOf_i64_showTypes"></a>5.1.2.65.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > showTypes`
+###### <a name="modules_items_anyOf_i1_oneOf_i66_showTypes"></a>5.1.2.67.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > showTypes`
 
 |                           |                             |
 | ------------------------- | --------------------------- |
@@ -14882,10 +15121,10 @@ If memory or threads is enabled is enabled alone, only a single process snapshot
 
 | One of(Option)                                                 |
 | -------------------------------------------------------------- |
-| [item 0](#modules_items_anyOf_i1_oneOf_i64_showTypes_oneOf_i0) |
-| [item 1](#modules_items_anyOf_i1_oneOf_i64_showTypes_oneOf_i1) |
+| [item 0](#modules_items_anyOf_i1_oneOf_i66_showTypes_oneOf_i0) |
+| [item 1](#modules_items_anyOf_i1_oneOf_i66_showTypes_oneOf_i1) |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i64_showTypes_oneOf_i0"></a>5.1.2.65.3.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > showTypes > oneOf > item 0`
+###### <a name="modules_items_anyOf_i1_oneOf_i66_showTypes_oneOf_i0"></a>5.1.2.67.3.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > showTypes > oneOf > item 0`
 
 |              |                    |
 | ------------ | ------------------ |
@@ -14898,7 +15137,7 @@ Must be one of:
 * "disk"
 * "threads"
 
-###### <a name="modules_items_anyOf_i1_oneOf_i64_showTypes_oneOf_i1"></a>5.1.2.65.3.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > showTypes > oneOf > item 1`
+###### <a name="modules_items_anyOf_i1_oneOf_i66_showTypes_oneOf_i1"></a>5.1.2.67.3.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > showTypes > oneOf > item 1`
 
 |              |                             |
 | ------------ | --------------------------- |
@@ -14915,9 +15154,9 @@ Must be one of:
 
 | Each item of this array must be                                            | Description |
 | -------------------------------------------------------------------------- | ----------- |
-| [item 1 items](#modules_items_anyOf_i1_oneOf_i64_showTypes_oneOf_i1_items) | -           |
+| [item 1 items](#modules_items_anyOf_i1_oneOf_i66_showTypes_oneOf_i1_items) | -           |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i64_showTypes_oneOf_i1_items"></a>5.1.2.65.3.2.1. JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > showTypes > oneOf > item 1 > item 1 items
+###### <a name="modules_items_anyOf_i1_oneOf_i66_showTypes_oneOf_i1_items"></a>5.1.2.67.3.2.1. JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > showTypes > oneOf > item 1 > item 1 items
 
 |              |                    |
 | ------------ | ------------------ |
@@ -14930,7 +15169,7 @@ Must be one of:
 * "disk"
 * "threads"
 
-###### <a name="modules_items_anyOf_i1_oneOf_i64_processes"></a>5.1.2.65.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > processes`
+###### <a name="modules_items_anyOf_i1_oneOf_i66_processes"></a>5.1.2.67.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > processes`
 
 |              |           |
 | ------------ | --------- |
@@ -14944,7 +15183,7 @@ Must be one of:
 | ------------ | ------ |
 | **Minimum**  | &ge; 1 |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i64_waitTime"></a>5.1.2.65.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > waitTime`
+###### <a name="modules_items_anyOf_i1_oneOf_i66_waitTime"></a>5.1.2.67.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > waitTime`
 
 |              |           |
 | ------------ | --------- |
@@ -14958,7 +15197,7 @@ Must be one of:
 | ------------ | ------ |
 | **Minimum**  | &ge; 1 |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i64_compact"></a>5.1.2.65.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > compact`
+###### <a name="modules_items_anyOf_i1_oneOf_i66_compact"></a>5.1.2.67.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > compact`
 
 |              |           |
 | ------------ | --------- |
@@ -14968,7 +15207,7 @@ Must be one of:
 
 **Description:** Print all process on a single line
 
-###### <a name="modules_items_anyOf_i1_oneOf_i64_percent"></a>5.1.2.65.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > percent`
+###### <a name="modules_items_anyOf_i1_oneOf_i66_percent"></a>5.1.2.67.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > percent`
 
 |                           |                                                     |
 | ------------------------- | --------------------------------------------------- |
@@ -14979,7 +15218,7 @@ Must be one of:
 
 **Description:** Color thresholds for percentage output
 
-###### <a name="modules_items_anyOf_i1_oneOf_i64_key"></a>5.1.2.65.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i66_key"></a>5.1.2.67.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -14990,7 +15229,7 @@ Must be one of:
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i64_keyColor"></a>5.1.2.65.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i66_keyColor"></a>5.1.2.67.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -15001,7 +15240,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i64_keyIcon"></a>5.1.2.65.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i66_keyIcon"></a>5.1.2.67.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -15011,7 +15250,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i64_keyWidth"></a>5.1.2.65.11. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i66_keyWidth"></a>5.1.2.67.11. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -15021,7 +15260,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i64_outputColor"></a>5.1.2.65.12. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i66_outputColor"></a>5.1.2.67.12. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -15032,7 +15271,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i64_format"></a>5.1.2.65.13. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i66_format"></a>5.1.2.67.13. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > format`
 
 |                |                   |
 | -------------- | ----------------- |
@@ -15053,7 +15292,7 @@ Use a single space (` `) to hide the key
     10. {disk-read-formatted}: Disk read formatted
     11. {disk-write-formatted}: Disk write formatted
 
-###### <a name="modules_items_anyOf_i1_oneOf_i64_condition"></a>5.1.2.65.14. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i66_condition"></a>5.1.2.67.14. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Top > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -15064,7 +15303,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i65"></a>5.1.2.66. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM`
+##### <a name="modules_items_anyOf_i1_oneOf_i67"></a>5.1.2.68. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM`
 
 **Title:** TPM
 
@@ -15076,16 +15315,16 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                 |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i65_type )               | No      | const   | No         | -                                                                    | Print information about the Trusted Platform Module (TPM) security device                                                                                         |
-| - [key](#modules_items_anyOf_i1_oneOf_i65_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                        |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i65_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                         |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i65_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                      |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i65_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                          |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i65_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                    |
-| - [format](#modules_items_anyOf_i1_oneOf_i65_format )           | No      | string  | No         | In #/$defs/tpmFormat                                                 | Output format for the \`TPM\` module. See Wiki for formatting syntax<br />    1. {version}: TPM device version<br />    2. {description}: TPM general description |
-| - [condition](#modules_items_anyOf_i1_oneOf_i65_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                  |
+| - [type](#modules_items_anyOf_i1_oneOf_i67_type )               | No      | const   | No         | -                                                                    | Print information about the Trusted Platform Module (TPM) security device                                                                                         |
+| - [key](#modules_items_anyOf_i1_oneOf_i67_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                        |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i67_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                         |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i67_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                      |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i67_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                          |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i67_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                    |
+| - [format](#modules_items_anyOf_i1_oneOf_i67_format )           | No      | string  | No         | In #/$defs/tpmFormat                                                 | Output format for the \`TPM\` module. See Wiki for formatting syntax<br />    1. {version}: TPM device version<br />    2. {description}: TPM general description |
+| - [condition](#modules_items_anyOf_i1_oneOf_i67_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                  |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i65_type"></a>5.1.2.66.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i67_type"></a>5.1.2.68.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > type`
 
 |              |         |
 | ------------ | ------- |
@@ -15096,7 +15335,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"tpm"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i65_key"></a>5.1.2.66.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i67_key"></a>5.1.2.68.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -15107,7 +15346,7 @@ Specific value: `"tpm"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i65_keyColor"></a>5.1.2.66.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i67_keyColor"></a>5.1.2.68.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -15118,7 +15357,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i65_keyIcon"></a>5.1.2.66.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i67_keyIcon"></a>5.1.2.68.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -15128,7 +15367,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i65_keyWidth"></a>5.1.2.66.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i67_keyWidth"></a>5.1.2.68.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -15138,7 +15377,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i65_outputColor"></a>5.1.2.66.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i67_outputColor"></a>5.1.2.68.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -15149,7 +15388,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i65_format"></a>5.1.2.66.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i67_format"></a>5.1.2.68.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > format`
 
 |                |                   |
 | -------------- | ----------------- |
@@ -15161,7 +15400,7 @@ Use a single space (` `) to hide the key
     1. {version}: TPM device version
     2. {description}: TPM general description
 
-###### <a name="modules_items_anyOf_i1_oneOf_i65_condition"></a>5.1.2.66.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i67_condition"></a>5.1.2.68.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > TPM > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -15172,7 +15411,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i66"></a>5.1.2.67. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users`
+##### <a name="modules_items_anyOf_i1_oneOf_i68"></a>5.1.2.69. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users`
 
 **Title:** Users
 
@@ -15184,18 +15423,18 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| - [type](#modules_items_anyOf_i1_oneOf_i66_type )               | No      | const   | No         | -                                                                    | Print users who are currently logged in                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| - [compact](#modules_items_anyOf_i1_oneOf_i66_compact )         | No      | boolean | No         | -                                                                    | Show all active users in one line                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| - [myselfOnly](#modules_items_anyOf_i1_oneOf_i66_myselfOnly )   | No      | boolean | No         | -                                                                    | Show only the current user                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| - [key](#modules_items_anyOf_i1_oneOf_i66_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i66_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i66_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i66_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i66_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| - [format](#modules_items_anyOf_i1_oneOf_i66_format )           | No      | string  | No         | In #/$defs/usersFormat                                               | Output format for the \`Users\` module. See Wiki for formatting syntax<br />    1. {name}: User name<br />    2. {host-name}: Host name<br />    3. {session-name}: Session name<br />    4. {client-ip}: Client IP<br />    5. {login-time}: Login Time in local timezone<br />    6. {days}: Days after login<br />    7. {hours}: Hours after login<br />    8. {minutes}: Minutes after login<br />    9. {seconds}: Seconds after login<br />    10. {milliseconds}: Milliseconds after login<br />    11. {years}: Years integer after login<br />    12. {days-of-year}: Days of year after login<br />    13. {years-fraction}: Years fraction after login |
-| - [condition](#modules_items_anyOf_i1_oneOf_i66_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| - [type](#modules_items_anyOf_i1_oneOf_i68_type )               | No      | const   | No         | -                                                                    | Print users who are currently logged in                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| - [compact](#modules_items_anyOf_i1_oneOf_i68_compact )         | No      | boolean | No         | -                                                                    | Show all active users in one line                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| - [myselfOnly](#modules_items_anyOf_i1_oneOf_i68_myselfOnly )   | No      | boolean | No         | -                                                                    | Show only the current user                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| - [key](#modules_items_anyOf_i1_oneOf_i68_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i68_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i68_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i68_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i68_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| - [format](#modules_items_anyOf_i1_oneOf_i68_format )           | No      | string  | No         | In #/$defs/usersFormat                                               | Output format for the \`Users\` module. See Wiki for formatting syntax<br />    1. {name}: User name<br />    2. {host-name}: Host name<br />    3. {session-name}: Session name<br />    4. {client-ip}: Client IP<br />    5. {login-time}: Login Time in local timezone<br />    6. {days}: Days after login<br />    7. {hours}: Hours after login<br />    8. {minutes}: Minutes after login<br />    9. {seconds}: Seconds after login<br />    10. {milliseconds}: Milliseconds after login<br />    11. {years}: Years integer after login<br />    12. {days-of-year}: Days of year after login<br />    13. {years-fraction}: Years fraction after login |
+| - [condition](#modules_items_anyOf_i1_oneOf_i68_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i66_type"></a>5.1.2.67.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i68_type"></a>5.1.2.69.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > type`
 
 |              |         |
 | ------------ | ------- |
@@ -15206,7 +15445,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"users"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i66_compact"></a>5.1.2.67.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > compact`
+###### <a name="modules_items_anyOf_i1_oneOf_i68_compact"></a>5.1.2.69.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > compact`
 
 |              |           |
 | ------------ | --------- |
@@ -15216,7 +15455,7 @@ Specific value: `"users"`
 
 **Description:** Show all active users in one line
 
-###### <a name="modules_items_anyOf_i1_oneOf_i66_myselfOnly"></a>5.1.2.67.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > myselfOnly`
+###### <a name="modules_items_anyOf_i1_oneOf_i68_myselfOnly"></a>5.1.2.69.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > myselfOnly`
 
 |              |           |
 | ------------ | --------- |
@@ -15226,7 +15465,7 @@ Specific value: `"users"`
 
 **Description:** Show only the current user
 
-###### <a name="modules_items_anyOf_i1_oneOf_i66_key"></a>5.1.2.67.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i68_key"></a>5.1.2.69.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -15237,7 +15476,7 @@ Specific value: `"users"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i66_keyColor"></a>5.1.2.67.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i68_keyColor"></a>5.1.2.69.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -15248,7 +15487,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i66_keyIcon"></a>5.1.2.67.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i68_keyIcon"></a>5.1.2.69.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -15258,7 +15497,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i66_keyWidth"></a>5.1.2.67.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i68_keyWidth"></a>5.1.2.69.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -15268,7 +15507,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i66_outputColor"></a>5.1.2.67.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i68_outputColor"></a>5.1.2.69.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -15279,7 +15518,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i66_format"></a>5.1.2.67.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i68_format"></a>5.1.2.69.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > format`
 
 |                |                     |
 | -------------- | ------------------- |
@@ -15302,7 +15541,7 @@ Use a single space (` `) to hide the key
     12. {days-of-year}: Days of year after login
     13. {years-fraction}: Years fraction after login
 
-###### <a name="modules_items_anyOf_i1_oneOf_i66_condition"></a>5.1.2.67.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i68_condition"></a>5.1.2.69.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Users > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -15313,7 +15552,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i67"></a>5.1.2.68. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime`
+##### <a name="modules_items_anyOf_i1_oneOf_i69"></a>5.1.2.70. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime`
 
 **Title:** Uptime
 
@@ -15325,16 +15564,16 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i67_type )               | No      | const   | No         | -                                                                    | Print how long the system has been running                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| - [key](#modules_items_anyOf_i1_oneOf_i67_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i67_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i67_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i67_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i67_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| - [format](#modules_items_anyOf_i1_oneOf_i67_format )           | No      | string  | No         | In #/$defs/uptimeFormat                                              | Output format for the \`Uptime\` module. See Wiki for formatting syntax<br />    1. {days}: Days after boot<br />    2. {hours}: Hours after boot<br />    3. {minutes}: Minutes after boot<br />    4. {seconds}: Seconds after boot<br />    5. {milliseconds}: Milliseconds after boot<br />    6. {boot-time}: Boot time in local timezone<br />    7. {years}: Years integer after boot<br />    8. {days-of-year}: Days of year after boot<br />    9. {years-fraction}: Years fraction after boot<br />    10. {formatted}: Formatted uptime |
-| - [condition](#modules_items_anyOf_i1_oneOf_i67_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| - [type](#modules_items_anyOf_i1_oneOf_i69_type )               | No      | const   | No         | -                                                                    | Print how long the system has been running                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| - [key](#modules_items_anyOf_i1_oneOf_i69_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i69_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i69_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i69_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i69_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| - [format](#modules_items_anyOf_i1_oneOf_i69_format )           | No      | string  | No         | In #/$defs/uptimeFormat                                              | Output format for the \`Uptime\` module. See Wiki for formatting syntax<br />    1. {days}: Days after boot<br />    2. {hours}: Hours after boot<br />    3. {minutes}: Minutes after boot<br />    4. {seconds}: Seconds after boot<br />    5. {milliseconds}: Milliseconds after boot<br />    6. {boot-time}: Boot time in local timezone<br />    7. {years}: Years integer after boot<br />    8. {days-of-year}: Days of year after boot<br />    9. {years-fraction}: Years fraction after boot<br />    10. {formatted}: Formatted uptime |
+| - [condition](#modules_items_anyOf_i1_oneOf_i69_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i67_type"></a>5.1.2.68.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i69_type"></a>5.1.2.70.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > type`
 
 |              |         |
 | ------------ | ------- |
@@ -15345,7 +15584,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"uptime"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i67_key"></a>5.1.2.68.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i69_key"></a>5.1.2.70.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -15356,7 +15595,7 @@ Specific value: `"uptime"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i67_keyColor"></a>5.1.2.68.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i69_keyColor"></a>5.1.2.70.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -15367,7 +15606,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i67_keyIcon"></a>5.1.2.68.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i69_keyIcon"></a>5.1.2.70.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -15377,7 +15616,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i67_keyWidth"></a>5.1.2.68.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i69_keyWidth"></a>5.1.2.70.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -15387,7 +15626,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i67_outputColor"></a>5.1.2.68.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i69_outputColor"></a>5.1.2.70.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -15398,7 +15637,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i67_format"></a>5.1.2.68.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i69_format"></a>5.1.2.70.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > format`
 
 |                |                      |
 | -------------- | -------------------- |
@@ -15418,7 +15657,7 @@ Use a single space (` `) to hide the key
     9. {years-fraction}: Years fraction after boot
     10. {formatted}: Formatted uptime
 
-###### <a name="modules_items_anyOf_i1_oneOf_i67_condition"></a>5.1.2.68.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i69_condition"></a>5.1.2.70.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Uptime > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -15429,7 +15668,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i68"></a>5.1.2.69. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version`
+##### <a name="modules_items_anyOf_i1_oneOf_i70"></a>5.1.2.71. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version`
 
 **Title:** Version
 
@@ -15441,16 +15680,16 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i68_type )               | No      | const   | No         | -                                                                    | Print the Fastfetch version and build information                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| - [key](#modules_items_anyOf_i1_oneOf_i68_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i68_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i68_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i68_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i68_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| - [format](#modules_items_anyOf_i1_oneOf_i68_format )           | No      | string  | No         | In #/$defs/versionFormat                                             | Output format for the \`Version\` module. See Wiki for formatting syntax<br />    1. {project-name}: Project name<br />    2. {version}: Version<br />    3. {version-tweak}: Version tweak<br />    4. {build-type}: Build type (debug or release)<br />    5. {sysname}: System name<br />    6. {arch}: Architecture<br />    7. {cmake-built-type}: CMake build type when compiling (Debug, Release, RelWithDebInfo, MinSizeRel)<br />    8. {compile-time}: Date time when compiling<br />    9. {compiler}: Compiler used when compiling<br />    10. {libc}: Libc used when compiling |
-| - [condition](#modules_items_anyOf_i1_oneOf_i68_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| - [type](#modules_items_anyOf_i1_oneOf_i70_type )               | No      | const   | No         | -                                                                    | Print the Fastfetch version and build information                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| - [key](#modules_items_anyOf_i1_oneOf_i70_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i70_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i70_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i70_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i70_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| - [format](#modules_items_anyOf_i1_oneOf_i70_format )           | No      | string  | No         | In #/$defs/versionFormat                                             | Output format for the \`Version\` module. See Wiki for formatting syntax<br />    1. {project-name}: Project name<br />    2. {version}: Version<br />    3. {version-tweak}: Version tweak<br />    4. {build-type}: Build type (debug or release)<br />    5. {sysname}: System name<br />    6. {arch}: Architecture<br />    7. {cmake-built-type}: CMake build type when compiling (Debug, Release, RelWithDebInfo, MinSizeRel)<br />    8. {compile-time}: Date time when compiling<br />    9. {compiler}: Compiler used when compiling<br />    10. {libc}: Libc used when compiling |
+| - [condition](#modules_items_anyOf_i1_oneOf_i70_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i68_type"></a>5.1.2.69.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i70_type"></a>5.1.2.71.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > type`
 
 |              |         |
 | ------------ | ------- |
@@ -15461,7 +15700,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"version"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i68_key"></a>5.1.2.69.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i70_key"></a>5.1.2.71.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -15472,7 +15711,7 @@ Specific value: `"version"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i68_keyColor"></a>5.1.2.69.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i70_keyColor"></a>5.1.2.71.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -15483,7 +15722,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i68_keyIcon"></a>5.1.2.69.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i70_keyIcon"></a>5.1.2.71.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -15493,7 +15732,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i68_keyWidth"></a>5.1.2.69.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i70_keyWidth"></a>5.1.2.71.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -15503,7 +15742,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i68_outputColor"></a>5.1.2.69.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i70_outputColor"></a>5.1.2.71.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -15514,7 +15753,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i68_format"></a>5.1.2.69.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i70_format"></a>5.1.2.71.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > format`
 
 |                |                       |
 | -------------- | --------------------- |
@@ -15534,7 +15773,7 @@ Use a single space (` `) to hide the key
     9. {compiler}: Compiler used when compiling
     10. {libc}: Libc used when compiling
 
-###### <a name="modules_items_anyOf_i1_oneOf_i68_condition"></a>5.1.2.69.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i70_condition"></a>5.1.2.71.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Version > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -15545,7 +15784,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i69"></a>5.1.2.70. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan`
+##### <a name="modules_items_anyOf_i1_oneOf_i71"></a>5.1.2.72. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan`
 
 **Title:** Vulkan
 
@@ -15557,16 +15796,16 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                        |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i69_type )               | No      | const   | No         | -                                                                    | Print the highest Vulkan version supported by the GPU                                                                                                                                                                                                    |
-| - [key](#modules_items_anyOf_i1_oneOf_i69_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                               |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i69_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i69_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                             |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i69_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                 |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i69_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                           |
-| - [format](#modules_items_anyOf_i1_oneOf_i69_format )           | No      | string  | No         | In #/$defs/vulkanFormat                                              | Output format for the \`Vulkan\` module. See Wiki for formatting syntax<br />    1. {driver}: Driver name<br />    2. {api-version}: API version<br />    3. {conformance-version}: Conformance version<br />    4. {instance-version}: Instance version |
-| - [condition](#modules_items_anyOf_i1_oneOf_i69_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                         |
+| - [type](#modules_items_anyOf_i1_oneOf_i71_type )               | No      | const   | No         | -                                                                    | Print the highest Vulkan version supported by the GPU                                                                                                                                                                                                    |
+| - [key](#modules_items_anyOf_i1_oneOf_i71_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                               |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i71_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i71_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                             |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i71_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                 |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i71_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                           |
+| - [format](#modules_items_anyOf_i1_oneOf_i71_format )           | No      | string  | No         | In #/$defs/vulkanFormat                                              | Output format for the \`Vulkan\` module. See Wiki for formatting syntax<br />    1. {driver}: Driver name<br />    2. {api-version}: API version<br />    3. {conformance-version}: Conformance version<br />    4. {instance-version}: Instance version |
+| - [condition](#modules_items_anyOf_i1_oneOf_i71_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                         |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i69_type"></a>5.1.2.70.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i71_type"></a>5.1.2.72.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > type`
 
 |              |         |
 | ------------ | ------- |
@@ -15577,7 +15816,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"vulkan"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i69_key"></a>5.1.2.70.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i71_key"></a>5.1.2.72.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -15588,7 +15827,7 @@ Specific value: `"vulkan"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i69_keyColor"></a>5.1.2.70.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i71_keyColor"></a>5.1.2.72.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -15599,7 +15838,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i69_keyIcon"></a>5.1.2.70.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i71_keyIcon"></a>5.1.2.72.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -15609,7 +15848,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i69_keyWidth"></a>5.1.2.70.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i71_keyWidth"></a>5.1.2.72.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -15619,7 +15858,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i69_outputColor"></a>5.1.2.70.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i71_outputColor"></a>5.1.2.72.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -15630,7 +15869,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i69_format"></a>5.1.2.70.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i71_format"></a>5.1.2.72.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > format`
 
 |                |                      |
 | -------------- | -------------------- |
@@ -15644,7 +15883,7 @@ Use a single space (` `) to hide the key
     3. {conformance-version}: Conformance version
     4. {instance-version}: Instance version
 
-###### <a name="modules_items_anyOf_i1_oneOf_i69_condition"></a>5.1.2.70.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i71_condition"></a>5.1.2.72.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Vulkan > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -15655,7 +15894,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i70"></a>5.1.2.71. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper`
+##### <a name="modules_items_anyOf_i1_oneOf_i72"></a>5.1.2.73. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper`
 
 **Title:** Wallpaper
 
@@ -15667,16 +15906,16 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| - [type](#modules_items_anyOf_i1_oneOf_i70_type )               | No      | const   | No         | -                                                                    | Print the file path of the current wallpaper                                                                                                     |
-| - [key](#modules_items_anyOf_i1_oneOf_i70_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                       |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i70_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                        |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i70_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                     |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i70_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                         |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i70_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                   |
-| - [format](#modules_items_anyOf_i1_oneOf_i70_format )           | No      | string  | No         | In #/$defs/wallpaperFormat                                           | Output format for the \`Wallpaper\` module. See Wiki for formatting syntax<br />    1. {file-name}: File name<br />    2. {full-path}: Full path |
-| - [condition](#modules_items_anyOf_i1_oneOf_i70_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                 |
+| - [type](#modules_items_anyOf_i1_oneOf_i72_type )               | No      | const   | No         | -                                                                    | Print the file path of the current wallpaper                                                                                                     |
+| - [key](#modules_items_anyOf_i1_oneOf_i72_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                       |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i72_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                        |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i72_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                     |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i72_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                         |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i72_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                   |
+| - [format](#modules_items_anyOf_i1_oneOf_i72_format )           | No      | string  | No         | In #/$defs/wallpaperFormat                                           | Output format for the \`Wallpaper\` module. See Wiki for formatting syntax<br />    1. {file-name}: File name<br />    2. {full-path}: Full path |
+| - [condition](#modules_items_anyOf_i1_oneOf_i72_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                 |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i70_type"></a>5.1.2.71.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i72_type"></a>5.1.2.73.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > type`
 
 |              |         |
 | ------------ | ------- |
@@ -15687,7 +15926,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"wallpaper"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i70_key"></a>5.1.2.71.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i72_key"></a>5.1.2.73.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -15698,7 +15937,7 @@ Specific value: `"wallpaper"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i70_keyColor"></a>5.1.2.71.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i72_keyColor"></a>5.1.2.73.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -15709,7 +15948,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i70_keyIcon"></a>5.1.2.71.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i72_keyIcon"></a>5.1.2.73.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -15719,7 +15958,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i70_keyWidth"></a>5.1.2.71.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i72_keyWidth"></a>5.1.2.73.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -15729,7 +15968,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i70_outputColor"></a>5.1.2.71.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i72_outputColor"></a>5.1.2.73.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -15740,7 +15979,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i70_format"></a>5.1.2.71.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i72_format"></a>5.1.2.73.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > format`
 
 |                |                         |
 | -------------- | ----------------------- |
@@ -15752,7 +15991,7 @@ Use a single space (` `) to hide the key
     1. {file-name}: File name
     2. {full-path}: Full path
 
-###### <a name="modules_items_anyOf_i1_oneOf_i70_condition"></a>5.1.2.71.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i72_condition"></a>5.1.2.73.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wallpaper > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -15763,7 +16002,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i71"></a>5.1.2.72. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather`
+##### <a name="modules_items_anyOf_i1_oneOf_i73"></a>5.1.2.74. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather`
 
 **Title:** Weather
 
@@ -15775,19 +16014,19 @@ Use a single space (` `) to hide the key
 
 | Property                                                          | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                             |
 | ----------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i71_type )                 | No      | const   | No         | -                                                                    | Print weather information                                                                                     |
-| - [location](#modules_items_anyOf_i1_oneOf_i71_location )         | No      | string  | No         | -                                                                    | Location to display<br />Must be URI-encoded (for example, spaces must be encoded as \`+\`)                   |
-| - [timeout](#modules_items_anyOf_i1_oneOf_i71_timeout )           | No      | integer | No         | -                                                                    | Time in milliseconds to wait for the weather server to respond.<br />0 to disable timeout                     |
-| - [outputFormat](#modules_items_anyOf_i1_oneOf_i71_outputFormat ) | No      | string  | No         | -                                                                    | Weather output format to use (must be URI-encoded)                                                            |
-| - [key](#modules_items_anyOf_i1_oneOf_i71_key )                   | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                    |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i71_keyColor )         | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                     |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i71_keyIcon )           | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                  |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i71_keyWidth )         | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                      |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i71_outputColor )   | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                |
-| - [format](#modules_items_anyOf_i1_oneOf_i71_format )             | No      | string  | No         | In #/$defs/weatherFormat                                             | Output format for the \`Weather\` module. See Wiki for formatting syntax<br />    1. {result}: Weather result |
-| - [condition](#modules_items_anyOf_i1_oneOf_i71_condition )       | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                              |
+| - [type](#modules_items_anyOf_i1_oneOf_i73_type )                 | No      | const   | No         | -                                                                    | Print weather information                                                                                     |
+| - [location](#modules_items_anyOf_i1_oneOf_i73_location )         | No      | string  | No         | -                                                                    | Location to display<br />Must be URI-encoded (for example, spaces must be encoded as \`+\`)                   |
+| - [timeout](#modules_items_anyOf_i1_oneOf_i73_timeout )           | No      | integer | No         | -                                                                    | Time in milliseconds to wait for the weather server to respond.<br />0 to disable timeout                     |
+| - [outputFormat](#modules_items_anyOf_i1_oneOf_i73_outputFormat ) | No      | string  | No         | -                                                                    | Weather output format to use (must be URI-encoded)                                                            |
+| - [key](#modules_items_anyOf_i1_oneOf_i73_key )                   | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                    |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i73_keyColor )         | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                     |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i73_keyIcon )           | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                  |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i73_keyWidth )         | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                      |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i73_outputColor )   | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                |
+| - [format](#modules_items_anyOf_i1_oneOf_i73_format )             | No      | string  | No         | In #/$defs/weatherFormat                                             | Output format for the \`Weather\` module. See Wiki for formatting syntax<br />    1. {result}: Weather result |
+| - [condition](#modules_items_anyOf_i1_oneOf_i73_condition )       | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                              |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i71_type"></a>5.1.2.72.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i73_type"></a>5.1.2.74.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > type`
 
 |              |         |
 | ------------ | ------- |
@@ -15798,7 +16037,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"weather"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i71_location"></a>5.1.2.72.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > location`
+###### <a name="modules_items_anyOf_i1_oneOf_i73_location"></a>5.1.2.74.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > location`
 
 |              |          |
 | ------------ | -------- |
@@ -15808,7 +16047,7 @@ Specific value: `"weather"`
 **Description:** Location to display
 Must be URI-encoded (for example, spaces must be encoded as `+`)
 
-###### <a name="modules_items_anyOf_i1_oneOf_i71_timeout"></a>5.1.2.72.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > timeout`
+###### <a name="modules_items_anyOf_i1_oneOf_i73_timeout"></a>5.1.2.74.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > timeout`
 
 |              |           |
 | ------------ | --------- |
@@ -15823,7 +16062,7 @@ Must be URI-encoded (for example, spaces must be encoded as `+`)
 | ------------ | ------ |
 | **Minimum**  | &ge; 0 |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i71_outputFormat"></a>5.1.2.72.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > outputFormat`
+###### <a name="modules_items_anyOf_i1_oneOf_i73_outputFormat"></a>5.1.2.74.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > outputFormat`
 
 |              |                  |
 | ------------ | ---------------- |
@@ -15833,7 +16072,7 @@ Must be URI-encoded (for example, spaces must be encoded as `+`)
 
 **Description:** Weather output format to use (must be URI-encoded)
 
-###### <a name="modules_items_anyOf_i1_oneOf_i71_key"></a>5.1.2.72.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i73_key"></a>5.1.2.74.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -15844,7 +16083,7 @@ Must be URI-encoded (for example, spaces must be encoded as `+`)
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i71_keyColor"></a>5.1.2.72.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i73_keyColor"></a>5.1.2.74.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -15855,7 +16094,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i71_keyIcon"></a>5.1.2.72.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i73_keyIcon"></a>5.1.2.74.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -15865,7 +16104,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i71_keyWidth"></a>5.1.2.72.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i73_keyWidth"></a>5.1.2.74.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -15875,7 +16114,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i71_outputColor"></a>5.1.2.72.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i73_outputColor"></a>5.1.2.74.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -15886,7 +16125,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i71_format"></a>5.1.2.72.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i73_format"></a>5.1.2.74.10. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > format`
 
 |                |                       |
 | -------------- | --------------------- |
@@ -15897,7 +16136,7 @@ Use a single space (` `) to hide the key
 **Description:** Output format for the `Weather` module. See Wiki for formatting syntax
     1. {result}: Weather result
 
-###### <a name="modules_items_anyOf_i1_oneOf_i71_condition"></a>5.1.2.72.11. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i73_condition"></a>5.1.2.74.11. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Weather > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -15908,7 +16147,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i72"></a>5.1.2.73. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi`
+##### <a name="modules_items_anyOf_i1_oneOf_i74"></a>5.1.2.75. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi`
 
 **Title:** Wi-Fi
 
@@ -15920,17 +16159,17 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i72_type )               | No      | const   | No         | -                                                                    | Print connected Wi-Fi info (SSID, connection and security protocol)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| - [percent](#modules_items_anyOf_i1_oneOf_i72_percent )         | No      | object  | No         | Same as [percent](#modules_items_anyOf_i1_oneOf_i1_percent )         | Color thresholds for percentage output                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| - [key](#modules_items_anyOf_i1_oneOf_i72_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i72_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i72_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i72_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i72_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| - [format](#modules_items_anyOf_i1_oneOf_i72_format )           | No      | string  | No         | In #/$defs/wifiFormat                                                | Output format for the \`Wifi\` module. See Wiki for formatting syntax<br />    1. {inf-desc}: Interface description<br />    2. {inf-status}: Interface status<br />    3. {status}: Connection status<br />    4. {ssid}: Connection SSID<br />    5. {bssid}: Connection BSSID<br />    6. {protocol}: Connection protocol<br />    7. {signal-quality}: Connection signal quality (percentage num)<br />    8. {rx-rate}: Connection RX rate<br />    9. {tx-rate}: Connection TX rate<br />    10. {security}: Connection Security algorithm<br />    11. {signal-quality-bar}: Connection signal quality (percentage bar)<br />    12. {channel}: Connection channel number<br />    13. {channel-width}: Connection channel width in MHz<br />    14. {band}: Connection channel band in GHz |
-| - [condition](#modules_items_anyOf_i1_oneOf_i72_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| - [type](#modules_items_anyOf_i1_oneOf_i74_type )               | No      | const   | No         | -                                                                    | Print connected Wi-Fi info (SSID, connection and security protocol)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| - [percent](#modules_items_anyOf_i1_oneOf_i74_percent )         | No      | object  | No         | Same as [percent](#modules_items_anyOf_i1_oneOf_i1_percent )         | Color thresholds for percentage output                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| - [key](#modules_items_anyOf_i1_oneOf_i74_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i74_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i74_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i74_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i74_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| - [format](#modules_items_anyOf_i1_oneOf_i74_format )           | No      | string  | No         | In #/$defs/wifiFormat                                                | Output format for the \`Wifi\` module. See Wiki for formatting syntax<br />    1. {inf-desc}: Interface description<br />    2. {inf-status}: Interface status<br />    3. {status}: Connection status<br />    4. {ssid}: Connection SSID<br />    5. {bssid}: Connection BSSID<br />    6. {protocol}: Connection protocol<br />    7. {signal-quality}: Connection signal quality (percentage num)<br />    8. {rx-rate}: Connection RX rate<br />    9. {tx-rate}: Connection TX rate<br />    10. {security}: Connection Security algorithm<br />    11. {signal-quality-bar}: Connection signal quality (percentage bar)<br />    12. {channel}: Connection channel number<br />    13. {channel-width}: Connection channel width in MHz<br />    14. {band}: Connection channel band in GHz |
+| - [condition](#modules_items_anyOf_i1_oneOf_i74_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i72_type"></a>5.1.2.73.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i74_type"></a>5.1.2.75.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > type`
 
 |              |         |
 | ------------ | ------- |
@@ -15941,7 +16180,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"wifi"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i72_percent"></a>5.1.2.73.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > percent`
+###### <a name="modules_items_anyOf_i1_oneOf_i74_percent"></a>5.1.2.75.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > percent`
 
 |                           |                                                     |
 | ------------------------- | --------------------------------------------------- |
@@ -15952,7 +16191,7 @@ Specific value: `"wifi"`
 
 **Description:** Color thresholds for percentage output
 
-###### <a name="modules_items_anyOf_i1_oneOf_i72_key"></a>5.1.2.73.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i74_key"></a>5.1.2.75.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -15963,7 +16202,7 @@ Specific value: `"wifi"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i72_keyColor"></a>5.1.2.73.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i74_keyColor"></a>5.1.2.75.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -15974,7 +16213,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i72_keyIcon"></a>5.1.2.73.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i74_keyIcon"></a>5.1.2.75.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -15984,7 +16223,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i72_keyWidth"></a>5.1.2.73.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i74_keyWidth"></a>5.1.2.75.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -15994,7 +16233,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i72_outputColor"></a>5.1.2.73.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i74_outputColor"></a>5.1.2.75.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -16005,7 +16244,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i72_format"></a>5.1.2.73.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i74_format"></a>5.1.2.75.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > format`
 
 |                |                    |
 | -------------- | ------------------ |
@@ -16029,7 +16268,7 @@ Use a single space (` `) to hide the key
     13. {channel-width}: Connection channel width in MHz
     14. {band}: Connection channel band in GHz
 
-###### <a name="modules_items_anyOf_i1_oneOf_i72_condition"></a>5.1.2.73.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i74_condition"></a>5.1.2.75.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Wi-Fi > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -16040,7 +16279,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i73"></a>5.1.2.74. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager`
+##### <a name="modules_items_anyOf_i1_oneOf_i75"></a>5.1.2.76. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager`
 
 **Title:** Window Manager
 
@@ -16052,17 +16291,17 @@ Use a single space (` `) to hide the key
 
 | Property                                                          | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                                                   |
 | ----------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i73_type )                 | No      | const   | No         | -                                                                    | Print the window manager name and version                                                                                                                                                                                                                                           |
-| - [detectPlugin](#modules_items_anyOf_i1_oneOf_i73_detectPlugin ) | No      | boolean | No         | -                                                                    | Whether to detect the window manager plugin on supported platforms                                                                                                                                                                                                                  |
-| - [key](#modules_items_anyOf_i1_oneOf_i73_key )                   | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                          |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i73_keyColor )         | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                           |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i73_keyIcon )           | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                        |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i73_keyWidth )         | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                            |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i73_outputColor )   | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                      |
-| - [format](#modules_items_anyOf_i1_oneOf_i73_format )             | No      | string  | No         | In #/$defs/wmFormat                                                  | Output format for the \`WM\` module. See Wiki for formatting syntax<br />    1. {process-name}: WM process name<br />    2. {pretty-name}: WM pretty name<br />    3. {protocol-name}: WM protocol name<br />    4. {plugin-name}: WM plugin name<br />    5. {version}: WM version |
-| - [condition](#modules_items_anyOf_i1_oneOf_i73_condition )       | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                    |
+| - [type](#modules_items_anyOf_i1_oneOf_i75_type )                 | No      | const   | No         | -                                                                    | Print the window manager name and version                                                                                                                                                                                                                                           |
+| - [detectPlugin](#modules_items_anyOf_i1_oneOf_i75_detectPlugin ) | No      | boolean | No         | -                                                                    | Whether to detect the window manager plugin on supported platforms                                                                                                                                                                                                                  |
+| - [key](#modules_items_anyOf_i1_oneOf_i75_key )                   | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                          |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i75_keyColor )         | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                           |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i75_keyIcon )           | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                        |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i75_keyWidth )         | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                            |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i75_outputColor )   | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                      |
+| - [format](#modules_items_anyOf_i1_oneOf_i75_format )             | No      | string  | No         | In #/$defs/wmFormat                                                  | Output format for the \`WM\` module. See Wiki for formatting syntax<br />    1. {process-name}: WM process name<br />    2. {pretty-name}: WM pretty name<br />    3. {protocol-name}: WM protocol name<br />    4. {plugin-name}: WM plugin name<br />    5. {version}: WM version |
+| - [condition](#modules_items_anyOf_i1_oneOf_i75_condition )       | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                    |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i73_type"></a>5.1.2.74.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i75_type"></a>5.1.2.76.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > type`
 
 |              |         |
 | ------------ | ------- |
@@ -16073,7 +16312,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"wm"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i73_detectPlugin"></a>5.1.2.74.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > detectPlugin`
+###### <a name="modules_items_anyOf_i1_oneOf_i75_detectPlugin"></a>5.1.2.76.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > detectPlugin`
 
 |              |           |
 | ------------ | --------- |
@@ -16083,7 +16322,7 @@ Specific value: `"wm"`
 
 **Description:** Whether to detect the window manager plugin on supported platforms
 
-###### <a name="modules_items_anyOf_i1_oneOf_i73_key"></a>5.1.2.74.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i75_key"></a>5.1.2.76.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -16094,7 +16333,7 @@ Specific value: `"wm"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i73_keyColor"></a>5.1.2.74.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i75_keyColor"></a>5.1.2.76.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -16105,7 +16344,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i73_keyIcon"></a>5.1.2.74.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i75_keyIcon"></a>5.1.2.76.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -16115,7 +16354,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i73_keyWidth"></a>5.1.2.74.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i75_keyWidth"></a>5.1.2.76.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -16125,7 +16364,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i73_outputColor"></a>5.1.2.74.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i75_outputColor"></a>5.1.2.76.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -16136,7 +16375,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i73_format"></a>5.1.2.74.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i75_format"></a>5.1.2.76.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > format`
 
 |                |                  |
 | -------------- | ---------------- |
@@ -16151,7 +16390,7 @@ Use a single space (` `) to hide the key
     4. {plugin-name}: WM plugin name
     5. {version}: WM version
 
-###### <a name="modules_items_anyOf_i1_oneOf_i73_condition"></a>5.1.2.74.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i75_condition"></a>5.1.2.76.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Window Manager > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -16162,7 +16401,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i74"></a>5.1.2.75. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme`
+##### <a name="modules_items_anyOf_i1_oneOf_i76"></a>5.1.2.77. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme`
 
 **Title:** WM Theme
 
@@ -16174,16 +16413,16 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                       |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i74_type )               | No      | const   | No         | -                                                                    | Print the current window manager theme                                                                  |
-| - [key](#modules_items_anyOf_i1_oneOf_i74_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                              |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i74_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                               |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i74_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                            |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i74_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i74_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                          |
-| - [format](#modules_items_anyOf_i1_oneOf_i74_format )           | No      | string  | No         | In #/$defs/wmthemeFormat                                             | Output format for the \`WMTheme\` module. See Wiki for formatting syntax<br />    1. {result}: WM theme |
-| - [condition](#modules_items_anyOf_i1_oneOf_i74_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                        |
+| - [type](#modules_items_anyOf_i1_oneOf_i76_type )               | No      | const   | No         | -                                                                    | Print the current window manager theme                                                                  |
+| - [key](#modules_items_anyOf_i1_oneOf_i76_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                              |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i76_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                               |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i76_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                            |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i76_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i76_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                          |
+| - [format](#modules_items_anyOf_i1_oneOf_i76_format )           | No      | string  | No         | In #/$defs/wmthemeFormat                                             | Output format for the \`WMTheme\` module. See Wiki for formatting syntax<br />    1. {result}: WM theme |
+| - [condition](#modules_items_anyOf_i1_oneOf_i76_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                        |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i74_type"></a>5.1.2.75.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i76_type"></a>5.1.2.77.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > type`
 
 |              |         |
 | ------------ | ------- |
@@ -16194,7 +16433,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"wmtheme"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i74_key"></a>5.1.2.75.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i76_key"></a>5.1.2.77.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -16205,7 +16444,7 @@ Specific value: `"wmtheme"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i74_keyColor"></a>5.1.2.75.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i76_keyColor"></a>5.1.2.77.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -16216,7 +16455,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i74_keyIcon"></a>5.1.2.75.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i76_keyIcon"></a>5.1.2.77.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -16226,7 +16465,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i74_keyWidth"></a>5.1.2.75.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i76_keyWidth"></a>5.1.2.77.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -16236,7 +16475,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i74_outputColor"></a>5.1.2.75.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i76_outputColor"></a>5.1.2.77.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -16247,7 +16486,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i74_format"></a>5.1.2.75.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i76_format"></a>5.1.2.77.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > format`
 
 |                |                       |
 | -------------- | --------------------- |
@@ -16258,7 +16497,7 @@ Use a single space (` `) to hide the key
 **Description:** Output format for the `WMTheme` module. See Wiki for formatting syntax
     1. {result}: WM theme
 
-###### <a name="modules_items_anyOf_i1_oneOf_i74_condition"></a>5.1.2.75.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i76_condition"></a>5.1.2.77.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > WM Theme > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -16269,7 +16508,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_oneOf_i75"></a>5.1.2.76. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool`
+##### <a name="modules_items_anyOf_i1_oneOf_i77"></a>5.1.2.78. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool`
 
 **Title:** Zpool
 
@@ -16281,17 +16520,17 @@ Use a single space (` `) to hide the key
 
 | Property                                                        | Pattern | Type    | Deprecated | Definition                                                           | Title/Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | --------------------------------------------------------------- | ------- | ------- | ---------- | -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| - [type](#modules_items_anyOf_i1_oneOf_i75_type )               | No      | const   | No         | -                                                                    | Print ZFS storage pools                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| - [percent](#modules_items_anyOf_i1_oneOf_i75_percent )         | No      | object  | No         | Same as [percent](#modules_items_anyOf_i1_oneOf_i1_percent )         | Color thresholds for percentage output                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| - [key](#modules_items_anyOf_i1_oneOf_i75_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| - [keyColor](#modules_items_anyOf_i1_oneOf_i75_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| - [keyIcon](#modules_items_anyOf_i1_oneOf_i75_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| - [keyWidth](#modules_items_anyOf_i1_oneOf_i75_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| - [outputColor](#modules_items_anyOf_i1_oneOf_i75_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| - [format](#modules_items_anyOf_i1_oneOf_i75_format )           | No      | string  | No         | In #/$defs/zpoolFormat                                               | Output format for the \`Zpool\` module. See Wiki for formatting syntax<br />    1. {name}: Zpool name *<br />    2. {guid}: Zpool guid *<br />    3. {state}: Zpool state<br />    4. {size-used}: Size used<br />    5. {size-allocated}: Size allocated<br />    6. {size-total}: Size total<br />    7. {used-percentage}: Size used percentage num<br />    8. {allocated-percentage}: Size allocated percentage num<br />    9. {frag-percentage}: Fragmentation percentage num<br />    10. {used-percentage-bar}: Size used percentage bar<br />    11. {allocated-percentage-bar}: Size allocated percentage bar<br />    12. {frag-percentage-bar}: Fragmentation percentage bar<br />    13. {is-readonly}: Is read-only |
-| - [condition](#modules_items_anyOf_i1_oneOf_i75_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| - [type](#modules_items_anyOf_i1_oneOf_i77_type )               | No      | const   | No         | -                                                                    | Print ZFS storage pools                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| - [percent](#modules_items_anyOf_i1_oneOf_i77_percent )         | No      | object  | No         | Same as [percent](#modules_items_anyOf_i1_oneOf_i1_percent )         | Color thresholds for percentage output                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| - [key](#modules_items_anyOf_i1_oneOf_i77_key )                 | No      | string  | No         | Same as [key](#modules_items_anyOf_i1_oneOf_i1_key )                 | Module key<br />Use a single space (\` \`) to hide the key                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| - [keyColor](#modules_items_anyOf_i1_oneOf_i77_keyColor )       | No      | object  | No         | Same as [keyColor](#modules_items_anyOf_i1_oneOf_i1_keyColor )       | Color of the module key. Overrides \`display.color.keys\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| - [keyIcon](#modules_items_anyOf_i1_oneOf_i77_keyIcon )         | No      | string  | No         | Same as [keyIcon](#modules_items_anyOf_i1_oneOf_i1_keyIcon )         | Icon to display when \`display.key.type\` is set to \`icon\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| - [keyWidth](#modules_items_anyOf_i1_oneOf_i77_keyWidth )       | No      | integer | No         | Same as [keyWidth](#modules_items_anyOf_i1_oneOf_i1_keyWidth )       | Width of the module key. Overrides \`display.key.width\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| - [outputColor](#modules_items_anyOf_i1_oneOf_i77_outputColor ) | No      | object  | No         | Same as [outputColor](#modules_items_anyOf_i1_oneOf_i1_outputColor ) | Color of the module output. Overrides \`display.color.output\`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| - [format](#modules_items_anyOf_i1_oneOf_i77_format )           | No      | string  | No         | In #/$defs/zpoolFormat                                               | Output format for the \`Zpool\` module. See Wiki for formatting syntax<br />    1. {name}: Zpool name *<br />    2. {guid}: Zpool guid *<br />    3. {state}: Zpool state<br />    4. {size-used}: Size used<br />    5. {size-allocated}: Size allocated<br />    6. {size-total}: Size total<br />    7. {used-percentage}: Size used percentage num<br />    8. {allocated-percentage}: Size allocated percentage num<br />    9. {frag-percentage}: Fragmentation percentage num<br />    10. {used-percentage-bar}: Size used percentage bar<br />    11. {allocated-percentage-bar}: Size allocated percentage bar<br />    12. {frag-percentage-bar}: Fragmentation percentage bar<br />    13. {is-readonly}: Is read-only |
+| - [condition](#modules_items_anyOf_i1_oneOf_i77_condition )     | No      | object  | No         | Same as [condition](#modules_items_anyOf_i1_oneOf_i0_condition )     | Show the module only if these conditions are met                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 
-###### <a name="modules_items_anyOf_i1_oneOf_i75_type"></a>5.1.2.76.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > type`
+###### <a name="modules_items_anyOf_i1_oneOf_i77_type"></a>5.1.2.78.1. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > type`
 
 |              |         |
 | ------------ | ------- |
@@ -16302,7 +16541,7 @@ Use a single space (` `) to hide the key
 
 Specific value: `"zpool"`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i75_percent"></a>5.1.2.76.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > percent`
+###### <a name="modules_items_anyOf_i1_oneOf_i77_percent"></a>5.1.2.78.2. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > percent`
 
 |                           |                                                     |
 | ------------------------- | --------------------------------------------------- |
@@ -16313,7 +16552,7 @@ Specific value: `"zpool"`
 
 **Description:** Color thresholds for percentage output
 
-###### <a name="modules_items_anyOf_i1_oneOf_i75_key"></a>5.1.2.76.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > key`
+###### <a name="modules_items_anyOf_i1_oneOf_i77_key"></a>5.1.2.78.3. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > key`
 
 |                        |                                             |
 | ---------------------- | ------------------------------------------- |
@@ -16324,7 +16563,7 @@ Specific value: `"zpool"`
 **Description:** Module key
 Use a single space (` `) to hide the key
 
-###### <a name="modules_items_anyOf_i1_oneOf_i75_keyColor"></a>5.1.2.76.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > keyColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i77_keyColor"></a>5.1.2.78.4. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > keyColor`
 
 |                           |                                                       |
 | ------------------------- | ----------------------------------------------------- |
@@ -16335,7 +16574,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module key. Overrides `display.color.keys`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i75_keyIcon"></a>5.1.2.76.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > keyIcon`
+###### <a name="modules_items_anyOf_i1_oneOf_i77_keyIcon"></a>5.1.2.78.5. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > keyIcon`
 
 |                        |                                                     |
 | ---------------------- | --------------------------------------------------- |
@@ -16345,7 +16584,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Icon to display when `display.key.type` is set to `icon`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i75_keyWidth"></a>5.1.2.76.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > keyWidth`
+###### <a name="modules_items_anyOf_i1_oneOf_i77_keyWidth"></a>5.1.2.78.6. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > keyWidth`
 
 |                        |                                                       |
 | ---------------------- | ----------------------------------------------------- |
@@ -16355,7 +16594,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Width of the module key. Overrides `display.key.width`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i75_outputColor"></a>5.1.2.76.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > outputColor`
+###### <a name="modules_items_anyOf_i1_oneOf_i77_outputColor"></a>5.1.2.78.7. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > outputColor`
 
 |                           |                                                             |
 | ------------------------- | ----------------------------------------------------------- |
@@ -16366,7 +16605,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Color of the module output. Overrides `display.color.output`
 
-###### <a name="modules_items_anyOf_i1_oneOf_i75_format"></a>5.1.2.76.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > format`
+###### <a name="modules_items_anyOf_i1_oneOf_i77_format"></a>5.1.2.78.8. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > format`
 
 |                |                     |
 | -------------- | ------------------- |
@@ -16389,7 +16628,7 @@ Use a single space (` `) to hide the key
     12. {frag-percentage-bar}: Fragmentation percentage bar
     13. {is-readonly}: Is read-only
 
-###### <a name="modules_items_anyOf_i1_oneOf_i75_condition"></a>5.1.2.76.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > condition`
+###### <a name="modules_items_anyOf_i1_oneOf_i77_condition"></a>5.1.2.78.9. Property `JSON config > modules > modules items > anyOf > item 1 > oneOf > Zpool > condition`
 
 |                           |                                                         |
 | ------------------------- | ------------------------------------------------------- |
@@ -16400,7 +16639,7 @@ Use a single space (` `) to hide the key
 
 **Description:** Show the module only if these conditions are met
 
-##### <a name="modules_items_anyOf_i1_type"></a>5.1.2.77. Property `JSON config > modules > modules items > anyOf > item 1 > type`
+##### <a name="modules_items_anyOf_i1_type"></a>5.1.2.79. Property `JSON config > modules > modules items > anyOf > item 1 > type`
 
 |              |          |
 | ------------ | -------- |
@@ -16408,4 +16647,4 @@ Use a single space (` `) to hide the key
 | **Required** | Yes      |
 
 ----------------------------------------------------------------------------------------------------------------------------
-Generated using [json-schema-for-humans](https://github.com/coveooss/json-schema-for-humans) on 2026-11-28 at 13:30:18 +0800
+Generated using [json-schema-for-humans](https://github.com/coveooss/json-schema-for-humans) on 2026-12-17 at 15:54:56 +0800
