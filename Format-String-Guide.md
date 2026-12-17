@@ -32,12 +32,12 @@ A placeholder that cannot be resolved, such as a misspelled argument name or an 
 
 You can specify a truncation length using the `{arg:length}` syntax:
 ```text
-"{user-name:5}" → truncates the username to 5 characters
+"{user-name:5}" → truncates the username to 5 display columns
 ```
 
 If the length is negative, an ellipsis (`…`) is appended to the truncated string.
 
-*Note: the length is measured in UTF-8 characters, not in bytes or display columns, so a multi-byte character counts as one and is never cut in half. A wide character such as a CJK one still occupies two columns, so the result may be wider on screen than the requested length. A color escape sequence at the start of the value, and the reset at the end of it, are not counted; one in the middle of the value is.*
+*Note: the length is measured in terminal display columns, not in bytes or UTF-8 characters. A multi-byte character is never cut in half: a wide character such as a CJK glyph or an emoji counts as two columns and is left out entirely if it would not fit, so the result is never wider than requested (it may be one column short). A color escape sequence at the start of the value, and the reset at the end of it, are not counted; one in the middle of the value is.*
 
 ### Padding
 
@@ -48,7 +48,7 @@ Use `<`, `>`, or `|` instead of `:` to apply left, right, or center padding:
 "{user-name|20}" → center-aligned with spaces: "      username      " // Added in v2.64.0
 ```
 
-*Note: String length is measured in UTF-8 characters, as above. Padding counts characters, not display columns, so a wide character counts as one character when padding.*
+*Note: Width is measured in display columns, as above. A wide character such as a CJK glyph or an emoji takes two columns and is subtracted from the padding accordingly, so the printed value lines up on screen.*
 
 ### Slicing
 
@@ -62,7 +62,7 @@ Use `{variable~startIndex,endIndex}` to slice a string:
 
 Negative indices count backward from the end of the string. The start index is inclusive and the end index is exclusive, an omitted start index defaults to `0`, and an end index past the end of the string is clamped to it.
 
-*Note: Indices are counted in UTF-8 characters, as above.*
+*Note: Slice indices are counted in UTF-8 characters, unlike truncation and padding which use display columns, so `~0,3` always selects the first three characters whatever their width. A multi-byte character is never cut in half.*
 
 **Note:** an omitted *end* index does not mean "up to the end of the string". `"{user-name~2,}"` and `"{user-name~-5,}"` both evaluate to an empty string, because the missing end index is read as `0` and `0` is never greater than the start index. Give the end index explicitly, or drop the comma to slice to the end of the string (`"{user-name~2}"`).
 
