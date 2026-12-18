@@ -89,3 +89,95 @@ pacman -Syu mingw-w64-clang-x86_64-cmake mingw-w64-clang-x86_64-pkgconf mingw-w6
 Optional libraries (for example `mingw-w64-clang-x86_64-directx-headers`, which improves GPU type detection) are listed in [dependencies](Dependencies) and are not required for a working build.
 
 Follow the building instructions for Linux next.
+
+## Building on iOS
+
+Fastfetch runs on jailbroken iPhone / iPadOS. The examples below use a **rootless** jailbreak
+(palera1n or Dopamine), where everything lives under `/var/jb`; they build **on the device itself**
+with the Procursus `clang`, so no Mac, Xcode, or developer account is needed. For rootful
+jailbreaks, drop the `/var/jb` prefix. See [iOS support](iOS-Support) for what works once built.
+
+### Install the toolchain
+
+From the jailbreak's package manager (Sileo / Zebra), install `clang`, `cmake`, `git`, `make`, and
+`ldid`. The Procursus compiler already targets iOS, e.g. `Target: arm64-apple-ios16.0`, and CMake
+3.30+ is available as a package.
+
+### Prepare two small wrappers
+
+Rootless images usually have no `/bin/sh` at the real filesystem root, so CMake's `try_compile`
+fails with `/bin/sh: No such file or directory`. Point `make` at the jailbroken shell with a
+wrapper in `~/bin`:
+
+```bash
+mkdir -p ~/bin
+cat > ~/bin/make-jb <<'EOF'
+#!/var/jb/usr/bin/sh
+exec /var/jb/usr/bin/make SHELL=/var/jb/usr/bin/sh "$@"
+EOF
+chmod +x ~/bin/make-jb
+```
+
+The linker leaves an ad-hoc-signed binary that iOS kills on exec (`SIGKILL`). CMake re-signs the
+output with `ldid`, which takes the bundle identifier via `-I`. If `ldid` from the package manager
+fails to find `libplist`, install it manually without root and wrap it with the right library path:
+
+```bash
+cd ~ && apt-get download ldid libplist3
+mkdir -p ~/ldid-pkg && dpkg-deb -x ldid_*.deb ~/ldid-pkg
+dpkg-deb -x libplist3_*.deb ~/ldid-pkg
+cat > ~/bin/ldid <<'EOF'
+#!/var/jb/usr/bin/sh
+export DYLD_LIBRARY_PATH=/var/jb/var/mobile/ldid-pkg/extracted/var/jb/usr/lib
+exec /var/jb/var/mobile/ldid-pkg/extracted/var/jb/usr/bin/ldid "$@"
+EOF
+chmod +x ~/bin/ldid
+```
+
+Adjust the paths in the wrapper to wherever you extracted the `.deb` files.
+
+### Configure and build
+
+Put `~/bin` on `PATH` so CMake finds the wrappers, then configure with `-DCMAKE_MAKE_PROGRAM`:
+
+```bash
+export PATH="$HOME/bin:$PATH"
+cd ~/fastfetch
+cmake -S . -B build \
+  -DCMAKE_BUILD_TYPE=Debug \
+  -DCMAKE_MAKE_PROGRAM="$HOME/bin/make-jb"
+cmake --build build -j4
+```
+
+Use `-DCMAKE_BUILD_TYPE=Release` if you do not want the internal assertions that `Debug` enables.
+
+The binaries are signed automatically and can be run directly:
+
+```bash
+./build/fastfetch --version
+./build/fastfetch -c ../presets/all -l none
+```
+
+### How the build handles iOS quirks
+
+These are handled by CMake automatically; no extra flags are needed on your part:
+
+- **Platform detection.** The on-device Procursus clang leaves `CMAKE_SYSTEM_NAME` at `Darwin`,
+  so CMake is told the platform from the SDK (`TargetConditionals.h`) instead.
+- **Deployment target.** Because the system name is `Darwin`, CMake would otherwise turn
+  `CMAKE_OSX_DEPLOYMENT_TARGET` into `-mmacosx-version-min`, making clang check availability
+  against macOS and produce binaries that only run on the newest iOS. The build passes
+  `-miphoneos-version-min=<version>` (or `-mtvos-version-min` for tvOS) directly to the compiler,
+  linker and drivers. Set `-DFF_IOS_DEPLOYMENT_TARGET=...` to override the default (13.0).
+- **Old compilers.** Procursus clang 16 supports most C23 features but not the `nullptr` keyword;
+  CMake detects this and defines `nullptr` as `NULL`. Undefined `TARGET_OS_*` macros in older SDKs
+  are normalized before use so the compiler does not error on them.
+- **Module sources.** IOKit-based detectors are enabled only when the SDK ships the corresponding
+  headers; on tvOS (no IOKit) they fall back to `*_nosupport.c` stubs.
+
+### Cross-compiling from Linux / macOS
+
+Cross-compiling with an iOS toolchain is possible; unlike the on-device path this sets
+`CMAKE_SYSTEM_NAME` to `iOS` and CMake uses `CMAKE_OSX_DEPLOYMENT_TARGET` as usual. The output still
+needs `ldid` (or `codesign` on a Mac) to be runnable on the device. The on-device procedure above
+is the simpler and tested route.
