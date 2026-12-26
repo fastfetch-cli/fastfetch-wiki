@@ -27,14 +27,14 @@ The name is the whole story in the default line. Where the value came from is on
 | Windows | `powerprofile_windows.c` | Power overlay (Windows 10 1709+), else the active power plan |
 | macOS | `powerprofile_apple.m` | `IOPMCopyPMPreferences()` (private SPI), `NSProcessInfo` as the fallback |
 | OpenBSD | `powerprofile_obsd.c` | `hw.perfpolicy`, plus `hw.setperf` for the manual policy |
-| Android | `powerprofile_nosupport.c` | Not supported, even though it is a Linux kernel |
+| Android | `powerprofile_android.c` | `PowerManager.isPowerSaveMode()` over the `power` service (Battery Saver) |
 | FreeBSD / MidnightBSD / DragonFly | `powerprofile_nosupport.c` | Not supported |
 | NetBSD | `powerprofile_nosupport.c` | Not supported |
 | Solaris / illumos | `powerprofile_nosupport.c` | Not supported |
 | Haiku | `powerprofile_nosupport.c` | Not supported |
 | GNU/Hurd | `powerprofile_nosupport.c` | Not supported |
 
-The four implementations do not share a vocabulary; each prints the strings its own OS uses, so the
+The implementations do not share a vocabulary; each prints the strings its own OS uses, so the
 same machine state can be called `Power Saver` on Linux and `Best Power Efficiency` on Windows. See
 the pitfalls.
 
@@ -67,7 +67,7 @@ Neither is marked `*` in the help output, so neither is available in the key for
 `{platform-api}` is the name of the function or file that produced the value, not a permission or a
 capability: `PowerGetEffectiveOverlayScheme`, `PowerGetActiveScheme`, `IOPMCopyPMPreferences`,
 `NSProcessInfo`, `ACPI platform_profile`, `cpufreq energy_performance_preference`,
-`tuned active_profile`, `power-profiles-daemon state`, `hw.perfpolicy`.
+`tuned active_profile`, `power-profiles-daemon state`, `hw.perfpolicy`, `IPowerManager.isPowerSaveMode`.
 
 ## JSON output
 
@@ -85,7 +85,7 @@ capability: `PowerGetEffectiveOverlayScheme`, `PowerGetActiveScheme`, `IOPMCopyP
 
 - `result` is an object, not an array — the module reports one value, not a list.
 - Both fields are strings and are never `null` or omitted. `platformApi` is `""` only when a backend
-  returned a profile without naming its source, which none of the four implementations does.
+  returned a profile without naming its source, which no implementation does.
 - The JSON key is `platformApi` while the format variable is `{platform-api}`, matching the
   camelCase / hyphen split the other modules use.
 - When detection fails the module carries `{"type": "PowerProfile", "error": "…"}` instead, with no
@@ -108,7 +108,7 @@ power overlay in effect.
 
 ```jsonc
 // Keep the module out on the platforms that only have the stub
-{ "type": "powerprofile", "condition": { "!system": ["Android", "FreeBSD", "MidnightBSD", "DragonFly", "NetBSD", "SunOS", "Haiku", "GNU"] } }
+{ "type": "powerprofile", "condition": { "!system": ["FreeBSD", "MidnightBSD", "DragonFly", "NetBSD", "SunOS", "Haiku", "GNU"] } }
 ```
 
 ## Pitfalls
@@ -151,6 +151,10 @@ power overlay in effect.
   Read `{platform-api}` when the distinction matters.
 - **OpenBSD can print a bare `Manual`.** `hw.perfpolicy` is `manual` whenever the user pinned a
   speed; the percentage is only appended when `hw.setperf` is readable.
+- **Android reports Battery Saver, not vendor performance modes.** `PowerManager.isPowerSaveMode()`
+  is the only system-wide mode Android exposes; when it is off Android has no user-visible profile
+  and the module prints `Normal`. OEM gaming / performance switches live outside the Android API and
+  their settings are not readable from an app UID, so they are not reported separately.
 - **Windows, the BSDs, Solaris, Haiku and GNU/Hurd have no implementation**, so on those platforms
   the module never prints anything unless `display.showErrors` is `true`.
 
@@ -238,3 +242,17 @@ When the SPI cannot be read the backend falls back to `isLowPowerModeEnabled` an
 is `high,auto`, meaning `high` on AC and `auto` on battery; the sysctl ABI only exports the value in
 effect, so the module reports exactly that. Under `manual` the backend also reads `hw.setperf`, the
 0–100 setting behind it, and renders `Manual (N%)`; without it the bare `Manual` is printed.
+
+### Android
+
+`IPowerManager.isPowerSaveMode()` is called directly through `/dev/binder`: the service is
+`power`, the descriptor `android.os.IPowerManager`, and the call returns a single boolean.
+`PowerManager.isPowerSaveMode()` is the Java API with no NDK wrapper, while `dumpsys power`
+needs `android.permission.DUMP` and `settings` needs `INTERACT_ACROSS_USERS`; neither is held by
+an app UID. The binder method clears the calling identity and checks no permission, so it works
+from any UID.
+
+The transaction code is resolved at runtime from `Landroid/os/IPowerManager$Stub;` in
+`/system/framework/framework.jar`, because the number is positional and differs between releases
+and vendor forks. The reply is `[int32 exception][boolean result]`; `true` prints `Battery Saver`,
+`false` prints `Normal`, and `platformApi` is `IPowerManager.isPowerSaveMode`.

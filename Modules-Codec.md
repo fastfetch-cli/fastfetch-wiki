@@ -51,7 +51,7 @@ Every platform has an implementation — this module has no `codec_nosupport.c`.
 | Key | Type | Default | Description |
 |---|---|---|---|
 | `splitGPU` | boolean | `false` | Print one pair of lines per GPU instead of merging all GPUs into one pair |
-| `useVulkan` | boolean | `false` | Detect through Vulkan video queues instead of the platform API |
+| `api` | string | `auto` | Video acceleration API to detect through — see below |
 | `showType` | string | `both` | `both`, `encoder` or `decoder` — which directions to detect at all |
 | `key` | string | `Codec (Encoder)` / `Codec (Decoder)` | Module key. A single space hides the key and the separator. |
 | `keyColor` | color | – | Overrides `display.color.keys` |
@@ -60,6 +60,21 @@ Every platform has an implementation — this module has no `codec_nosupport.c`.
 | `outputColor` | color | – | Overrides `display.color.output` |
 | `format` | string | – | Custom output format (see below) |
 | `condition` | object | – | Show the module only if the conditions match |
+
+`api` accepts `auto` and `vulkan` on every platform, plus platform-specific values that are only
+accepted on their own platform:
+
+| Platform | `api` values |
+|---|---|
+| Linux, FreeBSD, NetBSD, OpenBSD, Solaris, Haiku, GNU/Hurd | `auto`, `va-api`, `vdpau`, `vulkan` |
+| Windows | `auto`, `d3d12va`, `d3d11va`, `vulkan` |
+| macOS | `auto`, `videotoolbox`, `vulkan` |
+| Android | `auto`, `mediacodec`, `vulkan` |
+
+`auto` walks the platform's fallback chain (VA-API then VDPAU on Linux; D3D12VA then D3D11VA on
+Windows 11, D3D11VA on older Windows; VideoToolbox on macOS; MediaCodec on Android). Naming a
+specific API runs only that detector with no fallback. An unsupported value is reported as
+`Invalid api value: Invalid enum string` and leaves the default `auto` in place.
 
 `showType` is real work saved, not just output filtering: the detectors consult it before querying
 anything, so `decoder` skips the encoder enumeration entirely. A value outside the three is
@@ -150,7 +165,7 @@ Five things are worth stating explicitly, because they differ from the text outp
 
 ```jsonc
 // What the same machine reports through Vulkan instead of the platform API
-{ "type": "codec", "useVulkan": true, "format": "{types} [{platform-api}]" }
+{ "type": "codec", "api": "vulkan", "format": "{types} [{platform-api}]" }
 ```
 
 The Vulkan run is worth trying once: on the machine this page was written against it returned
@@ -167,11 +182,13 @@ The Vulkan run is worth trying once: on the machine this page was written agains
   something to report, and both lines are printed whenever `showType` includes both directions — so
   a decode-only GPU prints an encoder line reading `None`, and an encode-only GPU prints a decoder
   line reading `None`. Neither is an error and neither is hidden.
-- **`useVulkan: true` is not a fallback.** It replaces the platform detector instead of adding to
-  it, and a Vulkan detection that finds nothing produces an empty result rather than falling back to
-  D3D12VA / VA-API / VideoToolbox. On a build without Vulkan support the module reports
-  `Fastfetch was built without Vulkan support`, and on a Vulkan implementation older than the video
-  queue extensions, `Vulkan video queue extensions are not supported by this Vulkan implementation`.
+- **An explicit `api` is not a fallback.** It replaces the platform detector instead of adding to
+  it, so `"api": "vulkan"` that finds nothing produces an empty result rather than falling back to
+  D3D12VA / VA-API / VideoToolbox, `"api": "va-api"` never tries VDPAU, and `"api": "d3d12va"` never
+  tries D3D11VA. Only `api: "auto"` uses the fallback chain. On a build without Vulkan support the
+  module reports `Fastfetch was built without Vulkan support`, and on a Vulkan implementation older
+  than the video queue extensions, `Vulkan video queue extensions are not supported by this Vulkan
+  implementation`.
 - **On Windows 11 the D3D11VA path is usually dead code.** `D3D12VA` is tried first, and as soon as
   it produces a single entry the function returns — Media Foundation is never consulted. That is why
   a Windows 11 run reports `D3D12VA` and an encoder list limited to H.264, HEVC and AV1, while a
@@ -203,8 +220,9 @@ The Vulkan run is worth trying once: on the machine this page was written agains
 ## Implementation
 
 `ffPrintCodec()` and `ffGenerateCodecJsonResult()` each call `ffDetectCodec()` themselves, which
-dispatches to `ffDetectCodecVulkan()` when `useVulkan` is set and to `ffDetectCodecNative()`
-otherwise; a Vulkan build without the option enabled still uses the native path. Nothing is cached,
+dispatches to `ffDetectCodecVulkan()` when `api: "vulkan"` is set and to `ffDetectCodecNative()`
+otherwise; a Vulkan build without that option still uses the native path. Each native backend
+switches on `api` to run a single detector directly, or walks its fallback chain for `auto`. Nothing is cached,
 so `--dynamic-interval` re-runs the full detection every round. Each `FFCodecResult` holds a GPU
 name, the two bitmasks and the API string.
 
@@ -273,7 +291,7 @@ non-software implementations are counted.
 
 ### Vulkan
 
-`useVulkan` bypasses the native backend entirely. An instance is created, every physical device is
+`api: "vulkan"` bypasses the native backend entirely. An instance is created, every physical device is
 enumerated, and `VK_KHR_video_decode_queue` / `VK_KHR_video_encode_queue` are looked for in the
 device extensions before the queue families are inspected. The codec sets are decoded from the
 `videoCodecOperations` field of `VkQueueFamilyVideoPropertiesKHR` with hard-coded operation bits —

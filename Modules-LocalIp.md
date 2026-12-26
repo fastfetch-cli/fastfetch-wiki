@@ -79,14 +79,18 @@ Run `fastfetch -h localip-format` for the authoritative list.
 
 | Variable | Description |
 |---|---|
-| `{ipv4}` | IPv4 address (or the comma-joined list of them) |
-| `{ipv6}` | IPv6 address (or the comma-joined list of them) |
+| `{ipv4}` | IPv4 address (or the list of them) |
+| `{ipv6}` | IPv6 address (or the list of them) |
 | `{mac}` | MAC address * |
 | `{ifname}` | Interface name * |
 | `{is-default-route}` | The address families the interface carries the default route for: `ipv4`, `ipv6` or `ipv4,ipv6` |
 | `{mtu}` | MTU in bytes |
 | `{speed}` | Link speed, pre-formatted (`1 Gbps`, `100 Mbps`) |
-| `{flags}` | Interface flags |
+| `{flags}` | Interface flags (or the list of them) |
+
+`{ipv4}`, `{ipv6}` and `{flags}` are passed as string lists. A `lua:` format script receives them as
+tables of strings, while the plain text formatter joins the entries with `, ` (comma and space). The
+default line without a custom `format` still joins multiple addresses with `,` without a space.
 
 `{mac}` and `{ifname}` are the two variables marked with a `*`, i.e. also available in the key format.
 A `key` such as `IP [{ifname}]` therefore works, and `{index}` / `{icon}` / `{module-name}` are
@@ -111,12 +115,16 @@ that is the default route for neither family gets an empty string, which makes
             {
                 "name": "Ethernet",
                 "defaultRoute": { "ipv4": true, "ipv6": false },
-                "ipv4": "192.168.1.100/24",
-                "ipv6": "2001:db8::1/64",
+                "ipv4": [
+                    { "addr": "192.168.1.100", "prefixLen": 24, "type": ["private"] }
+                ],
+                "ipv6": [
+                    { "addr": "2001:db8::1", "prefixLen": 64, "type": ["gua"] }
+                ],
                 "mac": "aa:bb:cc:dd:ee:ff",
                 "mtu": 1500,
                 "speed": 1000,
-                "flags": "UP,BROADCAST,RUNNING,MULTICAST"
+                "flags": ["UP", "BROADCAST", "RUNNING", "MULTICAST"]
             }
         ]
     }
@@ -128,8 +136,18 @@ that is the default route for neither family gets an empty string, which makes
   `showIpv6`, and so on. `name` is always present.
 - The `defaultRoute` object is only emitted when `showIpv4` or `showIpv6` is on, and it carries only
   the enabled families as booleans.
-- `ipv4` and `ipv6` are comma-joined **strings**, not arrays — one entry per address found by
-  `showAllIps`. The `/N` suffix is part of the string.
+- `ipv4` and `ipv6` are arrays of `{ "addr", "prefixLen", "type" }` objects, one entry per address
+  found by `showAllIps`. `addr` is the bare address string; the `/N` suffix is only added in the
+  text output and the format variables.
+- `prefixLen` is a number and is only emitted when `showPrefixLen` is enabled. It is `-1` when the
+  platform reports no prefix length for the address.
+- `type` is always an array of lowercase strings. IPv4 carries exactly one scope: `global`
+  (globally routable unicast), `private` (RFC 1918: `10/8`, `172.16/12`, `192.168/16`), `lla`
+  (`169.254/16`) or `unknown` (loopback, CGNAT, multicast, reserved, …). IPv6 carries exactly one
+  scope (`gua`, `ula`, `lla`, `unknown`) followed by zero or more state flags: `preferred`,
+  `deprecated`, `temporary`, `optimistic`, `detached`, `unusable`.
+- `flags` is an array of strings and is only emitted when `showFlags` is enabled. The text output and
+  the `{flags}` format variable join the same entries with commas.
 - `mtu` and `speed` are numbers in bytes and Mbps. An interface the platform cannot describe keeps
   the sentinel `-1` for both of them — `speed` is `-1`, not `0`, when the link speed could not be
   read.
@@ -182,9 +200,9 @@ that is the default route for neither family gets an empty string, which makes
 - **The `[Speed … / MTU …]` and `<flags>` brackets are dropped when empty.** The address line only
   gains the brackets when at least one value inside them was read, so an interface with an unknown
   speed and an unread MTU silently loses that part instead of printing `Speed 0`.
-- **Multiple addresses of one family are comma-joined without a space.** With `showAllIps`, an
-  interface carrying two IPv6 addresses prints `2001:db8::1/64,fe80::1/64` in both the text line and
-  the JSON string.
+- **Multiple addresses of one family are comma-joined without a space in the text output.** With
+  `showAllIps`, an interface carrying two IPv6 addresses prints `2001:db8::1/64,fe80::1/64` on the
+  text line; in the JSON result they are two separate entries in the `ipv6` array.
 - **`compact` only changes the text path.** With `compact: true` the JSON is still the usual array;
   only the text collapses to one line, with the interfaces joined by ` - ` and the per-interface key
   dropped in favour of a single `Local IP` key.
@@ -202,10 +220,20 @@ that is the default route for neither family gets an empty string, which makes
 
 ## Implementation
 
-`ffDetectLocalIps()` fills a list of `FFLocalIpResult` (five `FFstrbuf`s — `name`, `ipv4`, `ipv6`,
-`mac`, `flags` — plus `mtu`, `speed` and a `defaultRoute` bit field) and returns an error string.
-`ffPrintLocalIp()` and `ffGenerateLocalIpJsonResult()` each call it themselves, so a
-`--dynamic-interval` run re-probes the interfaces every round; nothing is cached.
+`ffDetectLocalIps()` fills a list of `FFLocalIpResult` (`name` and `mac` strings, two lists
+`ipv4` / `ipv6` of `{ addr, prefixLen, type }` entries, a `flags` list of static `FFstrbuf`s set with
+`ffStrbufInitStatic()`, plus `mtu`, `speed` and a `defaultRoute` bit field) and returns an error
+string. Each entry stores the address in numeric form — a network-order `uint32_t` for IPv4, 16
+network-order bytes for IPv6 — plus `prefixLen` (`-1` when unknown) and the scope type; no
+per-address string is allocated. IPv4 addresses get their scope from `ffLocalIpClassifyIpv4()`;
+IPv6 addresses get their scope and state flags from `getIpv6Type()`. Formatting happens in the
+presentation layer through `ffNetworkingFormatIpv4()` / `ffNetworkingFormatIpv6()`
+(`common/networking.h`), and the presentation layer joins the flags with commas on demand for the
+default text line, passes address and flag lists to custom `format` variables, and emits arrays in
+the JSON result.
+`ffPrintLocalIp()` and `ffGenerateLocalIpJsonResult()` each call `ffDetectLocalIps()` themselves, so
+a `--dynamic-interval` run re-probes the interfaces every round; nothing is cached.
+`ffLocalIpDestroyResults()` frees the three lists and the interface strings.
 
 The default `showType` is IPv4 | prefix length | default-route-only. The last bit is left out on
 Android, where the default-route lookup needs a permission the app usually does not have.
