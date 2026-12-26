@@ -79,7 +79,7 @@ Note when using environment variables in config files:
 
 * The `sixel`, `kitty` and `chafa` logo types decode the image themselves, so fastfetch can render any single frame of an animated source.
 * Only the `kitty` logo type plays an animation that fastfetch decodes and composes itself. No external program is involved.
-* The `iterm` and `kitty-direct` logo types play an animation too, but the terminal does it: the source file is passed through unchanged, and a terminal that understands animated GIFs animates it on its own. fastfetch cannot control that animation, so the value of `--logo-animation-frame` has no effect. Whether APNG sources are animated as well depends on the terminal and has not been tested.
+* The `iterm`, `kitty-direct` and `kitty-stream` logo types play an animation too, but the terminal does it: the source file is passed through unchanged, and a terminal that understands animated GIFs animates it on its own. fastfetch cannot control that animation, so the value of `--logo-animation-frame` has no effect. Whether APNG sources are animated as well depends on the terminal and has not been tested.
 * The `kitty-icat` logo type hands the source to `kitten icat`, which does its own animation handling, and the `raw` logo type prints the file as-is. `--logo-animation-frame` has no effect on either.
 * The terminal-side players accept GIF. To play a video in another format, convert it to a GIF first.
 * A value outside the range of the source is clamped to the first or the last frame instead of being rejected.
@@ -190,6 +190,14 @@ The value of `--logo` is interpreted as the logo content and directly displayed.
 * No color placeholder replacement is performed.
 * If the value is empty/not set, the auto-detected builtin logo is displayed.
 
+## Choosing a Kitty protocol type
+
+Among the three Kitty-based logo types, pick the first one that works for your setup:
+
+1. `kitty-direct` — fastest. The terminal reads the image file directly, so fastfetch only sends the path. Use it by default when the terminal supports it and can access the file path.
+2. `kitty-stream` — use only when `kitty-direct` is not available: the terminal does not support file transfer (`t=f`), fastfetch runs in a container, or the session is over SSH so the path is not visible to the terminal. fastfetch streams the raw file bytes over the Kitty protocol without decoding or caching them.
+3. `kitty` — last resort. fastfetch decodes and resizes the image to RGBA before sending it, so it has the broadest support among the Kitty-based types and is the only one whose animation fastfetch decodes and composes itself. Decoding and re-encoding make it the slowest, and on Linux and BSD it requires an image decoder.
+
 ## sixel
 
 The value of `--logo` is interpreted as the path to an image file. It is displayed using the sixel graphics protocol.
@@ -213,6 +221,14 @@ The value of `--logo` is interpreted as the path to an image file. It is display
 * Known to work with wezterm and warp (`png`, `jpg`, `webp` and maybe more); kitty and ghostty (`png` only).
 * An animated GIF is passed through unchanged and played by the terminal. See [Animation](#animation).
 * Note: konsole (up to 23.04) is said to support the `kitty` image protocol, but it doesn't support `kitty-direct`.
+
+## kitty-stream
+
+The value of `--logo` is interpreted as the path to an image file. Its raw bytes are base64-encoded and streamed to the terminal using the Kitty graphics protocol (`f=100`), so no image decoder or ImageMagick is needed.
+* Unlike `kitty-direct`, the terminal does not need access to the file path. Use this in containers, SSH sessions, or other setups where the terminal runs on a different machine or in a different mount namespace.
+* The image is not cached, and no format check is performed: the terminal decides which formats it accepts. The Kitty protocol specifies PNG; some terminals accept additional formats as an extension.
+* `--logo-width` and `--logo-height` are passed to the terminal as `c` and `r` for scaling. Setting both avoids the cursor position query afterwards, as with `kitty-direct`.
+* An animated source is passed through unchanged and played by the terminal, if supported. See [Animation](#animation).
 
 ## kitty-icat
 
